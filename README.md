@@ -1,6 +1,6 @@
 # Steven Icons
 
-Librería de íconos originales: **1.030 íconos en 16 secciones**, con y sin sombra, para usar como componentes Vue 3, clases CSS o SVG.
+Librería de íconos originales: **1.031 íconos en 16 secciones**, con y sin sombra, para usar como componentes Vue 3, clases CSS o SVG.
 
 ![Muestra de íconos de la librería](docs/iconos.png)
 
@@ -93,7 +93,7 @@ Abre `dist/catalogo.html` en el navegador. Puedes buscar en español o inglés, 
 
 | Sección | CSS | Íconos | Contenido |
 |---|---|---:|---|
-| Productos | `productos` | 22 | Módulos de gestión |
+| Productos | `productos` | 23 | Módulos de gestión |
 | Sistema | `sistema` | 148 | Acciones y estados de uso diario |
 | Usuarios | `usuarios` | 54 | Personas, cuentas y emociones |
 | Documentos | `documentos` | 99 | Archivos, carpetas y notas |
@@ -106,7 +106,7 @@ Abre `dist/catalogo.html` en el navegador. Puedes buscar en español o inglés, 
 | Diseño | `diseno` | 80 | Dibujo, color y composición |
 | Dispositivos | `dispositivos` | 74 | Equipos, conexión y energía |
 | Desarrollo | `desarrollo` | 21 | Código y repositorios |
-| Mapas y transporte | `mapas` | 84 | Lugares, rutas y vehículos |
+| Mapas y transporte | `mapas` | 85 | Lugares, rutas y vehículos |
 | Otros | `otros` | 41 | Objetos, deportes y naturaleza |
 | Clima | `clima` | 35 | Tiempo y temperatura |
 | Creados | `creados` | | Aportes de otras personas. Aparece con el primer ícono aprobado |
@@ -121,7 +121,7 @@ La skill [crear-icono](.claude/skills/crear-icono/SKILL.md) le indica el estilo,
 
 ## Agregar íconos o secciones (mantenimiento)
 
-1. Registra los nombres en `inventario.json`, en una sección existente o nueva.
+1. Registra los nombres en `inventario.json`, en una sección existente o nueva. Con `"tambien": ["mapas"]` el ícono se muestra además en otra sección.
 2. Dibuja cada ícono en `iconos/<seccion>/<nombre>.json` según la [guía de estilo](GUIA_ESTILO.md). La sombra se calcula sola.
 3. Si la sección es nueva, ponle nombre, descripción e ícono en `SEC`, dentro de `scripts/catalogo.plantilla.html`.
 4. Sube la versión en `package.json` y vuelve a sellar los archivos protegidos con el comando de abajo.

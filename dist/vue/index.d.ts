@@ -818,6 +818,7 @@ export declare const SiHomepage: FunctionalComponent<IconProps>;
 export declare const SiInventory: FunctionalComponent<IconProps>;
 export declare const SiInvoicing: FunctionalComponent<IconProps>;
 export declare const SiMaintenance: FunctionalComponent<IconProps>;
+export declare const SiMixer: FunctionalComponent<IconProps>;
 export declare const SiOnboarding: FunctionalComponent<IconProps>;
 export declare const SiPartners: FunctionalComponent<IconProps>;
 export declare const SiPayroll: FunctionalComponent<IconProps>;

@@ -23,7 +23,8 @@
    {"nombre":"accounting","etiquetas":["Contabilidad"]},
    {"nombre":"agriculture","etiquetas":["Gestión Agropecuaria"]},
    {"nombre":"maintenance","etiquetas":["Mantenimiento Equipos"]},
-   {"nombre":"production","etiquetas":["Producción y Despachos"]}
+   {"nombre":"production","etiquetas":["Producción y Despachos","Volqueta","dump truck"]},
+   {"nombre":"mixer","etiquetas":["Mixer","Mezcladora de concreto","Camión hormigonera","concrete truck"],"tambien":["mapas"]}
   ]},
   {"id":"sistema","original":"System","iconos":[
    {"nombre":"apps"},

@@ -816,6 +816,7 @@ export { default as SiHomepage } from './iconos/homepage.js';
 export { default as SiInventory } from './iconos/inventory.js';
 export { default as SiInvoicing } from './iconos/invoicing.js';
 export { default as SiMaintenance } from './iconos/maintenance.js';
+export { default as SiMixer } from './iconos/mixer.js';
 export { default as SiOnboarding } from './iconos/onboarding.js';
 export { default as SiPartners } from './iconos/partners.js';
 export { default as SiPayroll } from './iconos/payroll.js';
