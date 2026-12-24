@@ -3,6 +3,7 @@
   "idea": "Árbol de copa frondosa con tres lóbulos, tronco central y dos ramas en horquilla",
   "autor": "Fsjaimes",
   "etiquetas": ["árbol", "naturaleza", "bosque", "parque", "tree", "nature", "forest"],
+  "tambien": ["vegetacion"],
   "contorno": "M7.24 8.46a4.8 4.8 0 1 1 9.52 0 4.1 4.1 0 0 1-.66 8.14H7.9a4.1 4.1 0 0 1-.66-8.14z",
   "trazos": "M12 12.8V21M9.6 10.4L12 12.8 14.4 10.4"
 }

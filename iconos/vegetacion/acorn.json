@@ -1,0 +1,6 @@
+{
+  "nombre": "acorn",
+  "idea": "Bellota vertical con cúpula ancha con rabito y cuerpo ovalado terminado en punta",
+  "contorno": "M5 10.4a7 5 0 0 1 14 0 1.2 1.2 0 0 1-1.2 1.2h-.6v2c0 3.8-2.3 5.8-5.2 7-2.9-1.2-5.2-3.2-5.2-7v-2h-.6A1.2 1.2 0 0 1 5 10.4z",
+  "trazos": "M6.8 11.6h10.4M12 5.4V3.2M9.4 8.2h5.2"
+}

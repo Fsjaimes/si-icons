@@ -1,0 +1,6 @@
+{
+  "nombre": "log",
+  "idea": "Tronco de madera tumbado horizontalmente con cara de corte elíptica y vetas de corteza",
+  "contorno": "M6.5 7.2h11a3 4.8 0 1 1 0 9.6h-11a3 4.8 0 0 1 0-9.6z",
+  "trazos": "M17.5 7.2a3 4.8 0 1 0 0 9.6M17.5 12h.01M7.5 10.6h4.6M7 13.8h5.2M9.6 7.2l1.8-2.2"
+}
