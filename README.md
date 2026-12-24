@@ -10,11 +10,21 @@ Todos comparten el mismo dibujo: contorno completo, trazo de 1.6 sobre un lienzo
 
 ## Instalar
 
+Con pnpm:
+
+```bash
+pnpm add git+https://github.com/Fsjaimes/si-icons.git
+```
+
+Con npm:
+
 ```bash
 npm install git+https://github.com/Fsjaimes/si-icons.git
 ```
 
-La librería se construye sola al instalar. El paquete se llama `si-icons`, y ese es el nombre que se importa.
+El paquete se llama `si-icons`, y ese es el nombre que se importa. Los componentes necesitan Vue 3.3 o superior; las clases CSS funcionan sin Vue.
+
+Para traer la última versión: `pnpm update si-icons` o `npm update si-icons`.
 
 ## Usar en Vue 3
 
@@ -106,7 +116,7 @@ Abre `dist/catalogo.html` en el navegador. Puedes buscar en español o inglés, 
 2. Dibuja cada ícono en `iconos/<seccion>/<nombre>.json` según la [guía de estilo](GUIA_ESTILO.md). La sombra se calcula sola.
 3. Si la sección es nueva, ponle nombre, descripción e ícono en `SEC`, dentro de `scripts/catalogo.plantilla.html`.
 4. Sube la versión en `package.json` y vuelve a sellar los archivos protegidos con el comando de abajo.
-5. Ejecuta `npm run validar` y `npm run build`.
+5. Ejecuta `npm run validar` y `npm run build`, e incluye `dist/` en el commit: es lo que instalan los proyectos.
 
 Agregar íconos no afecta a los proyectos que ya usan la librería. Renombrarlos o borrarlos sí.
 

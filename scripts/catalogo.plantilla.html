@@ -120,15 +120,31 @@ pre{margin:14px 0 12px;padding:14px 16px;height:104px;overflow:auto;border-radiu
 .use span:nth-child(2){background:var(--brand);color:var(--on-brand);justify-content:center;font-weight:600}
 .use span:nth-child(3){box-shadow:inset 0 0 0 1.5px var(--rule);color:var(--soft)}
 
+/* Guía de instalación */
+nav a.guia{margin-bottom:13px;position:relative}
+nav a.guia::after{content:"";position:absolute;inset:auto 0 -7px;border-top:1px solid var(--rule)}
+.paso{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:10px 40px;padding-block:28px;border-top:1px solid var(--rule)}
+.paso h3{margin:0 0 6px;font-size:19px;line-height:1.25;font-weight:600}
+.paso p{color:var(--soft);font-size:15px}
+.paso code,.paso td:first-child{color:var(--ink);font:14px ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.cod{position:relative}.cod+.cod{margin-top:10px}
+.cod pre{height:auto;margin:0;padding:16px 104px 16px 16px}
+.cod button{position:absolute;top:7px;right:7px;height:44px;padding:0 14px;border-radius:8px;font-size:14px;font-weight:600;background:var(--bg);box-shadow:inset 0 0 0 1px var(--rule)}
+.cod button:hover{background:var(--tint)}
+.paso table{width:100%;border-collapse:collapse;font-size:15px}
+.paso td{padding:10px 16px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}.paso td:first-child{white-space:nowrap}.paso tr:first-child td{padding-top:0}
+
 @media(max-width:1180px){.bar .wrap{flex-wrap:wrap}.find{flex-basis:100%}.ctl{max-width:100%;overflow-x:auto;scrollbar-width:none;padding:4px;margin:-4px}}
 @media(max-width:900px){
   .body{display:block;padding-top:0}
   nav{position:static;display:flex;gap:4px;max-height:none;overflow-x:auto;margin:0 calc(-1*max(20px,3vw)) 28px;padding:14px max(20px,3vw);border-bottom:1px solid var(--rule);scrollbar-width:none}
+  nav a.guia{margin:0}nav a.guia::after{display:none}
   nav a{flex:none;min-height:44px;gap:8px}nav a span{margin-left:2px}}
 @media(max-width:680px){
   .ctl{gap:20px}
   .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid button{font-size:13px}
   .head{grid-template-columns:48px minmax(0,1fr)}.head>i{width:48px;height:48px}.head span{grid-column:2}
+  nav a.guia{margin:0}.paso{grid-template-columns:minmax(0,1fr)}
   dialog{width:100vw;margin:auto 0 0;border-radius:16px 16px 0 0;max-height:94dvh}
   .card{grid-template-columns:minmax(0,1fr)}.pic{width:168px;margin-block:0 12px}
   .info{padding:4px 20px 24px}pre{height:136px}.use div{grid-template-columns:1fr 1fr}.use span:nth-child(3){grid-column:1/-1}}
@@ -225,10 +241,22 @@ function hit(i,q){
   return q.split(/\s+/).every(w=>f.some(t=>t.includes(w))||(w.length>2&&Object.entries(ES).some(([k,v])=>(k.startsWith(w)||w===k+'s'||w===k+'es')&&v.split(' ').some(t=>('-'+i.n+'-').includes('-'+t+'-')))));
 }
 function label(n,q){const k=q?n.indexOf(q):-1,w=t=>t.replace(/-/g,'-<wbr>');return k<0?w(n):w(n.slice(0,k))+'<mark>'+n.slice(k,k+q.length)+'</mark>'+w(n.slice(k+q.length))}
+/* Guía de instalación: ocupa el lugar de los íconos cuando la dirección termina en #instalacion */
+const REPO='git+https://github.com/Fsjaimes/si-icons.git',FIN='</'+'script>';
+const cod=(...l)=>l.map(t=>`<div class="cod"><pre tabindex="0">${esc(t)}</pre><button data-copia>Copiar</button></div>`).join('');
+const paso=(t,p,c)=>`<div class="paso"><div><h3>${t}</h3><p>${p}</p></div><div>${c}</div></div>`;
+const GUIA=`<section id="instalacion" aria-labelledby="h-instalacion"><div class="head"><i>${duo('download',48)}</i><div><h2 id="h-instalacion">Instalación</h2><p>Agrega la librería a tu proyecto y usa los íconos en Vue o en HTML</p></div></div>`
++paso('Instala el paquete','Desde GitHub, con pnpm o con npm. Los componentes necesitan Vue 3.3 o superior; las clases CSS funcionan sin Vue.',cod('pnpm add '+REPO,'npm install '+REPO))
++paso('Úsalo en Vue','Importa solo los íconos que necesitas: los demás no entran en tu proyecto. Agrega <code>shade</code> para ponerles sombra.',cod(`<script setup>\nimport { SiHomepage, SiInvoicing } from 'si-icons'\n${FIN}\n\n<template>\n  <SiHomepage />\n  <SiInvoicing shade :size="32" />\n</template>`))
++paso('Úsalo en HTML','Importa el CSS una vez, completo o por sección. La clase <code>-shade</code> agrega la sombra. El color y el tamaño son los del texto.',cod("import 'si-icons/css'","import 'si-icons/css/sistema'",'<i class="si-homepage"></i>\n<i class="si-homepage-shade"></i>'))
++paso('Ajusta el ícono','Propiedades de los componentes de Vue.','<table>'+[['size','Tamaño en píxeles. Por defecto, 24.'],['shade','Agrega la sombra. Con un número cambias su intensidad; la normal es 0.16.'],['stroke-width','Grosor del trazo. Por defecto, 1.6.'],['title','Texto para lectores de pantalla.']].map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('')+'</table>')
++paso('Actualiza','Trae los íconos nuevos cuando la librería cambie.',cod('pnpm update si-icons','npm update si-icons'))+'</section>';
+let guia=location.hash==='#instalacion';
 function draw(){
   const raw=$('q').value.trim(),q=flat(raw);list=I.filter(i=>hit(i,q));
   $('find').classList.toggle('on',!!raw);$('n').textContent=q?list.length+(list.length===1?' ícono':' íconos'):'';
-  $('nav').innerHTML=S.map(([id,nom,,ic,tot])=>{const c=q?list.filter(i=>i.s===id).length:tot;return`<a href="#${id}" class="${c?'':'no'}"${c?'':' aria-disabled="true" tabindex="-1"'}>${ui(ic,20)}${nom}<span>${c}</span></a>`}).join('');
+  $('nav').innerHTML=`<a href="#instalacion" class="guia">${ui('download',20)}Instalación</a>`+S.map(([id,nom,,ic,tot])=>{const c=q?list.filter(i=>i.s===id).length:tot;return`<a href="#${id}" class="${c?'':'no'}"${c?'':' aria-disabled="true" tabindex="-1"'}>${ui(ic,20)}${nom}<span>${c}</span></a>`}).join('');
+  if(guia){$('main').innerHTML=GUIA;$('n').textContent='';return spy()}
   $('main').innerHTML=S.map(([id,nom,des,ic,tot])=>{const x=list.filter(i=>i.s===id);return x.length?`<section id="${id}" aria-labelledby="h-${id}"><div class="head"><i>${duo(ic,48)}</i><div><h2 id="h-${id}">${nom}</h2><p>${des}</p></div><span>${q?x.length+(x.length===1?' resultado':' resultados'):`${tot} íconos`}</span></div><div class="grid">${x.map(i=>`<button data-n="${i.n}">${svg(i,st.size)}<span>${label(i.n,q)}</span></button>`).join('')}</div></section>`:''}).join('')
   ||`<div class="none">${duo('search-2',72)}<h2>Ningún ícono coincide con «${esc(raw)}»</h2><p>Prueba con una palabra más corta, en español o en inglés.</p><div>${['usuario','archivo','dinero','mapa'].map(t=>`<button class="btn alt" data-q="${t}">${t}</button>`).join('')}<button class="btn" data-q="">Ver todos</button></div></div>`;
   spy();
@@ -270,12 +298,16 @@ async function copy(){
 
 $('find').insertAdjacentHTML('afterbegin',ui('search',22));$('clear').innerHTML=ui('close',20);$('close').innerHTML=ui('close',22);
 $('prev').innerHTML=ui('arrow-left-s',24);$('next').innerHTML=ui('arrow-right-s',24);
-$('q').oninput=draw;$('clear').onclick=()=>{$('q').value='';draw();$('q').focus()};
+$('q').oninput=()=>{if(guia&&$('q').value){guia=false;history.replaceState(null,'',location.pathname+location.search)}draw()};
+function ir(h){const id=h.slice(1),g=id==='instalacion';if(g!==guia){guia=g;if(g)$('q').value='';draw()}if(g||!id)scrollTo(0,0);else document.getElementById(id)?.scrollIntoView()}
+$('nav').onclick=e=>{const a=e.target.closest('a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();const h=a.hash;if(h!==location.hash)history.pushState(null,'',h);ir(h);$('nav').querySelector(`[href="${h}"]`)?.focus({preventScroll:true})};
+addEventListener('popstate',()=>ir(location.hash));
+$('clear').onclick=()=>{$('q').value='';draw();$('q').focus()};
 $('q').onkeydown=e=>{if(e.key==='Escape'&&$('q').value){e.preventDefault();$('q').value='';draw()}};
 $('sw').onclick=e=>{const b=e.target.closest('[data-c]');if(b){st.col=+b.dataset.c;paint();$('sw').querySelector(`[data-c="${st.col}"]`).focus()}};
 $('seg').onclick=e=>{const b=e.target.closest('[data-z]');if(b){st.size=+b.dataset.z;paint();draw();$('seg').querySelector(`[data-z="${st.size}"]`).focus()}};
 $('shade').onclick=()=>{st.shade=!st.shade;paint();draw()};
-$('main').onclick=e=>{const b=e.target.closest('[data-n]'),t=e.target.closest('[data-q]');if(b)open(by(b.dataset.n));if(t){$('q').value=t.dataset.q;draw();$('q').focus()}};
+$('main').onclick=async e=>{const k=e.target.closest('[data-copia]');if(k){const p=k.previousSibling;let ok=true;try{await navigator.clipboard.writeText(p.textContent)}catch{ok=false;const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r)}k.textContent=ok?'Copiado':'Seleccionado';setTimeout(()=>k.textContent='Copiar',2000);return}const b=e.target.closest('[data-n]'),t=e.target.closest('[data-q]');if(b)open(by(b.dataset.n));if(t){$('q').value=t.dataset.q;draw();$('q').focus()}};
 $('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;code();$('t-'+tab).focus()}};
 $('sizes').onclick=e=>{const b=e.target.closest('[data-z]');if(b){dsize=+b.dataset.z;code();$('sizes').querySelector(`[data-z="${dsize}"]`).focus()}};
 $('guide').onclick=()=>{const on=$('stage').classList.toggle('guides');$('guide').setAttribute('aria-pressed',on)};
