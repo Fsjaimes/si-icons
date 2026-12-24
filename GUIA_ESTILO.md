@@ -49,6 +49,9 @@ Un archivo por ícono, `iconos/<seccion>/<nombre>.json`:
 | `deriva` | `{ "de": "arrow-right", "giro": 90, "espejo": "x" }`: copia girada o reflejada. La sombra se recalcula en la dirección correcta |
 | `sin_sombra` | Motivo por el que no lleva sombra. Solo para signos sin área: flechas sueltas, letras, menús, comillas |
 
+Los íconos de `iconos/creados/` llevan además `autor` (usuario de GitHub de quien lo dibujó) y `etiquetas` (de 2 a 8 palabras para
+encontrarlo en el buscador, en español e inglés). No se registran en `inventario.json`.
+
 Cada `contorno`, `trazos` y `sombra` empieza con `M` mayúscula. Dentro del path puedes usar comandos relativos.
 
 ## Familias

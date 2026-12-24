@@ -2,13 +2,27 @@
 // npm run validar -- a b seccion → solo muestra esos nombres o secciones
 import fs from 'node:fs';
 import { Resvg } from '@resvg/resvg-js';
-import { leerIconos, componer, caja, aplanar, porNombre, svg, en, leer, protegidos, huella } from './lib.mjs';
+import { leerIconos, componer, caja, aplanar, porNombre, reservados, creados, CREADOS, svg, en, leer, protegidos, huella } from './lib.mjs';
 
 const filtro = process.argv.slice(2);
 const errores = [], avisos = [], ideas = new Map(), mapas = [];
 const iconos = leerIconos(errores);
 const CAMPOS = new Set(['nombre', 'idea', 'contorno', 'trazos', 'sombra', 'x', 'piezas', 'deriva', 'sin_sombra', 'clave', 'seccion', 'archivo']);
 const PEQUENOS = /(^|-)(s|mini|drop|more|separator|subtract|divide|asterisk|single|double|quotes)(-|$)/;
+
+const CAMPOS_CREADOS = new Set([...CAMPOS, 'autor', 'etiquetas']);
+
+// Los nombres de los aportes no chocan con los de la librería ni entre sí
+const clase = n => n.replace(/-/g, '');
+const usados = new Map([...reservados.keys()].map(n => [clase(n), n]));
+for (const { nombre } of creados) {
+  const f = `iconos/${CREADOS}/${nombre}.json`, r = reservados.get(nombre);
+  if (r) errores.push([f, r.bloqueado ? 'es el nombre de una marca: no se admite' : `«${nombre}» ya existe en la sección ${r.seccion}: usa otro nombre`]);
+  else if (usados.has(clase(nombre))) errores.push([f, `se confunde con «${usados.get(clase(nombre))}»: usa otro nombre`]);
+  else usados.set(clase(nombre), nombre);
+  if (!/^[a-z][a-z0-9]*(-[a-z0-9]+)*$/.test(nombre) || nombre.length > 40) errores.push([f, 'el nombre va en inglés, en minúsculas y con guiones (máximo 40 caracteres)']);
+  if (nombre.endsWith('-shade')) errores.push([f, 'el nombre no puede terminar en -shade']);
+}
 
 for (const ic of iconos.values()) {
   const E = m => errores.push([ic.archivo, m]), A = m => avisos.push([ic.archivo, m]);
@@ -17,7 +31,12 @@ for (const ic of iconos.values()) {
   if (inv.seccion !== ic.seccion) E(`va en iconos/${inv.seccion}/`);
   if (inv.bloqueado) E('está bloqueado por ser una marca: no se dibuja');
   if (ic.nombre !== ic.clave) E('«nombre» no coincide con el archivo');
-  for (const c of Object.keys(ic)) if (!CAMPOS.has(c)) E(`campo desconocido «${c}»`);
+  const propio = ic.seccion === CREADOS;
+  for (const c of Object.keys(ic)) if (!(propio ? CAMPOS_CREADOS : CAMPOS).has(c)) E(`campo desconocido «${c}»`);
+  if (propio) {
+    if (typeof ic.autor !== 'string' || !/^[A-Za-z0-9](-?[A-Za-z0-9]){0,38}$/.test(ic.autor)) E('falta «autor»: el usuario de GitHub de quien lo dibujó');
+    if (!Array.isArray(ic.etiquetas) || ic.etiquetas.length < 2 || ic.etiquetas.length > 8 || ic.etiquetas.some(t => typeof t !== 'string' || !/^[\p{L}\p{N}][\p{L}\p{N} -]{1,29}$/u.test(t))) E('«etiquetas»: de 2 a 8 palabras de búsqueda, solo letras, números y espacios');
+  }
   if (typeof ic.idea !== 'string' || ic.idea.trim().length < 12) E('falta «idea» (qué se dibuja, 12 caracteres o más)');
   else {
     const k = ic.idea.trim().toLowerCase();
@@ -29,6 +48,7 @@ for (const ic of iconos.values()) {
   try {
     for (const c of ['contorno', 'trazos', 'sombra']) if (ic[c]) {
       if (typeof ic[c] !== 'string') { E(`«${c}» debe ser texto`); continue; }
+      if (!/^[MLHVCSQTAZmlhvcsqtaz0-9\s.,+-]+$/.test(ic[c])) E(`«${c}» tiene caracteres que no son de un path`);
       if (!/^M/.test(ic[c])) E(`«${c}» debe empezar con M mayúscula`);
       if (/\.\d{3,}/.test(ic[c])) E(`«${c}» tiene más de 2 decimales`);
     }
@@ -55,7 +75,7 @@ for (const ic of iconos.values()) {
 
 const cuenta = v => { v -= v >>> 1 & 0x55555555; v = (v & 0x33333333) + (v >>> 2 & 0x33333333); return Math.imul(v + (v >>> 4) & 0x0f0f0f0f, 0x01010101) >>> 24; };
 for (let i = 0; i < mapas.length; i++) for (let j = i + 1; j < mapas.length; j++) {
-  const a = mapas[i], b = mapas[j];
+  const [a, b] = mapas[i].ic.seccion === CREADOS ? [mapas[j], mapas[i]] : [mapas[i], mapas[j]]; // se avisa al aporte
   if (Math.min(a.n, b.n) / Math.max(a.n, b.n) < 0.85) continue;
   let y = 0; for (let k = 0; k < 72; k++) y += cuenta(a.bits[k] & b.bits[k]);
   const iou = y / (a.n + b.n - y);

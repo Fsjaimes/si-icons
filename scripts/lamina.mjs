@@ -25,7 +25,7 @@ for (let p = 0; p * MAX < lista.length; p++) {
       + `<g transform="translate(${X + 14} ${Y + 14}) scale(4.8)">${svg(g, { color: '#111', interior: true })}</g>`
       + `<g transform="translate(${X + 146} ${Y + 40}) scale(1)">${svg(g, { color: '#111', interior: true })}</g>`
       + `<g transform="translate(${X + 148} ${Y + 84}) scale(.8333)">${svg(g, { color: '#6b7280', interior: true })}</g>`
-      + `<text x="${X + W / 2}" y="${Y + H - 18}" font-size="12.5" text-anchor="middle" fill="#374151" font-family="Helvetica, Arial, sans-serif">${ic.clave}</text>`;
+      + `<text x="${X + W / 2}" y="${Y + H - 18}" font-size="12.5" text-anchor="middle" fill="#374151" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif">${ic.clave}</text>`;
   }).join('');
   const f = `laminas/${(args.length === 1 ? args[0] : 'lote').replace(/[^\w-]/g, '')}${p ? `-${p + 1}` : ''}.png`;
   fs.writeFileSync(en(f), new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="${COL * W}" height="${alto}"><rect width="100%" height="100%" fill="#e8ebf2"/>${celdas}</svg>`).render().asPng());

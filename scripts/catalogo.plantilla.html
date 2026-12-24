@@ -188,7 +188,7 @@ nav a.guia::after{content:"";position:absolute;inset:auto 0 -7px;border-top:1px 
 
 <script>
 {
-/* npm run build llena DATOS y SECCIONES. I = {n nombre, s sección, c componente, t etiquetas, l línea, o sombra} */
+/* npm run build llena DATOS y SECCIONES. I = {n nombre, s sección, c componente, t etiquetas, a autor (solo en Creados), l línea, o sombra} */
 const I=/*DATOS*/[];
 /* Nombre, descripción e ícono de cada sección del inventario */
 const SEC={
@@ -207,7 +207,8 @@ const SEC={
   desarrollo:['Desarrollo','Código y repositorios','code-box'],
   mapas:['Mapas y transporte','Lugares, rutas y vehículos','map-pin'],
   clima:['Clima','Tiempo y temperatura','sun-cloudy'],
-  otros:['Otros','Objetos, deportes y naturaleza','lightbulb']};
+  otros:['Otros','Objetos, deportes y naturaleza','lightbulb'],
+  creados:['Creados','Íconos aportados por otras personas','quill-pen']};
 const S=/*SECCIONES*/[].map(([id,orig])=>{const l=I.filter(i=>i.s===id);return[id,...(SEC[id]||[id,orig,l[0].n]),l.length]});
 /* Búsqueda en español: palabra → términos del nombre en inglés */
 const ES={usuario:'user account',persona:'user',casa:'home',inicio:'home',archivo:'file',documento:'file article',carpeta:'folder',buscar:'search',lupa:'search',borrar:'delete eraser',eliminar:'delete',basura:'delete',agregar:'add',nuevo:'add',editar:'edit pencil',lapiz:'pencil edit',guardar:'save',descargar:'download',subir:'upload',candado:'lock',cerrar:'close',correo:'mail',mensaje:'message chat',chat:'chat',calendario:'calendar',fecha:'calendar',reloj:'time timer',grafica:'chart',imagen:'image gallery',foto:'camera image',musica:'music',sonido:'volume',telefono:'phone cellphone',computador:'computer mac',impresora:'printer',dinero:'money coin',moneda:'coin',tarjeta:'bank-card',banco:'bank',carrito:'shopping-cart',compras:'shopping',factura:'invoicing bill',nomina:'payroll',inventario:'inventory',anuncio:'announcement',aliado:'partners',politica:'policy',edificio:'building',hospital:'hospital',tienda:'store',mapa:'map',ubicacion:'map-pin',avion:'flight plane',carro:'car',camion:'truck',barco:'ship',sol:'sun',luna:'moon',lluvia:'rainy showers',nube:'cloud',nieve:'snowy',fuego:'fire',llave:'key',planta:'plant leaf',regalo:'gift',etiqueta:'price-tag',texto:'text',negrita:'bold',cursiva:'italic',lista:'list',enlace:'link',tabla:'table',color:'palette paint',pincel:'brush',tijeras:'scissors',regla:'ruler',error:'bug error',codigo:'code',configuracion:'settings configuration',ajustes:'settings',ojo:'eye',estrella:'star',corazon:'heart',flecha:'arrow',menu:'menu',escudo:'shield',equipo:'team',grupo:'group',camara:'camera',microfono:'mic',video:'video movie',bombillo:'lightbulb',paraguas:'umbrella',trofeo:'trophy',porcentaje:'percent',mundo:'earth global',brujula:'compass',campana:'notification',aprobar:'check'};
@@ -282,7 +283,7 @@ function code(){
 }
 function card(i){
   cur=i;const l=list.filter(x=>x.s===i.s),s=S.find(x=>x[0]===i.s);
-  $('dn').textContent=i.n;$('sub').textContent=i.t.length?'También se encuentra como: '+i.t.join(', '):'Componente '+i.c;
+  $('dn').textContent=i.n;$('sub').textContent=i.t.length?'También se encuentra como: '+i.t.join(', '):'Componente '+i.c;if(i.a)$('sub').textContent+='. Creado por '+i.a;
   $('pos').textContent=`${s[1]}, ${l.indexOf(i)+1} de ${l.length}`;$('hex').textContent=(st.col<0?'Color propio':COL[st.col][0])+' '+hex().toUpperCase();
   let g='';for(let k=0;k<=24;k++)g+=`M${k} 0V24M0 ${k}H24`;
   $('pic').innerHTML=svg(i,264,'big')+`<svg class="guide" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="${g}" stroke-width=".04" opacity=".55"/><path d="M3 3H21V21H3z" stroke-width=".1"/></svg>`;

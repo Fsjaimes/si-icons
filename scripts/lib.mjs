@@ -13,6 +13,16 @@ export const SOMBRA = 0.16;
 export const K = 8 / 15; // inclinación de la diagonal
 
 export const inventario = leer('inventario.json').secciones;
+export const reservados = new Map(inventario.flatMap(s => s.iconos.map(i => [i.nombre, { ...i, seccion: s.id }])));
+
+/** Aportes de otras personas: iconos/creados/ no pasa por inventario.json, cada archivo trae su autor y sus etiquetas. */
+export const CREADOS = 'creados';
+export const creados = (fs.existsSync(en('iconos', CREADOS)) ? fs.readdirSync(en('iconos', CREADOS)) : [])
+  .filter(f => f.endsWith('.json') && !f.startsWith('.')).sort().map(f => {
+    let d = {}; try { d = leer('iconos', CREADOS, f) ?? {}; } catch { /* leerIconos informa el error */ }
+    return { nombre: f.slice(0, -5), etiquetas: Array.isArray(d.etiquetas) ? d.etiquetas : [], autor: d.autor };
+  });
+if (creados.length) inventario.push({ id: CREADOS, original: null, iconos: creados.filter(i => !reservados.has(i.nombre)) });
 export const piezas = leer('piezas.json');
 export const porNombre = new Map(inventario.flatMap(s => s.iconos.map(i => [i.nombre, { ...i, seccion: s.id }])));
 

@@ -6,7 +6,7 @@ if (err.length) { console.error(err.map(e => e.join(': ')).join('\n')); process.
 fs.rmSync(en('dist'), { recursive: true, force: true });
 for (const d of ['svg', 'css', 'vue/iconos']) fs.mkdirSync(en('dist', d), { recursive: true });
 const pascal = n => 'Si' + n.split('-').map(p => p[0].toUpperCase() + p.slice(1)).join('');
-const lista = [...iconos.values()].map(ic => ({ n: ic.clave, s: ic.seccion, c: pascal(ic.clave), t: porNombre.get(ic.clave)?.etiquetas ?? [], ...componer(ic, iconos) }));
+const lista = [...iconos.values()].map(ic => ({ n: ic.clave, s: ic.seccion, c: pascal(ic.clave), t: porNombre.get(ic.clave)?.etiquetas ?? [], a: ic.autor, ...componer(ic, iconos) }));
 
 // SVG y CSS (máscaras: el color sale del texto). `si-x` es solo contorno; `si-x-shade` suma la capa de sombra
 const capas = 'var(--si-s,linear-gradient(#0000,#0000)) center/contain no-repeat,var(--si) center/contain no-repeat';
@@ -52,7 +52,7 @@ export declare const Icon: FunctionalComponent<IconProps & { name: IconName }>;
 `);
 
 // Catálogo
-const datos = JSON.stringify(lista.map(({ n, s, c, t, linea, sombra }) => ({ n, s, c, t, l: linea, o: sombra })));
+const datos = JSON.stringify(lista.map(({ n, s, c, t, a, linea, sombra }) => ({ n, s, c, t, a, l: linea, o: sombra }))).replace(/</g, '\\u003c');
 const secs = JSON.stringify(inventario.filter(s => lista.some(i => i.s === s.id)).map(s => [s.id, s.original ?? 'Productos y módulos propios']));
 fs.writeFileSync(en('dist/catalogo.html'), fs.readFileSync(en('scripts/catalogo.plantilla.html'), 'utf8').replace('/*DATOS*/[]', () => datos).replace('/*SECCIONES*/[]', () => secs));
 console.log(`dist/ listo: ${lista.length} íconos`);
