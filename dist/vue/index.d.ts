@@ -65,6 +65,7 @@ export declare const SiMessage: FunctionalComponent<IconProps>;
 export declare const SiQuestionAnswer: FunctionalComponent<IconProps>;
 export declare const SiQuestionnaire: FunctionalComponent<IconProps>;
 export declare const SiVideoChat: FunctionalComponent<IconProps>;
+export declare const SiTree: FunctionalComponent<IconProps>;
 export declare const SiBraces: FunctionalComponent<IconProps>;
 export declare const SiBrackets: FunctionalComponent<IconProps>;
 export declare const SiBug2: FunctionalComponent<IconProps>;

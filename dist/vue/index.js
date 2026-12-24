@@ -63,6 +63,7 @@ export { default as SiMessage } from './iconos/message.js';
 export { default as SiQuestionAnswer } from './iconos/question-answer.js';
 export { default as SiQuestionnaire } from './iconos/questionnaire.js';
 export { default as SiVideoChat } from './iconos/video-chat.js';
+export { default as SiTree } from './iconos/tree.js';
 export { default as SiBraces } from './iconos/braces.js';
 export { default as SiBrackets } from './iconos/brackets.js';
 export { default as SiBug2 } from './iconos/bug-2.js';
