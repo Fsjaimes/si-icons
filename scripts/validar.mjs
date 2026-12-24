@@ -2,7 +2,7 @@
 // npm run validar -- a b seccion → solo muestra esos nombres o secciones
 import fs from 'node:fs';
 import { Resvg } from '@resvg/resvg-js';
-import { leerIconos, componer, caja, aplanar, porNombre, reservados, creados, CREADOS, svg, en, leer, protegidos, huella } from './lib.mjs';
+import { inventario, leerIconos, componer, caja, aplanar, porNombre, reservados, creados, CREADOS, svg, en, leer, protegidos, huella } from './lib.mjs';
 
 const filtro = process.argv.slice(2);
 const errores = [], avisos = [], ideas = new Map(), mapas = [];
@@ -23,6 +23,8 @@ for (const { nombre } of creados) {
   if (!/^[a-z][a-z0-9]*(-[a-z0-9]+)*$/.test(nombre) || nombre.length > 40) errores.push([f, 'el nombre va en inglés, en minúsculas y con guiones (máximo 40 caracteres)']);
   if (nombre.endsWith('-shade')) errores.push([f, 'el nombre no puede terminar en -shade']);
 }
+
+for (const i of reservados.values()) for (const s of i.tambien ?? []) if (s === i.seccion || !inventario.some(x => x.id === s)) errores.push(['inventario.json', `«${i.nombre}»: «tambien» apunta a una sección que no sirve (${s})`]);
 
 for (const ic of iconos.values()) {
   const E = m => errores.push([ic.archivo, m]), A = m => avisos.push([ic.archivo, m]);

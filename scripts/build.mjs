@@ -6,7 +6,7 @@ if (err.length) { console.error(err.map(e => e.join(': ')).join('\n')); process.
 fs.rmSync(en('dist'), { recursive: true, force: true });
 for (const d of ['svg', 'css', 'vue/iconos']) fs.mkdirSync(en('dist', d), { recursive: true });
 const pascal = n => 'Si' + n.split('-').map(p => p[0].toUpperCase() + p.slice(1)).join('');
-const lista = [...iconos.values()].map(ic => ({ n: ic.clave, s: ic.seccion, c: pascal(ic.clave), t: porNombre.get(ic.clave)?.etiquetas ?? [], a: ic.autor, ...componer(ic, iconos) }));
+const lista = [...iconos.values()].map(ic => ({ n: ic.clave, s: ic.seccion, c: pascal(ic.clave), t: porNombre.get(ic.clave)?.etiquetas ?? [], a: ic.autor, e: porNombre.get(ic.clave)?.tambien, ...componer(ic, iconos) }));
 
 // SVG y CSS (máscaras: el color sale del texto). `si-x` es solo contorno; `si-x-shade` suma la capa de sombra
 const capas = 'var(--si-s,linear-gradient(#0000,#0000)) center/contain no-repeat,var(--si) center/contain no-repeat';
@@ -18,7 +18,7 @@ const choque = lista.find(i => i.n.endsWith('-shade'));
 if (choque) { console.error(`«${choque.n}» choca con las clases -shade`); process.exit(1); }
 for (const i of lista) fs.writeFileSync(en('dist/svg', `${i.n}.svg`), svg(i) + '\n');
 fs.writeFileSync(en('dist/css/iconos.css'), base + lista.map(regla).join(''));
-for (const s of inventario) { const l = lista.filter(i => i.s === s.id); if (l.length) fs.writeFileSync(en('dist/css', `${s.id}.css`), base + l.map(regla).join('')); }
+for (const s of inventario) { const l = lista.filter(i => i.s === s.id || i.e?.includes(s.id)); if (l.length) fs.writeFileSync(en('dist/css', `${s.id}.css`), base + l.map(regla).join('')); }
 
 // Vue 3: un módulo por ícono para que solo se empaquete lo que se importa
 fs.writeFileSync(en('dist/vue/crear.js'), `import { h } from 'vue';
@@ -52,7 +52,7 @@ export declare const Icon: FunctionalComponent<IconProps & { name: IconName }>;
 `);
 
 // Catálogo
-const datos = JSON.stringify(lista.map(({ n, s, c, t, a, linea, sombra }) => ({ n, s, c, t, a, l: linea, o: sombra }))).replace(/</g, '\\u003c');
+const datos = JSON.stringify(lista.map(({ n, s, c, t, a, e, linea, sombra }) => ({ n, s, c, t, a, e, l: linea, o: sombra }))).replace(/</g, '\\u003c');
 const secs = JSON.stringify(inventario.filter(s => lista.some(i => i.s === s.id)).map(s => [s.id, s.original ?? 'Productos y módulos propios']));
 fs.writeFileSync(en('dist/catalogo.html'), fs.readFileSync(en('scripts/catalogo.plantilla.html'), 'utf8').replace('/*DATOS*/[]', () => datos).replace('/*SECCIONES*/[]', () => secs));
 console.log(`dist/ listo: ${lista.length} íconos`);
