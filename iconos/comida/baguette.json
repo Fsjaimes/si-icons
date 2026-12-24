@@ -1,0 +1,6 @@
+{
+  "nombre": "baguette",
+  "idea": "Barra larga de pan francés en diagonal con tres cortes oblicuos en la corteza",
+  "contorno": "M15.4 4.2a3.1 3.1 0 0 1 4.4 4.4L8.6 19.8a3.1 3.1 0 0 1-4.4-4.4z",
+  "trazos": "M13.6 7.4l2.2.8M10.8 10.2l2.2.8M8 13l2.2.8"
+}

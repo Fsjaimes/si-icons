@@ -1,0 +1,6 @@
+{
+  "nombre": "rice-bowl",
+  "idea": "Tazón lleno de arroz formando una cúpula redondeada superior con tres granos",
+  "piezas": ["tazon"],
+  "trazos": "M5 12.6a7 5.8 0 0 1 14 0M9.6 9.8h.01M12.2 8.6h.01M14.6 10.2h.01"
+}

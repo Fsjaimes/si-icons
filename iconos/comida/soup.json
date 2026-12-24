@@ -1,0 +1,6 @@
+{
+  "nombre": "soup",
+  "idea": "Tazón de sopa caliente con cuchara asomando a la derecha y dos ondas de vapor",
+  "piezas": ["tazon"],
+  "trazos": "M15.2 12.6l3.8-7.4M8.4 9.6c-.8-1.2.8-2.4 0-3.8M12 9.6c-.8-1.2.8-2.4 0-3.8"
+}

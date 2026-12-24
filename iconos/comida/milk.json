@@ -1,0 +1,6 @@
+{
+  "nombre": "milk",
+  "idea": "Caja de cartón de leche con techo a dos aguas plegado y arista lateral",
+  "contorno": "M8 3.6h8v2l2 3.8v9.8a1.2 1.2 0 0 1-1.2 1.2H7.2A1.2 1.2 0 0 1 6 19.2V9.4l2-3.8z",
+  "trazos": "M6 9.4h12M14 9.4v11M14 9.4l-1.6-3.8M8 5.6h8"
+}
