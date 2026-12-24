@@ -1,0 +1,36 @@
+# Al llegar un cambio a main, valida y reconstruye dist/, que es lo que instalan los proyectos
+name: Publicar dist
+on:
+  push:
+    branches: [main]
+    paths: ['iconos/**', 'scripts/**', 'inventario.json', 'piezas.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm run validar
+      - run: npm run build
+      - name: Guardar dist si cambió
+        env:
+          NOMBRE: ${{ github.repository_owner }}
+          CORREO: ${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com
+        run: |
+          git add dist
+          if git diff --cached --quiet; then echo "dist ya estaba al día"; exit 0; fi
+          git config user.name "$NOMBRE"
+          git config user.email "$CORREO"
+          git commit -m "chore(dist): reconstruir la librería"
+          git push origin main
