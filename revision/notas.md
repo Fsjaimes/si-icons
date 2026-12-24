@@ -8,7 +8,7 @@ Todos los avisos de similitud (85 %–93 %) reportados por `npm run validar -- s
 - **Familia `cuadro` (`piezas.json`):** `checkbox-blank`, `checkbox-indeterminate` (`-`), `add-box` (`+`).
 - **Familia casillas múltiples:** `checkbox-multiple-blank` vs `checkbox-multiple` (mismo par de cuadros apilados, con y sin visto).
 - **Familia `escudo` (`piezas.json`):** `shield-cross` (`+`) vs `shield-keyhole` (cerradura).
-- **Familia `lupa` (`piezas.json`):** `search` (lente libre), `zoom-in` (`+`), `zoom-out` (`-`) y `sodeker/study` (gráfica de barras).
+- **Familia `lupa` (`piezas.json`):** `search` (lente libre), `zoom-in` (`+`), `zoom-out` (`-`) y `productos/study` (gráfica de barras).
 - **`star-half`:** alineada a la mitad izquierda exacta de `star` con corte recto en `x=12` para superposición en valoraciones (aviso de descentrado justificado por revisión).
 
 ## Avisos justificados (sección `usuarios`)
@@ -39,7 +39,7 @@ Todos los avisos de similitud (85 %–93 %) reportados por `npm run validar -- s
 
 ## Avisos justificados y ajustes (sección `edificios`)
 
-- **Revisión de sección:** `edificios.png` (27 íconos) revisada completa frente a `sodeker.png`. Tamaños uniformes, variantes de casa (`home`–`home-8`), edificio (`building`–`building-4`) y tienda (`store`–`store-3`) claramente diferenciadas y legibles a 20 px.
+- **Revisión de sección:** `edificios.png` (27 íconos) revisada completa frente a `productos.png`. Tamaños uniformes, variantes de casa (`home`–`home-8`), edificio (`building`–`building-4`) y tienda (`store`–`store-3`) claramente diferenciadas y legibles a 20 px.
 - **Avisos justificados:** `home-smile-2` vs `home-2` (86 %) comparten la silueta de casa con aleros sobresalientes, diferenciándose claramente por los ojos y la sonrisa interior.
 
 ## Avisos justificados y ajustes (sección `editor`)
@@ -64,7 +64,7 @@ Todos los avisos de similitud (85 %–93 %) reportados por `npm run validar -- s
 
 ## Avisos justificados y ajustes (sección `desarrollo`)
 
-- **Revisión de sección:** `desarrollo.png` (21 íconos) revisada completa frente a `sodeker.png`, con 0 errores y 0 avisos en toda la sección. Familia Git (`git-commit`, `git-branch`, `git-merge`, `git-pull-request`, `git-repository*`) y familia terminal/código limpias y diferenciadas a 20 px.
+- **Revisión de sección:** `desarrollo.png` (21 íconos) revisada completa frente a `productos.png`, con 0 errores y 0 avisos en toda la sección. Familia Git (`git-commit`, `git-branch`, `git-merge`, `git-pull-request`, `git-repository*`) y familia terminal/código limpias y diferenciadas a 20 px.
 
 ## Avisos justificados y ajustes (sección `mapas`)
 

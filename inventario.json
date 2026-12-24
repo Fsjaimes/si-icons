@@ -1,7 +1,7 @@
 {
  "fuente": "https://themesbrand.com/velzon/html/default/icons-remix.html (consultada el 2026-12-23)",
  "secciones": [
-  {"id":"sodeker","original":null,"iconos":[
+  {"id":"productos","original":null,"iconos":[
    {"nombre":"file-manager","etiquetas":["Administrador Archivos"]},
    {"nombre":"configuration","etiquetas":["Configuraciones"]},
    {"nombre":"study","etiquetas":["Estudios"]},

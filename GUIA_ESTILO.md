@@ -1,6 +1,6 @@
 # Guía de estilo
 
-El rasgo propio es **la diagonal del logo de Sodeker**: cada ícono tiene el contorno completo y la mitad derecha con un
+El rasgo propio es **la diagonal**: cada ícono tiene el contorno completo y la mitad derecha con un
 tono suave, partida con esa inclinación (8 de ancho por 15 de alto). La sombra, el grosor y el color los pone la librería: tú solo das la geometría.
 
 ## Medidas
@@ -23,7 +23,7 @@ tono suave, partida con esa inclinación (8 de ancho por 15 de alto). La sombra,
 - **Borde de la sombra:** siempre lo marca el contorno, la diagonal o una curva que rodea al símbolo. Nunca un corte recto horizontal o vertical en una zona abierta.
 - **Barras de «desactivado»** (`*-off`): interrumpe el dibujo a los lados de la barra o quita el detalle que cruza.
 - Prefiere curvas suaves y formas sencillas. Si a 20 px se empasta, quita detalles.
-- Las líneas inclinadas libres (lápices, nervaduras, brillos) siguen la diagonal del logo cuando tenga sentido.
+- Las líneas inclinadas libres (lápices, nervaduras, brillos) siguen esa diagonal cuando tenga sentido.
 
 ## Formato
 

@@ -10,7 +10,7 @@ export const en = (...p) => path.join(RAIZ, ...p);
 export const leer = (...p) => JSON.parse(fs.readFileSync(en(...p), 'utf8'));
 export const TRAZO = 1.6;
 export const SOMBRA = 0.16;
-export const K = 8 / 15; // inclinación de la diagonal del logo de Sodeker
+export const K = 8 / 15; // inclinación de la diagonal
 
 export const inventario = leer('inventario.json').secciones;
 export const piezas = leer('piezas.json');
@@ -136,5 +136,5 @@ export const bloqueos = () => fs.existsSync(en('revision/bloqueados.json')) ? le
 /** Archivos que el agente que dibuja no debe tocar. */
 export const protegidos = () => ['inventario.json', 'package.json', 'AGENTS.md', 'PLAN.md', 'GUIA_ESTILO.md',
   ...fs.readdirSync(en('scripts')).filter(f => f.endsWith('.mjs')).sort().map(f => `scripts/${f}`),
-  ...fs.readdirSync(en('iconos/sodeker')).filter(f => f.endsWith('.json')).sort().map(f => `iconos/sodeker/${f}`)];
+  ...fs.readdirSync(en('iconos/productos')).filter(f => f.endsWith('.json')).sort().map(f => `iconos/productos/${f}`)];
 export const huella = f => createHash('sha256').update(fs.readFileSync(en(f))).digest('hex');

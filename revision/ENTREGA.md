@@ -1,8 +1,8 @@
-# Entrega final — Librería de íconos Sodeker
+# Entrega final — Steven Icons
 
 ## Resumen general
 
-- **Total de íconos entregados:** **1.030 / 1.030** (22 base aprobados en `iconos/sodeker/` + 1.008 dibujados originales en las 15 secciones).
+- **Total de íconos entregados:** **1.030 / 1.030** (22 base aprobados en `iconos/productos/` + 1.008 dibujados originales en las 15 secciones).
 - **Correcciones de fase 1 (`sistema`):** **19 / 19** resueltas, verificadas visualmente en grande y a 20 px, y marcadas como `"corregido"` en `revision/revision.json` (sin modificar los 129 `"aprobado"`, salvo la actualización indirecta de `more-2` que deriva de `more`).
 - **Excluidos por marca:** 105 íconos bloqueados por `"marca"` en `inventario.json` (92 de `logos` y 13 repartidos), sin dibujar según las reglas.
 - **Validación (`npm run validar`):** **1.030 íconos · 0 errores · 215 avisos** (0 archivos protegidos modificados).
@@ -13,7 +13,7 @@
 
 | Sección | Íconos | Estado |
 |---|---|---|
-| `sodeker` | 22 / 22 | Base aprobada intacta |
+| `productos` | 22 / 22 | Base aprobada intacta |
 | `sistema` | 148 / 148 | 129 aprobados + 19 corregidos |
 | `usuarios` | 54 / 54 | Completa y revisada |
 | `documentos` | 99 / 99 | Completa y revisada |
@@ -66,6 +66,6 @@ La revisión automática de los 215 avisos confirmó **0 avisos de aros diminuto
 
 ## Dudas o puntos a valorar en la revisión externa
 
-- **Reutilización de `sodeker/` mediante `deriva` sin giro:** se enlazaron las equivalencias exactas (`settings`←`configuration`, `group`←`partners`, `file-edit`←`updates`, `bill`←`invoicing`, `file-copy`←`documents`, `folder-2`←`file-manager`, `archive`←`inventory`, `briefcase`←`onboarding`, `calculator`←`accounting`, `home`←`homepage`, `building`←`updates-portal`, `umbrella`←`surety`, `leaf`←`agriculture`), una sola vez por ícono aprobado.
+- **Reutilización de `productos/` mediante `deriva` sin giro:** se enlazaron las equivalencias exactas (`settings`←`configuration`, `group`←`partners`, `file-edit`←`updates`, `bill`←`invoicing`, `file-copy`←`documents`, `folder-2`←`file-manager`, `archive`←`inventory`, `briefcase`←`onboarding`, `calculator`←`accounting`, `home`←`homepage`, `building`←`updates-portal`, `umbrella`←`surety`, `leaf`←`agriculture`), una sola vez por ícono aprobado.
 - **Letras con bucles cerrados en `editor`:** se aplicó sombra diagonal a los caracteres con áreas cerradas amplias (`bold`, `number-0`, `number-4`, `number-6`, `number-8`, `number-9`, `paragraph`, `parking`) para mantener coherencia con la regla de sombra en áreas cerradas, mientras que los caracteres abiertos llevan `sin_sombra`.
 - **Variante de `mod-settings`:** en contenedores abiertos donde `mod-settings` de 4 dientes producía colisión ≥ 95 % con `mod-add`, se dibujó un engranaje de 6 dientes directamente en `trazos` sin modificar `mod-settings` en `piezas.json`.

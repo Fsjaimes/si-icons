@@ -1,6 +1,6 @@
 # Instrucciones para el agente que dibuja
 
-Tu trabajo: dibujar los íconos pendientes de esta librería con el estilo propio de Sodeker.
+Tu trabajo: dibujar los íconos pendientes de esta librería con su estilo propio.
 Lee, en este orden, [PLAN.md](PLAN.md) (qué hacer en cada vuelta) y [GUIA_ESTILO.md](GUIA_ESTILO.md) (cómo se dibuja).
 
 ## Reglas que no se negocian
@@ -11,7 +11,7 @@ Lee, en este orden, [PLAN.md](PLAN.md) (qué hacer en cada vuelta) y [GUIA_ESTIL
    De la página de referencia solo se tomó la **lista de nombres**, que ya está en `inventario.json`: no necesitas visitarla.
 2. **Sin marcas.** Lo que tiene `"bloqueado": "marca"` en el inventario no se dibuja.
 3. **Archivos protegidos.** No modifiques `inventario.json`, `package.json`, `AGENTS.md`, `PLAN.md`, `GUIA_ESTILO.md`,
-   `scripts/` ni `iconos/sodeker/`. `npm run validar` lo detecta. Si crees que una regla está mal, anótalo en `revision/notas.md`
+   `scripts/` ni `iconos/productos/`. `npm run validar` lo detecta. Si crees que una regla está mal, anótalo en `revision/notas.md`
    y sigue con otro ícono; no la cambies ni la esquives.
 4. **Solo creas o editas:** `iconos/<seccion>/*.json`, `piezas.json` (añadir piezas; no cambiar las existentes),
    `revision/bloqueados.json`, `revision/notas.md` y el campo `estado` de `revision/revision.json`.

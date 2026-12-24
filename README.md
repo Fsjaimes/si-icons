@@ -1,10 +1,10 @@
-# Sodeker Icons
+# Steven Icons
 
 Librería de íconos originales: **1.030 íconos en 16 secciones**, con y sin sombra, para usar como componentes Vue 3, clases CSS o SVG.
 
 ![Muestra de íconos de la librería](docs/iconos.png)
 
-Todos comparten el mismo dibujo: contorno completo, trazo de 1.6 sobre un lienzo de 24 × 24 y una sombra opcional partida por la diagonal del logo de Sodeker. El color es siempre el del texto.
+Todos comparten el mismo dibujo: contorno completo, trazo de 1.6 sobre un lienzo de 24 × 24 y una sombra opcional partida por una misma diagonal. El color es siempre el del texto.
 
 ![Los mismos íconos sin sombra y con sombra](docs/sombra.png)
 
@@ -14,13 +14,13 @@ Todos comparten el mismo dibujo: contorno completo, trazo de 1.6 sobre un lienzo
 npm install git+https://github.com/Fsjaimes/si-icons.git
 ```
 
-La librería se construye sola al instalar. El paquete se llama `iconos-sodeker-lib`, y ese es el nombre que se importa.
+La librería se construye sola al instalar. El paquete se llama `si-icons`, y ese es el nombre que se importa.
 
 ## Usar en Vue 3
 
 ```vue
 <script setup>
-import { SiHomepage, SiInvoicing } from 'iconos-sodeker-lib'
+import { SiHomepage, SiInvoicing } from 'si-icons'
 </script>
 
 <template>
@@ -42,7 +42,7 @@ Si el nombre viene de tus datos, usa `Icon`. Incluye toda la librería en el paq
 
 ```vue
 <script setup>
-import { Icon } from 'iconos-sodeker-lib/all'
+import { Icon } from 'si-icons/all'
 </script>
 
 <template>
@@ -53,8 +53,8 @@ import { Icon } from 'iconos-sodeker-lib/all'
 ## Usar en HTML
 
 ```js
-import 'iconos-sodeker-lib/css'           // todos los íconos
-import 'iconos-sodeker-lib/css/sistema'   // o solo una sección
+import 'si-icons/css'           // todos los íconos
+import 'si-icons/css/sistema'   // o solo una sección
 ```
 
 ```html
@@ -64,7 +64,7 @@ import 'iconos-sodeker-lib/css/sistema'   // o solo una sección
 
 El tamaño y el color son los del texto (`font-size` y `color`). Todos los íconos tienen las dos clases; en los que no llevan sombra, como flechas sueltas, letras y signos, se ven igual.
 
-El prefijo `si` significa *Sodeker Icons*. Los nombres van en inglés y siguen los de Remix Icon para facilitar el cambio: `ri-home-line` pasa a ser `si-home`. Los dibujos son originales.
+El prefijo `si` significa *Steven Icons*. Los nombres van en inglés y siguen los de Remix Icon para facilitar el cambio: `ri-home-line` pasa a ser `si-home`. Los dibujos son originales.
 
 ## Catálogo
 
@@ -83,7 +83,7 @@ Abre `dist/catalogo.html` en el navegador. Puedes buscar en español o inglés, 
 
 | Sección | CSS | Íconos | Contenido |
 |---|---|---:|---|
-| Productos Sodeker | `sodeker` | 22 | Módulos y productos propios |
+| Productos | `productos` | 22 | Módulos de gestión |
 | Sistema | `sistema` | 148 | Acciones y estados de uso diario |
 | Usuarios | `usuarios` | 54 | Personas, cuentas y emociones |
 | Documentos | `documentos` | 99 | Archivos, carpetas y notas |
