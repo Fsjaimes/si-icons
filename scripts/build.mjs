@@ -54,5 +54,8 @@ export declare const Icon: FunctionalComponent<IconProps & { name: IconName }>;
 // Catálogo
 const datos = JSON.stringify(lista.map(({ n, s, c, t, a, e, grosor: g, fondo: f, linea, sombra }) => ({ n, s, c, t, a, e, g, f, l: linea, o: sombra }))).replace(/</g, '\\u003c');
 const secs = JSON.stringify(inventario.filter(s => lista.some(i => i.s === s.id)).map(s => [s.id, s.original ?? 'Productos y módulos propios']));
-fs.writeFileSync(en('dist/catalogo.html'), fs.readFileSync(en('scripts/catalogo.plantilla.html'), 'utf8').replace('/*DATOS*/[]', () => datos).replace('/*SECCIONES*/[]', () => secs));
+// Ícono de la pestaña: el avatar encuadrado en la cabeza, con trazo más grueso y disco blanco para que se lea a 16 px
+const av = lista.find(i => i.n === 'fsjaimes'), disco = '<circle cx="12.6" cy="8.8" r="8"';
+const pestana = av ? `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,${Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="4.6 .8 16 16"><clipPath id="c">${disco}/></clipPath>${disco} fill="#fff"/><g clip-path="url(#c)"><path d="${av.fondo}${av.sombra}" fill="#c9ced0"/><path d="${av.linea}" fill="none" stroke="#000" stroke-width=".7" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`).toString('base64')}">` : '';
+fs.writeFileSync(en('dist/catalogo.html'), fs.readFileSync(en('scripts/catalogo.plantilla.html'), 'utf8').replace('<!--PESTANA-->', () => pestana).replace('/*DATOS*/[]', () => datos).replace('/*SECCIONES*/[]', () => secs));
 console.log(`dist/ listo: ${lista.length} íconos`);
