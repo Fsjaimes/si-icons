@@ -127,3 +127,7 @@ Si cambias a propósito un archivo protegido, vuelve a sellarlo (solo mantenimie
 ```bash
 node --input-type=module -e "import{protegidos,huella,en}from'./scripts/lib.mjs';import fs from'fs';fs.writeFileSync(en('scripts/huellas.json'),JSON.stringify(Object.fromEntries(protegidos().map(f=>[f,huella(f)])),null,1))"
 ```
+
+## Licencia
+
+© 2026 Sodeker. Todos los derechos reservados. El repositorio es público para consulta; usar, copiar, modificar o distribuir los íconos o el código requiere autorización escrita de Sodeker. Consulta el archivo [LICENSE](LICENSE).

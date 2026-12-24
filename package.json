@@ -2,6 +2,7 @@
   "name": "iconos-sodeker-lib",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
   "description": "Librería de íconos propios de Sodeker: SVG, clases CSS y componentes Vue 3",
   "type": "module",
   "files": ["dist"],
