@@ -1,6 +1,7 @@
 # Plan de trabajo en bucle
 
 **Meta:** 1.008 íconos nuevos en 15 secciones, con el estilo de los 22 ya aprobados (`iconos/productos/`).
+**Ampliación (2026-12-24):** se sumaron `vegetacion` (40) y `comida` (60), ya terminadas igual que las 15 secciones originales.
 El avance se calcula desde los archivos: no lleves listas aparte. Cada vuelta puede empezar sin recordar la anterior.
 
 ## Una vuelta del bucle
@@ -50,6 +51,8 @@ El avance se calcula desde los archivos: no lleves listas aparte. Cada vuelta pu
 | 13 | `mapas` | 84 | Pines y vehículos como familias; vehículos de perfil hacia la derecha, como `production` |
 | 14 | `otros` | 41 | Objetos sueltos: cuida el tamaño visual |
 | 15 | `clima` | 35 | Una sola nube y un solo sol para todos |
+| 16 | `vegetacion` | 40 | Hojas, flores y árboles distintos por silueta, no por detalles. Compara con `leaf`, `plant` y `tree` |
+| 17 | `comida` | 60 | Una forma principal reconocible y 3 detalles como máximo. Los platos hondos comparten tazón y las frutas redondas se distinguen por hoja, corte o textura |
 
 Excluidos: 105 íconos de marcas (los 92 de `logos` y 13 repartidos). No cuentan para terminar.
 

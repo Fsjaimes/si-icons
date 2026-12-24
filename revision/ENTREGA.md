@@ -69,3 +69,32 @@ La revisión automática de los 215 avisos confirmó **0 avisos de aros diminuto
 - **Reutilización de `productos/` mediante `deriva` sin giro:** se enlazaron las equivalencias exactas (`settings`←`configuration`, `group`←`partners`, `file-edit`←`updates`, `bill`←`invoicing`, `file-copy`←`documents`, `folder-2`←`file-manager`, `archive`←`inventory`, `briefcase`←`onboarding`, `calculator`←`accounting`, `home`←`homepage`, `building`←`updates-portal`, `umbrella`←`surety`, `leaf`←`agriculture`), una sola vez por ícono aprobado.
 - **Letras con bucles cerrados en `editor`:** se aplicó sombra diagonal a los caracteres con áreas cerradas amplias (`bold`, `number-0`, `number-4`, `number-6`, `number-8`, `number-9`, `paragraph`, `parking`) para mantener coherencia con la regla de sombra en áreas cerradas, mientras que los caracteres abiertos llevan `sin_sombra`.
 - **Variante de `mod-settings`:** en contenedores abiertos donde `mod-settings` de 4 dientes producía colisión ≥ 95 % con `mod-add`, se dibujó un engranaje de 6 dientes directamente en `trazos` sin modificar `mod-settings` en `piezas.json`.
+
+
+---
+
+## Ampliación (2026-12-24) — `vegetacion` y `comida`
+
+### Resumen
+
+- **Íconos nuevos entregados:** **100 / 100** (`vegetacion`: 40/40 + `comida`: 60/60).
+- **Total acumulado de la librería:** **1.133 / 1.133** íconos (`productos` 23, 17 secciones de inventario y 2 en `creados`).
+- **Pieza reutilizable añadida en `piezas.json`:** `tazon` (compartida por la familia de platos hondos: `soup`, `noodles`, `rice-bowl` y `salad`). No se modificó ninguna pieza existente.
+- **Bloqueados:** **0** (`revision/bloqueados.json` sin entradas nuevas).
+- **Validación (`npm run validar`):** **1.133 íconos · 0 errores · 214 avisos** (**0 avisos nuevos** en `vegetacion` y `comida`, 0 archivos protegidos modificados).
+- **Compilación (`npm run build`):** `dist/ listo: 1133 íconos`.
+- **Estado (`npm run siguiente`):** `TERMINADO: no quedan íconos por dibujar ni corregir.`
+
+### Desglose de la ampliación
+
+| Sección | Íconos | Láminas revisadas |
+|---|---|---|
+| `vegetacion` | 40 / 40 | `laminas/vegetacion.png` y lámina de parejas (`flower`/`flower-2`/`sunflower`, `sprout`/`plant`, `leaves`/`leaf`/`branch`, `pine-tree`/`tree`/`bare-tree`) |
+| `comida` | 60 / 60 | `laminas/comida.png`, `laminas/comida-2.png` y lámina de parejas (`bread`/`toast`, `hot-dog`/`sausage`/`baguette`, `soup`/`noodles`/`rice-bowl`/`salad`, `orange`/`tomato`/`apple-fruit`, `cupcake`/`cake`/`popcorn`, `ice-cream`/`bouquet`, `candy`/`tamale`) |
+
+### Dudas o puntos a valorar en la revisión externa
+
+- **`orange` (rodaja con gajos) frente a `tomato` y `apple-fruit`:** para diferenciar con claridad las tres frutas redondas a 20 px, `orange` se dibujó como rodaja circular de 6 gajos radiales, `tomato` como fruto achatado con cáliz estrellado y `apple-fruit` como manzana entera bilobulada con tallo y hoja (sin mordisco ni similitud con el logo de Apple). Si en revisión se prefiere `orange` entera con textura de cáscara, puede ajustarse sin afectar al resto.
+- **`river` y `roots` (`sin_sombra`):** ambos se resolvieron como trazos abiertos (`river` como cauce en S que se ensancha con onda de agua inferior; `roots` como base de tronco entrando en la línea del suelo con red ramificada subterránea), ya que cerrar el cauce o el tronco hacía que se leyeran como cinta o sombrero a 20 px.
+- **`tamale` y `arepa`:** `tamale` se dibujó vertical envuelto en hoja atada en ambos extremos con doblez diagonal (frente a `candy`, inclinado a 45° con centro redondo y moños abiertos); `arepa` se dibujó en vista 3/4 con grosor de masa y tres marcas de plancha para distinguirla de galletas o platos planos.
+- **`pretzel`:** se refinó el cruce interior con dos arcos opuestos que se encuentran en el centro para formar los tres huecos típicos del pretzel sin que parezca un corazón tachado a 20 px.
