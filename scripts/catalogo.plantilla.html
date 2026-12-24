@@ -188,7 +188,7 @@ nav a.guia::after{content:"";position:absolute;inset:auto 0 -7px;border-top:1px 
 
 <script>
 {
-/* npm run build llena DATOS y SECCIONES. I = {n nombre, s sección, c componente, t etiquetas, a autor (solo en Creados), e otras secciones donde también se muestra, l línea, o sombra} */
+/* npm run build llena DATOS y SECCIONES. I = {n nombre, s sección, c componente, t etiquetas, a autor (solo en Creados), e otras secciones donde también se muestra, g grosor si no es 1.6, f tono fijo, l línea, o sombra} */
 const I=/*DATOS*/[];
 /* Nombre, descripción e ícono de cada sección del inventario */
 const SEC={
@@ -208,6 +208,8 @@ const SEC={
   mapas:['Mapas y transporte','Lugares, rutas y vehículos','map-pin'],
   clima:['Clima','Tiempo y temperatura','sun-cloudy'],
   otros:['Otros','Objetos, deportes y naturaleza','lightbulb'],
+  vegetacion:['Vegetación','Plantas, flores, árboles y paisajes','plant'],
+  comida:['Comida','Platos, panadería, frutas y dulces','restaurant'],
   creados:['Creados','Íconos aportados por otras personas','quill-pen']};
 const va=(i,id)=>i.s===id||!!i.e?.includes(id);
 const S=/*SECCIONES*/[].map(([id,orig])=>{const l=I.filter(i=>va(i,id));return[id,...(SEC[id]||[id,orig,l[0].n]),l.length]});
@@ -221,7 +223,7 @@ let st={col:0,own:'#d4491f',size:32,shade:true},cur=null,tab='Vue',list=I,back;
 try{const o=JSON.parse(localStorage.getItem('si-icons'));if(o){if(COL[o.col]||o.col===-1)st.col=o.col;if(/^#[0-9a-f]{6}$/i.test(o.own))st.own=o.own;if([20,24,32,48].includes(o.size))st.size=o.size;st.shade=o.shade!==false}}catch{}
 let dsize=st.size;
 const keep=()=>{try{localStorage.setItem('si-icons',JSON.stringify(st))}catch{}};
-const svg=(i,z,cl='',sh=st.shade)=>`<svg ${cl?`class="${cl}" `:''}width="${z}" height="${z}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${i.o&&sh?`<path d="${i.o}" fill="currentColor" stroke="none" opacity=".16"/>`:''}<path d="${i.l}"/></svg>`;
+const svg=(i,z,cl='',sh=st.shade)=>`<svg ${cl?`class="${cl}" `:''}width="${z}" height="${z}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${i.g||1.6}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${i.f?`<path d="${i.f}" fill="currentColor" stroke="none" opacity=".16"/>`:''}${i.o&&sh?`<path d="${i.o}" fill="currentColor" stroke="none" opacity=".16"/>`:''}<path d="${i.l}"/></svg>`;
 const ui=(n,z=22)=>svg(by(n),z,'',true);
 const duo=(n,z)=>svg(by(n),z,'',true).replace('fill="currentColor" stroke="none" opacity=".16"','fill="var(--brand)" stroke="none"');
 const hex=()=>st.col<0?st.own:COL[st.col][1];

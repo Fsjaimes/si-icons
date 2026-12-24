@@ -10,7 +10,7 @@ const iconos = leerIconos(errores);
 const CAMPOS = new Set(['nombre', 'idea', 'contorno', 'trazos', 'sombra', 'x', 'piezas', 'deriva', 'sin_sombra', 'clave', 'seccion', 'archivo']);
 const PEQUENOS = /(^|-)(s|mini|drop|more|separator|subtract|divide|asterisk|single|double|quotes)(-|$)/;
 
-const CAMPOS_CREADOS = new Set([...CAMPOS, 'autor', 'etiquetas']);
+const CAMPOS_CREADOS = new Set([...CAMPOS, 'autor', 'etiquetas', 'tambien', 'grosor', 'fondo']);
 
 // Los nombres de los aportes no chocan con los de la librería ni entre sí
 const clase = n => n.replace(/-/g, '');
@@ -24,7 +24,7 @@ for (const { nombre } of creados) {
   if (nombre.endsWith('-shade')) errores.push([f, 'el nombre no puede terminar en -shade']);
 }
 
-for (const i of reservados.values()) for (const s of i.tambien ?? []) if (s === i.seccion || !inventario.some(x => x.id === s)) errores.push(['inventario.json', `«${i.nombre}»: «tambien» apunta a una sección que no sirve (${s})`]);
+for (const i of [...reservados.values(), ...creados.map(c => ({ ...c, seccion: CREADOS }))]) for (const s of i.tambien ?? []) if (s === i.seccion || !inventario.some(x => x.id === s)) errores.push([i.seccion === CREADOS ? `iconos/${CREADOS}/${i.nombre}.json` : 'inventario.json', `«${i.nombre}»: «tambien» apunta a una sección que no sirve (${s})`]);
 
 for (const ic of iconos.values()) {
   const E = m => errores.push([ic.archivo, m]), A = m => avisos.push([ic.archivo, m]);
@@ -36,6 +36,8 @@ for (const ic of iconos.values()) {
   const propio = ic.seccion === CREADOS;
   for (const c of Object.keys(ic)) if (!(propio ? CAMPOS_CREADOS : CAMPOS).has(c)) E(`campo desconocido «${c}»`);
   if (propio) {
+    if (ic.grosor !== undefined && !(ic.grosor >= 0.5 && ic.grosor <= 1.6)) E('«grosor»: un número entre 0.5 y 1.6');
+    if ((ic.grosor !== undefined || ic.fondo !== undefined) && ic.autor !== 'Fsjaimes') E('«grosor» y «fondo» son una excepción de fsjaimes-inc');
     if (typeof ic.autor !== 'string' || !/^[A-Za-z0-9](-?[A-Za-z0-9]){0,38}$/.test(ic.autor)) E('falta «autor»: el usuario de GitHub de quien lo dibujó');
     if (!Array.isArray(ic.etiquetas) || ic.etiquetas.length < 2 || ic.etiquetas.length > 8 || ic.etiquetas.some(t => typeof t !== 'string' || !/^[\p{L}\p{N}][\p{L}\p{N} -]{1,29}$/u.test(t))) E('«etiquetas»: de 2 a 8 palabras de búsqueda, solo letras, números y espacios');
   }
@@ -48,7 +50,7 @@ for (const ic of iconos.values()) {
   if (ic.deriva && (ic.contorno || ic.trazos || ic.piezas)) E('«deriva» no se combina con contorno, trazos ni piezas');
   if (ic.deriva && (![undefined, 90, 180, 270].includes(ic.deriva.giro) || ![undefined, 'x', 'y'].includes(ic.deriva.espejo))) E('«deriva»: giro 90/180/270, espejo x/y');
   try {
-    for (const c of ['contorno', 'trazos', 'sombra']) if (ic[c]) {
+    for (const c of ['contorno', 'trazos', 'sombra', 'fondo']) if (ic[c]) {
       if (typeof ic[c] !== 'string') { E(`«${c}» debe ser texto`); continue; }
       if (!/^[MLHVCSQTAZmlhvcsqtaz0-9\s.,+-]+$/.test(ic[c])) E(`«${c}» tiene caracteres que no son de un path`);
       if (!/^M/.test(ic[c])) E(`«${c}» debe empezar con M mayúscula`);

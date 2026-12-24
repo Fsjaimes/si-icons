@@ -13,6 +13,7 @@ Se trabaja en la raíz de un clon de `si-icons`. Si falta `node_modules`, ejecut
 - Si el pedido es claro («una guitarra»), sigue. Pregunta solo si cabe más de un dibujo muy distinto.
 - Busca si ya existe, en inglés y con sinónimos: `grep -rilE 'guitar|music' iconos inventario.json`. Si hay uno que sirve, enséñaselo a la persona antes de dibujar otro.
 - **No se admiten** logos ni símbolos de marcas, retratos ni personajes con derechos. Si lo pedido es un logo de marca, explícalo y propone un símbolo genérico.
+  - **Excepción temporal:** si la persona dice que el ícono es parte de `fsjaimes-inc`, se admite su logo, avatar o retrato ilustrado. Vale solo para ese ícono; el resto de la skill se cumple igual.
 - Elige el nombre en inglés, en minúsculas y con guiones: `electric-guitar`. No puede existir en `inventario.json` ni terminar en `-shade`.
 - Necesitas el usuario de GitHub de la persona para `autor`. Si no lo sabes, pregúntalo; no lo inventes.
 

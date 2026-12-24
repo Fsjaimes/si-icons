@@ -23,18 +23,18 @@ for (const s of inventario) { const l = lista.filter(i => i.s === s.id || i.e?.i
 // Vue 3: un módulo por ícono para que solo se empaquete lo que se importa
 fs.writeFileSync(en('dist/vue/crear.js'), `import { h } from 'vue';
 const props = { size: { type: [Number, String], default: 24 }, strokeWidth: { type: [Number, String], default: ${TRAZO} }, shade: { type: [Number, Boolean], default: false }, title: String };
-export function crear(nombre, linea, sombra) {
+export function crear(nombre, linea, sombra, grosor, fondo) {
   const C = p => {
     const op = p.shade === true ? ${SOMBRA} : Number(p.shade);
     return h('svg', { xmlns: 'http://www.w3.org/2000/svg', width: p.size, height: p.size, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': p.strokeWidth, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', ...(p.title ? { role: 'img', 'aria-label': p.title } : { 'aria-hidden': 'true' }) },
-      [p.title ? h('title', p.title) : null, sombra && op ? h('path', { d: sombra, fill: 'currentColor', stroke: 'none', opacity: op }) : null, h('path', { d: linea })]);
+      [p.title ? h('title', p.title) : null, fondo ? h('path', { d: fondo, fill: 'currentColor', stroke: 'none', opacity: ${SOMBRA} }) : null, sombra && op ? h('path', { d: sombra, fill: 'currentColor', stroke: 'none', opacity: op }) : null, h('path', { d: linea })]);
   };
-  C.props = props;
+  C.props = grosor ? { ...props, strokeWidth: { ...props.strokeWidth, default: grosor } } : props;
   C.displayName = nombre;
   return C;
 }
 `);
-for (const i of lista) fs.writeFileSync(en('dist/vue/iconos', `${i.n}.js`), `import { crear } from '../crear.js';\nexport default /*#__PURE__*/ crear('${i.c}', '${i.linea}', '${i.sombra}');\n`);
+for (const i of lista) fs.writeFileSync(en('dist/vue/iconos', `${i.n}.js`), `import { crear } from '../crear.js';\nexport default /*#__PURE__*/ crear('${i.c}', '${i.linea}', '${i.sombra}'${i.grosor || i.fondo ? `, ${i.grosor ?? TRAZO}` : ''}${i.fondo ? `, '${i.fondo}'` : ''});\n`);
 const exp = lista.map(i => `export { default as ${i.c} } from './iconos/${i.n}.js';\n`).join('');
 fs.writeFileSync(en('dist/vue/index.js'), exp);
 fs.writeFileSync(en('dist/vue/all.js'), `import { h } from 'vue';\n${lista.map(i => `import ${i.c} from './iconos/${i.n}.js';\n`).join('')}export const icons = { ${lista.map(i => `'${i.n}': ${i.c}`).join(', ')} };
@@ -52,7 +52,7 @@ export declare const Icon: FunctionalComponent<IconProps & { name: IconName }>;
 `);
 
 // Catálogo
-const datos = JSON.stringify(lista.map(({ n, s, c, t, a, e, linea, sombra }) => ({ n, s, c, t, a, e, l: linea, o: sombra }))).replace(/</g, '\\u003c');
+const datos = JSON.stringify(lista.map(({ n, s, c, t, a, e, grosor: g, fondo: f, linea, sombra }) => ({ n, s, c, t, a, e, g, f, l: linea, o: sombra }))).replace(/</g, '\\u003c');
 const secs = JSON.stringify(inventario.filter(s => lista.some(i => i.s === s.id)).map(s => [s.id, s.original ?? 'Productos y módulos propios']));
 fs.writeFileSync(en('dist/catalogo.html'), fs.readFileSync(en('scripts/catalogo.plantilla.html'), 'utf8').replace('/*DATOS*/[]', () => datos).replace('/*SECCIONES*/[]', () => secs));
 console.log(`dist/ listo: ${lista.length} íconos`);

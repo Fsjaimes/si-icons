@@ -50,7 +50,8 @@ Un archivo por ícono, `iconos/<seccion>/<nombre>.json`:
 | `sin_sombra` | Motivo por el que no lleva sombra. Solo para signos sin área: flechas sueltas, letras, menús, comillas |
 
 Los íconos de `iconos/creados/` llevan además `autor` (usuario de GitHub de quien lo dibujó) y `etiquetas` (de 2 a 8 palabras para
-encontrarlo en el buscador, en español e inglés). No se registran en `inventario.json`.
+encontrarlo en el buscador, en español e inglés). No se registran en `inventario.json`. Los campos `grosor` (trazo de un solo ícono) y `fondo`
+(zona gris que se ve también sin sombra) están reservados a los retratos de `fsjaimes-inc`.
 
 Cada `contorno`, `trazos` y `sombra` empieza con `M` mayúscula. Dentro del path puedes usar comandos relativos.
 

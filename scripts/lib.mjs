@@ -20,7 +20,7 @@ export const CREADOS = 'creados';
 export const creados = (fs.existsSync(en('iconos', CREADOS)) ? fs.readdirSync(en('iconos', CREADOS)) : [])
   .filter(f => f.endsWith('.json') && !f.startsWith('.')).sort().map(f => {
     let d = {}; try { d = leer('iconos', CREADOS, f) ?? {}; } catch { /* leerIconos informa el error */ }
-    return { nombre: f.slice(0, -5), etiquetas: Array.isArray(d.etiquetas) ? d.etiquetas : [], autor: d.autor };
+    return { nombre: f.slice(0, -5), etiquetas: Array.isArray(d.etiquetas) ? d.etiquetas : [], autor: d.autor, tambien: Array.isArray(d.tambien) ? d.tambien : undefined };
   });
 if (creados.length) inventario.push({ id: CREADOS, original: null, iconos: creados.filter(i => !reservados.has(i.nombre)) });
 export const piezas = leer('piezas.json');
@@ -131,12 +131,12 @@ export function recortarSombra(d, x) {
 export function componer(ic, iconos) {
   const g = resolver(ic, iconos);
   const linea = redondear(unir(g.contorno, g.trazos));
-  return { linea, sombra: recortarSombra(g.sombra, g.x), g };
+  return { linea, sombra: recortarSombra(g.sombra, g.x), g, grosor: ic.grosor, fondo: ic.fondo && redondear(ic.fondo) };
 }
 
-export function svg({ linea, sombra }, { tam = 24, color = 'currentColor', op = SOMBRA, interior = false } = {}) {
-  const c = (sombra && op ? `<path d="${sombra}" fill="${color}" stroke="none" opacity="${op}"/>` : '') + `<path d="${linea}"/>`;
-  const a = `fill="none" stroke="${color}" stroke-width="${TRAZO}" stroke-linecap="round" stroke-linejoin="round"`;
+export function svg({ linea, sombra, grosor = TRAZO, fondo }, { tam = 24, color = 'currentColor', op = SOMBRA, interior = false } = {}) {
+  const c = (fondo ? `<path d="${fondo}" fill="${color}" stroke="none" opacity="${SOMBRA}"/>` : '') + (sombra && op ? `<path d="${sombra}" fill="${color}" stroke="none" opacity="${op}"/>` : '') + `<path d="${linea}"/>`;
+  const a = `fill="none" stroke="${color}" stroke-width="${grosor}" stroke-linecap="round" stroke-linejoin="round"`;
   return interior ? `<g ${a}>${c}</g>` : `<svg xmlns="http://www.w3.org/2000/svg" width="${tam}" height="${tam}" viewBox="0 0 24 24" ${a}>${c}</svg>`;
 }
 
