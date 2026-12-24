@@ -1,6 +1,6 @@
 # Sodeker Icons
 
-Librería de íconos propios de Sodeker: **1.030 íconos en 16 secciones**, con y sin sombra, para usar como componentes Vue 3, clases CSS o SVG.
+Librería de íconos originales: **1.030 íconos en 16 secciones**, con y sin sombra, para usar como componentes Vue 3, clases CSS o SVG.
 
 ![Muestra de íconos de la librería](docs/iconos.png)
 
@@ -130,4 +130,4 @@ node --input-type=module -e "import{protegidos,huella,en}from'./scripts/lib.mjs'
 
 ## Licencia
 
-© 2026 Sodeker. Todos los derechos reservados. El repositorio es público para consulta; usar, copiar, modificar o distribuir los íconos o el código requiere autorización escrita de Sodeker. Consulta el archivo [LICENSE](LICENSE).
+© 2026 [Fsjaimes](https://github.com/Fsjaimes). Todos los derechos reservados. El repositorio es público para consulta; usar, copiar, modificar o distribuir los íconos o el código requiere autorización escrita del autor. Consulta el archivo [LICENSE](LICENSE).
