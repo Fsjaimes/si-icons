@@ -19,8 +19,7 @@
     "validar": "node scripts/validar.mjs",
     "lamina": "node scripts/lamina.mjs",
     "estado": "node scripts/estado.mjs",
-    "build": "node scripts/build.mjs",
-    "prepare": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs"
   },
   "peerDependencies": { "vue": ">=3.3" },
   "peerDependenciesMeta": { "vue": { "optional": true } },
