@@ -1,6 +1,6 @@
 # Steven Icons
 
-Librería de íconos originales: **1.031 íconos en 16 secciones**, con y sin sombra, para usar como componentes Vue 3, clases CSS o SVG.
+Librería de íconos originales: **más de 1.100 íconos en 19 secciones**, con y sin sombra, para usar como componentes Vue 3, clases CSS o SVG.
 
 ![Muestra de íconos de la librería](docs/iconos.png)
 
@@ -109,7 +109,9 @@ Abre `dist/catalogo.html` en el navegador. Puedes buscar en español o inglés, 
 | Mapas y transporte | `mapas` | 85 | Lugares, rutas y vehículos |
 | Otros | `otros` | 41 | Objetos, deportes y naturaleza |
 | Clima | `clima` | 35 | Tiempo y temperatura |
-| Creados | `creados` | | Aportes de otras personas. Aparece con el primer ícono aprobado |
+| Vegetación | `vegetacion` | 43 | Plantas, flores, árboles y paisajes |
+| Comida | `comida` | 67 | Platos, panadería, frutas y dulces |
+| Creados | `creados` | | Aportes de otras personas, con su autor |
 
 ## Crear tu propio ícono
 
