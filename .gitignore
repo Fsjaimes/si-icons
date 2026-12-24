@@ -1,0 +1,5 @@
+node_modules/
+dist/
+laminas/
+*.tgz
+.DS_Store

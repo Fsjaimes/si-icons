@@ -1,0 +1,28 @@
+{
+  "name": "iconos-sodeker-lib",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Librería de íconos propios de Sodeker: SVG, clases CSS y componentes Vue 3",
+  "type": "module",
+  "files": ["dist"],
+  "sideEffects": ["*.css"],
+  "exports": {
+    ".": { "types": "./dist/vue/index.d.ts", "default": "./dist/vue/index.js" },
+    "./all": { "types": "./dist/vue/all.d.ts", "default": "./dist/vue/all.js" },
+    "./css": "./dist/css/iconos.css",
+    "./css/*": "./dist/css/*.css",
+    "./svg/*": "./dist/svg/*"
+  },
+  "scripts": {
+    "siguiente": "node scripts/siguiente.mjs",
+    "validar": "node scripts/validar.mjs",
+    "lamina": "node scripts/lamina.mjs",
+    "estado": "node scripts/estado.mjs",
+    "build": "node scripts/build.mjs",
+    "prepare": "node scripts/build.mjs"
+  },
+  "peerDependencies": { "vue": ">=3.3" },
+  "peerDependenciesMeta": { "vue": { "optional": true } },
+  "dependencies": {},
+  "devDependencies": { "@resvg/resvg-js": "2.6.2", "svgpath": "2.7.3", "vue": "^3.5.0" }
+}
