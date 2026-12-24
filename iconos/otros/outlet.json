@@ -1,0 +1,8 @@
+{
+  "nombre": "outlet",
+  "idea": "Enchufe de pared circular con dos ranuras verticales superiores y punto inferior de tierra",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M9 8v4M15 8v4M11.5 16.4a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 16.4h.01"
+}

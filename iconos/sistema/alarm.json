@@ -1,0 +1,6 @@
+{
+  "nombre": "alarm",
+  "idea": "Reloj despertador circular con dos campanas superiores y manecillas",
+  "contorno": "M4.5 13.2a7.5 7.5 0 1 1 15 0 7.5 7.5 0 1 1-15 0z",
+  "trazos": "M3.8 6.8a4.6 4.6 0 0 1 3.7-3.3M20.2 6.8a4.6 4.6 0 0 0-3.7-3.3M12 9.2v4l2.8 1.8"
+}

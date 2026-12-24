@@ -1,0 +1,6 @@
+{
+  "nombre": "globe",
+  "idea": "Globo terráqueo de escritorio montado en arco meridiano sobre base vertical",
+  "contorno": "M6.2 9.2a5.8 5.8 0 1 1 11.6 0 5.8 5.8 0 1 1-11.6 0z",
+  "trazos": "M6.5 10.6a7 3.5 0 0 0 11-2.8M17.6 3.8a8.4 8.4 0 0 1-11.2 11.6M12 17.6v2.9M8 20.5h8"
+}

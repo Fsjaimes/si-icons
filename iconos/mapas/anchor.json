@@ -1,0 +1,7 @@
+{
+  "nombre": "anchor",
+  "idea": "Ancla náutica con anilla superior, barra transversal y uñas curvas con puntas",
+  "contorno": "M9.8 5.7a2.2 2.2 0 1 1 4.4 0 2.2 2.2 0 1 1-4.4 0z",
+  "trazos": "M12 7.9v12.4M8.5 11h7M4.8 13.5a7.2 6.8 0 0 0 14.4 0M3.5 14.8l1.3-1.4 1.5 1.3M20.5 14.8l-1.3-1.4-1.5 1.3",
+  "x": 8.6
+}

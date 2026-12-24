@@ -1,0 +1,7 @@
+{
+  "nombre": "camera-off",
+  "idea": "Cámara fotográfica interrumpida por una barra diagonal de desactivado",
+  "contorno": "M9.2 4.5h6.3l1.3 2H19a2 2 0 0 1 2 2v7.8M3 7.6v9.9a2 2 0 0 0 2 2h10.5",
+  "trazos": "M8.8 12.6a3.4 3.4 0 0 0 3.8 3.8M3.5 3.5l17 17",
+  "sombra": "M9.2 4.5h6.3l1.3 2H19a2 2 0 0 1 2 2v7.8z"
+}

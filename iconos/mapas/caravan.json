@@ -1,0 +1,7 @@
+{
+  "nombre": "caravan",
+  "idea": "Caravana remolque de perfil hacia la derecha con ventana, puerta, enganche y una rueda",
+  "contorno": "M8.6 17.5H5a2 2 0 0 1-2-2V10a4 4 0 0 1 4-4h7.2a5 5 0 0 1 5 5v6.5h-5.8",
+  "trazos": "M19.2 17.5H21M8.6 17.5a2.4 2.4 0 1 1 4.8 0 2.4 2.4 0 1 1-4.8 0zM6.5 9.2h3.2a1 1 0 0 1 1 1v1.8a1 1 0 0 1-1 1H6.5a1 1 0 0 1-1-1v-1.8a1 1 0 0 1 1-1zM13.8 17.5v-6.8a1 1 0 0 1 1-1h1.4a1 1 0 0 1 1 1v6.8",
+  "sombra": "M5 17.5a2 2 0 0 1-2-2V10a4 4 0 0 1 4-4h7.2a5 5 0 0 1 5 5v6.5h-5.8a2.4 2.4 0 0 0-4.8 0z"
+}

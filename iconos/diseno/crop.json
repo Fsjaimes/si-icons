@@ -1,0 +1,6 @@
+{
+  "nombre": "crop",
+  "idea": "Marco de recorte con dos escuadras entrelazadas y cuatro extremos salientes",
+  "contorno": "M7 7h8.5A1.5 1.5 0 0 1 17 8.5V17H8.5A1.5 1.5 0 0 1 7 15.5z",
+  "trazos": "M7 3.5V7M3.5 7H7M17 17h3.5M17 17v3.5"
+}

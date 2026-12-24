@@ -1,0 +1,7 @@
+{
+  "nombre": "hearts",
+  "idea": "Dos corazones superpuestos con el mayor al frente y otro pequeño asomando arriba a la derecha",
+  "contorno": "M9.5 19.6l-4.6-4.6a3.4 3.4 0 0 1 4.6-5 3.4 3.4 0 0 1 4.6 5z",
+  "trazos": "M10.4 7.6a2.8 2.8 0 0 1 4.8-1.4 2.8 2.8 0 0 1 4.2 3.8l-3.2 3.2",
+  "x": 10.6
+}

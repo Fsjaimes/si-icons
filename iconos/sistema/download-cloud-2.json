@@ -1,0 +1,6 @@
+{
+  "nombre": "download-cloud-2",
+  "idea": "Nube abierta abajo con flecha saliendo hacia abajo",
+  "piezas": ["nube-abierta"],
+  "trazos": "M12 11.5V20M9.2 17.2L12 20l2.8-2.8"
+}

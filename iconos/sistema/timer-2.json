@@ -1,0 +1,7 @@
+{
+  "nombre": "timer-2",
+  "idea": "Cronómetro de cuenta regresiva con arco abierto superior izquierdo",
+  "contorno": "M12 6a7.5 7.5 0 1 1-7.5 7.5",
+  "trazos": "M9.5 3h5M12 3v3M5.8 9.2h.01M8.2 6.8h.01M12 13.5l2.8-3.2",
+  "sombra": "M12 6a7.5 7.5 0 1 1-7.5 7.5H12z"
+}

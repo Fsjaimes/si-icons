@@ -1,0 +1,6 @@
+{
+  "nombre": "wifi",
+  "idea": "Tres arcos concéntricos de señal inalámbrica sobre un punto inferior macizo",
+  "trazos": "M11.5 18.2a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 18.2h.01M8.8 15.4a4.5 4.5 0 0 1 6.4 0M6 12.6a8.5 8.5 0 0 1 12 0M3.2 9.8a12.5 12.5 0 0 1 17.6 0",
+  "sin_sombra": "Ondas de señal inalámbrica abiertas sin área cerrada"
+}

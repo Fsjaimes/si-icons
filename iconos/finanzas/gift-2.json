@@ -1,0 +1,6 @@
+{
+  "nombre": "gift-2",
+  "idea": "Paquete cuadrado de regalo con cinta en cruz y lazo abierto superior",
+  "contorno": "M5.5 7.5h13a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z",
+  "trazos": "M12 7.5v13M3.5 14h17M8 4l4 3.5L16 4"
+}

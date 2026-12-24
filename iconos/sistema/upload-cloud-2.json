@@ -1,0 +1,6 @@
+{
+  "nombre": "upload-cloud-2",
+  "idea": "Nube abierta abajo con flecha subiendo desde la base",
+  "piezas": ["nube-abierta"],
+  "trazos": "M12 20v-8.5M9.2 14.3L12 11.5l2.8 2.8"
+}

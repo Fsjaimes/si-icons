@@ -1,0 +1,6 @@
+{
+  "nombre": "loader-2",
+  "idea": "Indicador de carga formado por seis puntos macizos en órbita",
+  "trazos": "M11.5 4.5a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 4.5h.01M18 8.25a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM18.5 8.25h.01M18 15.75a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM18.5 15.75h.01M11.5 19.5a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 19.5h.01M5 15.75a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM5.5 15.75h.01M5 8.25a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM5.5 8.25h.01",
+  "sin_sombra": "Seis puntos macizos en círculo sin área interior"
+}

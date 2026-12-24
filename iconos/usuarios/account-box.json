@@ -1,0 +1,6 @@
+{
+  "nombre": "account-box",
+  "idea": "Cuadro contenedor con busto de usuario centrado",
+  "piezas": ["cuadro"],
+  "trazos": "M9.4 9.5a2.6 2.6 0 1 1 5.2 0 2.6 2.6 0 1 1-5.2 0zM6.6 20.5a5.6 5.2 0 0 1 10.8 0"
+}

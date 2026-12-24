@@ -1,0 +1,6 @@
+{
+  "nombre": "git-repository-commits",
+  "idea": "Libro de repositorio con línea vertical y nodo circular de confirmación en la portada",
+  "contorno": "M6.8 3.5h11a1.7 1.7 0 0 1 1.7 1.7v15.3H6.8a2.3 2.3 0 0 1-2.3-2.3V5.8a2.3 2.3 0 0 1 2.3-2.3z",
+  "trazos": "M4.5 18.2a2 2 0 0 1 2-2h13M8.2 3.5v12.7M11.7 9.8a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0zM13.8 3.5v4.2M13.8 11.9v4.3"
+}

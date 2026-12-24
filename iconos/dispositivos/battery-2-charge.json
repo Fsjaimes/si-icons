@@ -1,0 +1,8 @@
+{
+  "nombre": "battery-2-charge",
+  "idea": "Batería vertical con símbolo de rayo eléctrico centrado en su interior",
+  "piezas": [
+    "bateria-vertical"
+  ],
+  "trazos": "M12.6 9.2l-3 4.2h4.8l-3 4.2"
+}

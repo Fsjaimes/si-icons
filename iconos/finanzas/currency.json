@@ -1,0 +1,6 @@
+{
+  "nombre": "currency",
+  "idea": "Billete de papel horizontal con círculo central y puntos laterales",
+  "contorno": "M5 5.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z",
+  "trazos": "M9.2 12a2.8 2.8 0 1 1 5.6 0 2.8 2.8 0 1 1-5.6 0zM6.2 12h.01M17.8 12h.01"
+}

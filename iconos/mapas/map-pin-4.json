@@ -1,0 +1,6 @@
+{
+  "nombre": "map-pin-4",
+  "idea": "Marcador cuadrado redondeado con punta inferior triangular y círculo central",
+  "contorno": "M7 3.5h10a2.5 2.5 0 0 1 2.5 2.5v7a2.5 2.5 0 0 1-2.5 2.5h-2.5L12 20.5l-2.5-5H7A2.5 2.5 0 0 1 4.5 13V6A2.5 2.5 0 0 1 7 3.5z",
+  "trazos": "M9.8 9.5a2.2 2.2 0 1 1 4.4 0 2.2 2.2 0 1 1-4.4 0z"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "contrast",
+  "idea": "Círculo dividido verticalmente con tres franjas horizontales de contraste en la mitad derecha",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M12 3v18M12 8.5h8.3M12 12h9M12 15.5h8.3"
+}

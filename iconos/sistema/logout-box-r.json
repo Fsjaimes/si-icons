@@ -1,0 +1,8 @@
+{
+  "nombre": "logout-box-r",
+  "idea": "Marco cuadrado abierto a la derecha con flecha saliendo hacia la derecha",
+  "contorno": "M14 3.5H6A2.5 2.5 0 0 0 3.5 6v12A2.5 2.5 0 0 0 6 20.5h8",
+  "trazos": "M9.5 12h11M17 8.5L20.5 12 17 15.5",
+  "sombra": "M14 3.5H6A2.5 2.5 0 0 0 3.5 6v12A2.5 2.5 0 0 0 6 20.5h8Q11.2 12 14 3.5z",
+  "x": 7.4
+}

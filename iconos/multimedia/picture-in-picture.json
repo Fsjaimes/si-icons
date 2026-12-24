@@ -1,0 +1,6 @@
+{
+  "nombre": "picture-in-picture",
+  "idea": "Pantalla panorámica con una ventana flotante anidada en la esquina inferior derecha",
+  "contorno": "M5.2 4.5h13.6A2.2 2.2 0 0 1 21 6.7v10.6a2.2 2.2 0 0 1-2.2 2.2H5.2A2.2 2.2 0 0 1 3 17.3V6.7a2.2 2.2 0 0 1 2.2-2.2z",
+  "trazos": "M12.6 11.4h4.2a1.1 1.1 0 0 1 1.1 1.1v2.8a1.1 1.1 0 0 1-1.1 1.1h-4.2a1.1 1.1 0 0 1-1.1-1.1v-2.8a1.1 1.1 0 0 1 1.1-1.1z"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "flight-takeoff",
+  "idea": "Avión de perfil despegando inclinado hacia arriba a la derecha sobre una pista horizontal",
+  "contorno": "M3.6 11.4l1.8-.5 1.8 1.6 3.5-1-2.5-5 2-.6 4.4 4.5 4.2-1.2a1.3 1.3 0 0 1 .7 2.5L5.2 15.8z",
+  "trazos": "M3.5 19.5h17"
+}

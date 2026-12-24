@@ -1,0 +1,5 @@
+{
+  "nombre": "calculator",
+  "idea": "Calculadora vertical con pantalla superior y teclado numérico",
+  "deriva": { "de": "accounting" }
+}

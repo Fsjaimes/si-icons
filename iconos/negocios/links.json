@@ -1,0 +1,6 @@
+{
+  "nombre": "links",
+  "idea": "Dos eslabones horizontales de cadena unidos por un trazo central",
+  "trazos": "M10 8H7a4 4 0 0 0 0 8h3M14 8h3a4 4 0 0 1 0 8h-3M8.5 12h7",
+  "sin_sombra": "Eslabones abiertos de cadena sin área cerrada"
+}

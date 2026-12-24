@@ -1,0 +1,7 @@
+{
+  "nombre": "play-list",
+  "idea": "Lista de tres pistas con un triángulo de reproducción en la esquina inferior derecha",
+  "contorno": "M14.6 12.2a.8.8 0 0 1 1.24-.67l4.4 2.8a.8.8 0 0 1 0 1.34l-4.4 2.8a.8.8 0 0 1-1.24-.67z",
+  "trazos": "M4 6h16M4 12h7M4 18h7",
+  "x": 18.2
+}

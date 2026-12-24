@@ -1,0 +1,6 @@
+{
+  "nombre": "lock",
+  "idea": "Candado clásico rectangular con arco superior y cerradura central",
+  "contorno": "M6.7 10h10.6a2.2 2.2 0 0 1 2.2 2.2v6.1a2.2 2.2 0 0 1-2.2 2.2H6.7a2.2 2.2 0 0 1-2.2-2.2v-6.1A2.2 2.2 0 0 1 6.7 10z",
+  "trazos": "M7.8 10V7.7a4.2 4.2 0 0 1 8.4 0V10M12 13.8v2.8"
+}

@@ -1,0 +1,7 @@
+{
+  "nombre": "bus-wifi",
+  "idea": "Autobús de perfil hacia la derecha con dos ondas inalámbricas wifi sobre el techo",
+  "contorno": "M5 18.2H3V11a1.8 1.8 0 0 1 1.8-1.8h14A2.2 2.2 0 0 1 21 11.4v6.8h-2",
+  "trazos": "M9 18.2h6M3 13.8h18M9.4 6.6a4.2 4.2 0 0 1 5.2 0M7.4 4.1a7.4 7.4 0 0 1 9.2 0M5 18.2a2 2 0 1 1 4 0 2 2 0 1 1-4 0zM15 18.2a2 2 0 1 1 4 0 2 2 0 1 1-4 0z",
+  "sombra": "M3 18.2V11a1.8 1.8 0 0 1 1.8-1.8h14A2.2 2.2 0 0 1 21 11.4v6.8h-2a2 2 0 0 0-4 0H9a2 2 0 0 0-4 0z"
+}

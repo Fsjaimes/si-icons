@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-3",
+  "idea": "Mosaico de diseño con bloque ancho superior y dos paneles contiguos abajo",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M3.5 12h17M12 12v8.5"
+}

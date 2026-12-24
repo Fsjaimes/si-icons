@@ -1,0 +1,6 @@
+{
+  "nombre": "mv",
+  "idea": "Pantalla de video musical con corcheas dobles ligadas en su interior",
+  "contorno": "M5.5 4h13A2.5 2.5 0 0 1 21 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-11A2.5 2.5 0 0 1 5.5 4z",
+  "trazos": "M7 15.2a1.7 1.7 0 1 1 3.4 0 1.7 1.7 0 1 1-3.4 0zM13.6 14.2a1.7 1.7 0 1 1 3.4 0 1.7 1.7 0 1 1-3.4 0zM10.4 15.2v-7l6.6-1v7"
+}

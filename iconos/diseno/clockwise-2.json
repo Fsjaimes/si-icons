@@ -1,0 +1,6 @@
+{
+  "nombre": "clockwise-2",
+  "idea": "Tarjeta rectangular horizontal con flecha arqueada superior girando en sentido horario",
+  "contorno": "M5.8 12.2h12.4a1.8 1.8 0 0 1 1.8 1.8v4.2a1.8 1.8 0 0 1-1.8 1.8H5.8A1.8 1.8 0 0 1 4 18.2V14a1.8 1.8 0 0 1 1.8-1.8z",
+  "trazos": "M6.2 8.5a7.8 4.8 0 0 1 11.6 0M15.2 8.8H18V6"
+}

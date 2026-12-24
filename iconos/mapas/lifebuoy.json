@@ -1,0 +1,8 @@
+{
+  "nombre": "lifebuoy",
+  "idea": "Flotador salvavidas circular con anillo interior y cuatro franjas diagonales",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M7.8 12a4.2 4.2 0 1 1 8.4 0 4.2 4.2 0 1 1-8.4 0zM15 9l3.36-3.36M15 15l3.36 3.36M9 15l-3.36 3.36M9 9L5.64 5.64"
+}

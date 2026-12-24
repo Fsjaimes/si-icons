@@ -1,0 +1,6 @@
+{
+  "nombre": "briefcase-3",
+  "idea": "Cartera mensajera horizontal con solapa en ángulo suave",
+  "contorno": "M5.5 7.5h13A2.5 2.5 0 0 1 21 10v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18v-8a2.5 2.5 0 0 1 2.5-2.5z",
+  "trazos": "M8.5 7.5v-2a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v2M3.4 11.2l7.6 3.3a2.4 2.4 0 0 0 2 0l7.6-3.3"
+}

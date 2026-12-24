@@ -1,0 +1,6 @@
+{
+  "nombre": "markup",
+  "idea": "Resaltador vertical con punta biselada dibujando una franja horizontal inferior",
+  "contorno": "M8 3.5h8a1.5 1.5 0 0 1 1.5 1.5v5.5l-3 3.8v2.2l-5 1.3v-3.5l-3-3.8V5A1.5 1.5 0 0 1 8 3.5z",
+  "trazos": "M6.5 10.5h11M4.5 20.5h15"
+}

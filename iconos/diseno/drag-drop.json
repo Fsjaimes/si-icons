@@ -1,0 +1,7 @@
+{
+  "nombre": "drag-drop",
+  "idea": "Ranura discontinua superior izquierda con tarjeta sólida arrastrada y puntos de agarre",
+  "contorno": "M11.5 9.5h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z",
+  "trazos": "M3.5 7.5v-2a2 2 0 0 1 2-2h2M10.5 3.5h2a2 2 0 0 1 2 2v1M3.5 11v1.5a2 2 0 0 0 2 2h1M13.2 13.2h.01M16.8 13.2h.01M13.2 16.8h.01M16.8 16.8h.01",
+  "x": 16.6
+}

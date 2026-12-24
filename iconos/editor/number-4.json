@@ -1,0 +1,7 @@
+{
+  "nombre": "number-4",
+  "idea": "Dígito tipográfico 4 con triángulo cerrado sombreado y asta vertical",
+  "contorno": "M14.5 4.5L6.5 15h8z",
+  "trazos": "M14.5 15v4.5M14.5 15h3",
+  "x": 10.6
+}

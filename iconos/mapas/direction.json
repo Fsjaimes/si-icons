@@ -1,0 +1,6 @@
+{
+  "nombre": "direction",
+  "idea": "Señal vial en forma de rombo redondeado con flecha de giro hacia la derecha",
+  "contorno": "M10.7 3.8a1.8 1.8 0 0 1 2.6 0l6.9 6.9a1.8 1.8 0 0 1 0 2.6l-6.9 6.9a1.8 1.8 0 0 1-2.6 0l-6.9-6.9a1.8 1.8 0 0 1 0-2.6z",
+  "trazos": "M9.5 15.2v-2.4a2 2 0 0 1 2-2H15M12.8 8.6l2.4 2.2-2.4 2.2"
+}

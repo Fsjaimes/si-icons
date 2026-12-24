@@ -1,0 +1,6 @@
+{
+  "nombre": "close-circle",
+  "idea": "Círculo contenedor con aspa de cierre centrada",
+  "piezas": ["circulo"],
+  "trazos": "M9 9l6 6M15 9l-6 6"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "calendar-check",
+  "idea": "Calendario con marca de verificación centrada",
+  "piezas": ["calendario"],
+  "trazos": "M8.8 15.2l2.2 2.2 4.4-4.6"
+}

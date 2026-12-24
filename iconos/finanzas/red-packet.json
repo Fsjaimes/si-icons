@@ -1,0 +1,6 @@
+{
+  "nombre": "red-packet",
+  "idea": "Sobre vertical tradicional con solapa curva y sello circular central",
+  "contorno": "M7 3.5h10a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z",
+  "trazos": "M10 10.5a2 2 0 1 1 4 0 2 2 0 1 1-4 0zM5 8.5c1.8 1.2 3.5 1.8 5 2M19 8.5c-1.8 1.2-3.5 1.8-5 2"
+}

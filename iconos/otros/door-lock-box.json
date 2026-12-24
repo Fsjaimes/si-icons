@@ -1,0 +1,8 @@
+{
+  "nombre": "door-lock-box",
+  "idea": "Placa cuadrada de cerradura de puerta con ojo de cerradura vertical centrado",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M9.9 10.2a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0zM12 12.3v4.2"
+}

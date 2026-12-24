@@ -1,0 +1,6 @@
+{
+  "nombre": "file-zip",
+  "idea": "Hoja de archivo comprimido con dientes de cremallera escalonados",
+  "piezas": ["archivo"],
+  "trazos": "M9 6.5h2M11 9.5h2M9 12.5h2M11 15.5h2M9 18.2h2"
+}

@@ -1,0 +1,5 @@
+{
+  "nombre": "more-2",
+  "idea": "Tres puntos redondos alineados en vertical",
+  "deriva": { "de": "more", "giro": 90 }
+}

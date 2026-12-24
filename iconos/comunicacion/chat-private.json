@@ -1,0 +1,5 @@
+{
+  "nombre": "chat-private",
+  "idea": "Burbuja de chat abierta abajo a la derecha con candado de privacidad",
+  "piezas": ["chat-abierto", "mod-lock"]
+}

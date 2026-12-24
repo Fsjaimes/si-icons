@@ -1,0 +1,5 @@
+{
+  "nombre": "file-warning",
+  "idea": "Hoja abierta abajo a la derecha con signo de advertencia",
+  "piezas": ["archivo-abierto", "mod-warning"]
+}

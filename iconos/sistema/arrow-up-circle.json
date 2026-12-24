@@ -1,0 +1,5 @@
+{
+  "nombre": "arrow-up-circle",
+  "idea": "Círculo contenedor con flecha apuntando hacia arriba",
+  "deriva": { "de": "arrow-right-circle", "giro": 270 }
+}

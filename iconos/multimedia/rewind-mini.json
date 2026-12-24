@@ -1,0 +1,5 @@
+{
+  "nombre": "rewind-mini",
+  "idea": "Doble triángulo compacto apuntando a la izquierda para retroceso rápido pequeño",
+  "contorno": "M18 8.6a.9.9 0 0 0-1.4-.75L12 11.1V8.6a.9.9 0 0 0-1.4-.75l-4.4 3.4a.9.9 0 0 0 0 1.5l4.4 3.4a.9.9 0 0 0 1.4-.75v-2.5l4.6 3.25a.9.9 0 0 0 1.4-.75z"
+}

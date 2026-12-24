@@ -1,0 +1,6 @@
+{
+  "nombre": "pause-mini",
+  "idea": "Dos líneas verticales compactas en paralelo para pausa en tamaño pequeño",
+  "trazos": "M9.4 7.5v9M14.6 7.5v9",
+  "sin_sombra": "Barras compactas de pausa sin área cerrada"
+}

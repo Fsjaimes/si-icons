@@ -1,0 +1,6 @@
+{
+  "nombre": "exchange-funds",
+  "idea": "Dos flechas circulares de cambio rodeando una línea de tendencia de fondos",
+  "trazos": "M4.4 8.2a8.5 8.5 0 0 1 15.2 0M20 4.6l-.4 3.6-3.6-.4M19.6 15.8a8.5 8.5 0 0 1-15.2 0M4 19.4l.4-3.6 3.6.4M8.2 14.2l2.6-2.8 1.8 1.6 3.2-3.4M13.2 9.6h2.6v2.6",
+  "sin_sombra": "Flechas abiertas y línea de tendencia sin área cerrada"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "code-box",
+  "idea": "Cuadro redondeado con corchetes angulares de código centrados",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M9.6 9.2L6.8 12l2.8 2.8M14.4 9.2l2.8 2.8-2.8 2.8"
+}

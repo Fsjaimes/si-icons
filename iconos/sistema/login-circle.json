@@ -1,0 +1,7 @@
+{
+  "nombre": "login-circle",
+  "idea": "Círculo abierto a la izquierda con flecha entrando hacia la derecha",
+  "contorno": "M6 5.29a9 9 0 1 1 0 13.42",
+  "trazos": "M3.5 12h11M11 8.5L14.5 12 11 15.5",
+  "sombra": "M6 5.29a9 9 0 1 1 0 13.42z"
+}

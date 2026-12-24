@@ -1,0 +1,5 @@
+{
+  "nombre": "arrow-drop-down",
+  "idea": "Triángulo desplegable redondeado apuntando hacia abajo",
+  "deriva": { "de": "arrow-drop-right", "giro": 90 }
+}

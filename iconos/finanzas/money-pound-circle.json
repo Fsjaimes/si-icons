@@ -1,0 +1,6 @@
+{
+  "nombre": "money-pound-circle",
+  "idea": "Círculo contenedor con símbolo de libra esterlina centrado",
+  "piezas": ["circulo"],
+  "trazos": "M14.8 9.2a2.4 2.4 0 0 0-4.6.8v6.2H15M8.8 12.6h4.8"
+}

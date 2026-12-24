@@ -1,0 +1,7 @@
+{
+  "nombre": "skip-forward-mini",
+  "idea": "Triángulo compacto hacia la derecha seguido de una barra vertical de salto",
+  "contorno": "M6.8 8.3a.9.9 0 0 1 1.38-.76l6 3.7a.9.9 0 0 1 0 1.52l-6 3.7a.9.9 0 0 1-1.38-.76z",
+  "trazos": "M17.4 7.5v9",
+  "x": 10.4
+}

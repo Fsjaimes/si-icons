@@ -1,0 +1,8 @@
+{
+  "nombre": "compass-2",
+  "idea": "Brújula circular con cuatro marcas cardinales en el borde y aguja vertical",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M12 3v2M12 19v2M3 12h2M19 12h2M12 7.2L14 12l-2 4.8L10 12z"
+}

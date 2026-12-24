@@ -1,0 +1,8 @@
+{
+  "nombre": "share-circle",
+  "idea": "Círculo abierto arriba a la derecha con flecha diagonal saliente",
+  "contorno": "M9.9 4.15a8.5 8.5 0 1 0 9.95 9.95",
+  "trazos": "M11.5 12.5l9-9M15 3.5h5.5V9",
+  "sombra": "M9.9 4.15a8.5 8.5 0 1 0 9.95 9.95A8.5 8.5 0 0 1 9.9 4.15z",
+  "x": 11.5
+}

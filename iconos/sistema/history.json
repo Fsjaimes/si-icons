@@ -1,0 +1,7 @@
+{
+  "nombre": "history",
+  "idea": "Reloj con flecha circular en sentido antihorario de historial",
+  "contorno": "M4.8 8.4a8 8 0 1 1 .8 8.4",
+  "trazos": "M4.4 4.4l.4 4 4-.4M12 7.8V12l3 2",
+  "sombra": "M4 12a8 8 0 1 1 16 0 8 8 0 1 1-16 0z"
+}

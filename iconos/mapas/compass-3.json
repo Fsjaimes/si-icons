@@ -1,0 +1,8 @@
+{
+  "nombre": "compass-3",
+  "idea": "Brújula náutica con rosa de los vientos de cuatro puntas dentro del círculo",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M12 5.8l1.8 4.4L18.2 12l-4.4 1.8L12 18.2l-1.8-4.4L5.8 12l4.4-1.8z"
+}

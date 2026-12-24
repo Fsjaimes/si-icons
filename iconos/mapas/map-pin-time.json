@@ -1,0 +1,8 @@
+{
+  "nombre": "map-pin-time",
+  "idea": "Marcador de mapa con manecillas de reloj centradas indicando tiempo de recorrido",
+  "piezas": [
+    "pin"
+  ],
+  "trazos": "M12 7.4v3l2.4 1.6"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "sensor",
+  "idea": "Módulo sensor electrónico rectangular con placas internas y dos ondas de detección arriba",
+  "contorno": "M7.5 10.2h9a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-5.8a2 2 0 0 1 2-2z",
+  "trazos": "M10 13.4v3.4M14 13.4v3.4M9 7.2a4.5 4.5 0 0 1 6 0M6.2 4.6a8.5 8.5 0 0 1 11.6 0"
+}

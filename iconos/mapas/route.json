@@ -1,0 +1,6 @@
+{
+  "nombre": "route",
+  "idea": "Trayecto en forma de S conectando un nodo circular inferior izquierdo con otro superior derecho",
+  "contorno": "M3.4 17.8a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0zM16.4 6.2a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0z",
+  "trazos": "M7.6 17.8h4.2a2.8 2.8 0 0 0 0-5.6h-1.6a2.8 2.8 0 0 1 0-5.6h6.2"
+}

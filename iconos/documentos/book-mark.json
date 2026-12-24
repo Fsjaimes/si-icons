@@ -1,0 +1,6 @@
+{
+  "nombre": "book-mark",
+  "idea": "Libro cerrado con lomo inferior y cinta de marcapáginas superior",
+  "contorno": "M6.5 3.5h12A1.5 1.5 0 0 1 20 5v15.5H6.5a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z",
+  "trazos": "M4.5 18.5a2 2 0 0 1 2-2H20M11.5 3.5V11l2.2-1.8L16 11V3.5"
+}

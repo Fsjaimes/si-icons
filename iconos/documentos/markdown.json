@@ -1,0 +1,6 @@
+{
+  "nombre": "markdown",
+  "idea": "Marco rectangular con letra M y flecha hacia abajo de Markdown",
+  "contorno": "M5.5 5h13A2.5 2.5 0 0 1 21 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5v-9A2.5 2.5 0 0 1 5.5 5z",
+  "trazos": "M5.8 14.8V9.2l2.8 3.2 2.8-3.2v5.6M16.4 9.2v5.6M14.6 12.8l1.8 2 1.8-2"
+}

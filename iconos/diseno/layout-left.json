@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-left",
+  "idea": "Marco cuadrado con una barra lateral estrecha a la izquierda",
+  "deriva": {
+    "de": "layout-top",
+    "giro": 270
+  }
+}

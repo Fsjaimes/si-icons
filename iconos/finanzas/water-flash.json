@@ -1,0 +1,6 @@
+{
+  "nombre": "water-flash",
+  "idea": "Gota de agua redondeada con un rayo eléctrico en su interior",
+  "contorno": "M12 3.2c3.5 4.2 6.8 7.6 6.8 11a6.8 6.8 0 0 1-13.6 0c0-3.4 3.3-6.8 6.8-11z",
+  "trazos": "M12.8 10.5L10 14.4h4l-2.8 3.9"
+}

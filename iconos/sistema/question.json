@@ -1,0 +1,6 @@
+{
+  "nombre": "question",
+  "idea": "Círculo contenedor con signo de interrogación",
+  "piezas": ["circulo"],
+  "trazos": "M9.5 9.2a2.6 2.6 0 0 1 5.1.8c0 1.6-2.6 2-2.6 3.3M12 16.5h.01"
+}

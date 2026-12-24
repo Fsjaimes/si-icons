@@ -1,0 +1,8 @@
+{
+  "nombre": "gradienter",
+  "idea": "Nivel de burbuja circular con línea de horizonte dividida alrededor de una burbuja central",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M3 12h6.8M14.2 12H21M9.8 12a2.2 2.2 0 1 1 4.4 0 2.2 2.2 0 1 1-4.4 0z"
+}

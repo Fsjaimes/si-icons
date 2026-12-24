@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-top-2",
+  "idea": "Marco cuadrado con un panel flotante horizontal separado en la zona superior",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M7.7 6.4h8.6a1.1 1.1 0 0 1 1.1 1.1v1.6a1.1 1.1 0 0 1-1.1 1.1H7.7a1.1 1.1 0 0 1-1.1-1.1V7.5a1.1 1.1 0 0 1 1.1-1.1z"
+}

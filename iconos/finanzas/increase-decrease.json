@@ -1,0 +1,6 @@
+{
+  "nombre": "increase-decrease",
+  "idea": "Cuadro contenedor con signos más y menos separados por diagonal",
+  "piezas": ["cuadro"],
+  "trazos": "M7 8.8h3.6M8.8 7v3.6M13.4 15.2H17M8.2 16l7.6-8"
+}

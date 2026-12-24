@@ -1,0 +1,6 @@
+{
+  "nombre": "archive-drawer",
+  "idea": "Archivador de dos cajones apilados con tiradores centrados",
+  "contorno": "M5.5 3.5h13A2.5 2.5 0 0 1 21 6v12a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18V6a2.5 2.5 0 0 1 2.5-2.5z",
+  "trazos": "M3 12h18M9.8 7.8h4.4M9.8 16.2h4.4"
+}

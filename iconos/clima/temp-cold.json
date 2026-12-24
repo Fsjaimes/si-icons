@@ -1,0 +1,7 @@
+{
+  "nombre": "temp-cold",
+  "idea": "Termómetro con nivel bajo en el bulbo y pequeño copo de frío a la derecha",
+  "contorno": "M7.6 5.4a2.2 2.2 0 0 1 4.4 0v7.9a3.8 3.8 0 1 1-4.4 0z",
+  "trazos": "M9.3 16.8a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM9.8 16.8h.01M17.6 6v4.8M15.5 7.2l4.2 2.4M19.7 7.2l-4.2 2.4",
+  "x": 10.6
+}

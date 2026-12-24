@@ -1,0 +1,6 @@
+{
+  "nombre": "strikethrough-2",
+  "idea": "Letra S interrumpida arriba y abajo de una barra horizontal de tachado",
+  "trazos": "M16.4 8.2C16.1 5.8 14.3 4.3 12 4.3c-2.5 0-4.3 1.5-4.3 3.7 0 .5.1 1 .3 1.4M16 14.6c.2.4.3.9.3 1.4 0 2.2-1.8 3.7-4.3 3.7-2.3 0-4.1-1.5-4.4-3.9M3.5 12h17",
+  "sin_sombra": "Letra tachada abierta sin área cerrada"
+}

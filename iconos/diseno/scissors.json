@@ -1,0 +1,7 @@
+{
+  "nombre": "scissors",
+  "idea": "Tijeras abiertas en horizontal con dos anillas izquierdas y cuchillas cruzadas hacia la derecha",
+  "contorno": "M3.7 6.8a2.8 2.8 0 1 1 5.6 0 2.8 2.8 0 1 1-5.6 0zM3.7 17.2a2.8 2.8 0 1 1 5.6 0 2.8 2.8 0 1 1-5.6 0z",
+  "trazos": "M8.6 8.8L20 17.5M8.6 15.2L20 6.5",
+  "x": 7
+}

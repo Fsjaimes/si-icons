@@ -1,0 +1,6 @@
+{
+  "nombre": "chat-smile",
+  "idea": "Burbuja de chat clásica con sonrisa curva centrada",
+  "piezas": ["chat"],
+  "trazos": "M8.5 10.2a4.2 3.5 0 0 0 7 0"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "price-tag-2",
+  "idea": "Etiqueta colgante vertical con parte superior biselada, ojal y dos líneas",
+  "contorno": "M7.5 7.5L11 3.8a1.4 1.4 0 0 1 2 0l3.5 3.7a2 2 0 0 1 .5 1.3V19a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V8.8a2 2 0 0 1 .5-1.3z",
+  "trazos": "M12 8h.01M9.5 12.8h5M9.5 16.2h3.5"
+}

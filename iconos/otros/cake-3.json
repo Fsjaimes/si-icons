@@ -1,0 +1,6 @@
+{
+  "nombre": "cake-3",
+  "idea": "Porción triangular de tarta con relleno horizontal y una cereza redonda en la cima",
+  "contorno": "M4 11.5l11.2-3.2L20 11.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z",
+  "trazos": "M4 11.5h16M4 15.8h16M9.9 6.8a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0zM12 4.7c.6-1 1.6-1.4 2.6-1.2"
+}

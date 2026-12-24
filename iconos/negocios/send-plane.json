@@ -1,0 +1,6 @@
+{
+  "nombre": "send-plane",
+  "idea": "Avión de papel diagonal apuntando arriba a la derecha con pliegue central",
+  "contorno": "M20.4 3.6L3.5 10.5l6.8 3.2 3.2 6.8z",
+  "trazos": "M10.3 13.7L20.4 3.6"
+}

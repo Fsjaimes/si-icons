@@ -1,0 +1,6 @@
+{
+  "nombre": "barcode-box",
+  "idea": "Etiqueta panorámica redondeada con cuatro barras verticales de código en el centro",
+  "contorno": "M5.2 5h13.6A2.2 2.2 0 0 1 21 7.2v9.6a2.2 2.2 0 0 1-2.2 2.2H5.2A2.2 2.2 0 0 1 3 16.8V7.2A2.2 2.2 0 0 1 5.2 5z",
+  "trazos": "M7 8.5v7M10.3 8.5v7M13.7 8.5v7M17 8.5v7"
+}

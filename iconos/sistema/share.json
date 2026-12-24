@@ -1,0 +1,6 @@
+{
+  "nombre": "share",
+  "idea": "Tres nodos circulares conectados en red para compartir",
+  "contorno": "M3.2 12a2.6 2.6 0 1 1 5.2 0 2.6 2.6 0 1 1-5.2 0zM15 6.2a2.6 2.6 0 1 1 5.2 0 2.6 2.6 0 1 1-5.2 0zM15 17.8a2.6 2.6 0 1 1 5.2 0 2.6 2.6 0 1 1-5.2 0z",
+  "trazos": "M8.13 10.85l7.14-3.5M8.13 13.15l7.14 3.5"
+}

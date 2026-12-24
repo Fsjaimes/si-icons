@@ -1,0 +1,6 @@
+{
+  "nombre": "slideshow-2",
+  "idea": "Pantalla de presentación sobre trípode con gráfica de tendencia",
+  "contorno": "M4.5 4.5h15v9.5a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2z",
+  "trazos": "M3 4.5h18M9 16l-2.5 4.5M15 16l2.5 4.5M8 12l2.4-2.4 2 1.6 3.6-3.4"
+}

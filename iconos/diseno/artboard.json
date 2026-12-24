@@ -1,0 +1,6 @@
+{
+  "nombre": "artboard",
+  "idea": "Lienzo cuadrado central con ocho guías de corte saliendo de las cuatro esquinas",
+  "contorno": "M6.8 6.8h10.4v10.4H6.8z",
+  "trazos": "M6.8 3.5v3.3M17.2 3.5v3.3M6.8 17.2v3.3M17.2 17.2v3.3M3.5 6.8h3.3M17.2 6.8h3.3M3.5 17.2h3.3M17.2 17.2h3.3"
+}

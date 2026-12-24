@@ -1,0 +1,8 @@
+{
+  "nombre": "volume-vibrate",
+  "idea": "Altavoz con onda vertical en zigzag a la derecha indicando vibración",
+  "piezas": [
+    "altavoz"
+  ],
+  "trazos": "M16 6l2.6 3-2.6 3 2.6 3-2.6 3"
+}

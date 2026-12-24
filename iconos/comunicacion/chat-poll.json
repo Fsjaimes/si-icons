@@ -1,0 +1,5 @@
+{
+  "nombre": "chat-poll",
+  "idea": "Burbuja de chat abierta abajo a la derecha con gráfica de barras de encuesta",
+  "piezas": ["chat-abierto", "mod-chart"]
+}

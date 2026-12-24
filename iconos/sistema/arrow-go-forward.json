@@ -1,0 +1,5 @@
+{
+  "nombre": "arrow-go-forward",
+  "idea": "Flecha curva en forma de U apuntando hacia adelante",
+  "deriva": { "de": "arrow-go-back", "espejo": "x" }
+}

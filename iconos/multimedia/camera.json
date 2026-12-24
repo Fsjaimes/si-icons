@@ -1,0 +1,6 @@
+{
+  "nombre": "camera",
+  "idea": "Cámara fotográfica clásica con visor superior trapezoidal y lente circular central",
+  "contorno": "M8.5 4.5h7l1.3 2H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2.2z",
+  "trazos": "M8.6 13a3.4 3.4 0 1 1 6.8 0 3.4 3.4 0 1 1-6.8 0z"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "surround-sound",
+  "idea": "Fuente sonora circular central rodeada por doble par de ondas envolventes simétricas",
+  "contorno": "M9.7 12a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0z",
+  "trazos": "M8.1 8.1a5.5 5.5 0 0 0 0 7.8M15.9 8.1a5.5 5.5 0 0 1 0 7.8M5.8 5.8a8.8 8.8 0 0 0 0 12.4M18.2 5.8a8.8 8.8 0 0 1 0 12.4"
+}

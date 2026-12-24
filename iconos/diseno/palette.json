@@ -1,0 +1,6 @@
+{
+  "nombre": "palette",
+  "idea": "Paleta de pintor arriñonada con muesca para el pulgar y cuatro puntos de color",
+  "contorno": "M12 3.5a8.5 8.5 0 1 0 0 17h1.4a2.2 2.2 0 0 0 1.6-3.7 2.2 2.2 0 0 1 1.6-3.7h1.6a2.3 2.3 0 0 0 2.3-2.3A8.5 8.5 0 0 0 12 3.5z",
+  "trazos": "M7.5 12.6a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM8 12.6h.01M9 8.2a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM9.5 8.2h.01M13.3 7.6a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM13.8 7.6h.01M16.3 9.8a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM16.8 9.8h.01"
+}

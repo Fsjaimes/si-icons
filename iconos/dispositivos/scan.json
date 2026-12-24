@@ -1,0 +1,6 @@
+{
+  "nombre": "scan",
+  "idea": "Documento dividido en dos bloques redondeados atravesado en el centro por una línea de escaneo",
+  "contorno": "M7.3 4.5h9.4a1.8 1.8 0 0 1 1.8 1.8V9h-13V6.3a1.8 1.8 0 0 1 1.8-1.8zM5.5 15h13v2.7a1.8 1.8 0 0 1-1.8 1.8H7.3a1.8 1.8 0 0 1-1.8-1.8z",
+  "trazos": "M3 12h18"
+}

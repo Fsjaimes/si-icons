@@ -1,0 +1,5 @@
+{
+  "nombre": "chat-heart",
+  "idea": "Burbuja de chat abierta abajo a la derecha con corazón",
+  "piezas": ["chat-abierto", "mod-heart"]
+}

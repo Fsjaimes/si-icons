@@ -1,0 +1,6 @@
+{
+  "nombre": "radio-button",
+  "idea": "Botón de opción circular con aro interior centrado",
+  "piezas": ["circulo"],
+  "trazos": "M8.4 12a3.6 3.6 0 1 1 7.2 0 3.6 3.6 0 1 1-7.2 0z"
+}

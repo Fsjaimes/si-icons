@@ -1,0 +1,6 @@
+{
+  "nombre": "pen-nib",
+  "idea": "Plumilla simétrica de estilográfica vertical con ranura central, orificio y base rectangular",
+  "contorno": "M12 3.5l6 8-2.2 5H8.2L6 11.5zM8.5 16.5h7a1.5 1.5 0 0 1 1.5 1.5v1.5a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V18a1.5 1.5 0 0 1 1.5-1.5z",
+  "trazos": "M12 3.5v6M10.3 11.2a1.7 1.7 0 1 1 3.4 0 1.7 1.7 0 1 1-3.4 0z"
+}

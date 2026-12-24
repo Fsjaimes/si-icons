@@ -1,0 +1,8 @@
+{
+  "nombre": "live",
+  "idea": "Videocámara con punto central de transmisión en vivo y dos ondas laterales",
+  "piezas": [
+    "camara-video"
+  ],
+  "trazos": "M9.5 12h.01M6.7 9.6a3.4 3.4 0 0 0 0 4.8M12.3 9.6a3.4 3.4 0 0 1 0 4.8"
+}

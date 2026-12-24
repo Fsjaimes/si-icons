@@ -1,0 +1,8 @@
+{
+  "nombre": "thunderstorms",
+  "idea": "Nube de tormenta abierta abajo con un rayo eléctrico saliendo de su centro",
+  "piezas": [
+    "nube-abierta"
+  ],
+  "trazos": "M12.8 11.8L9.6 16.4h4.2l-2.6 4.6"
+}

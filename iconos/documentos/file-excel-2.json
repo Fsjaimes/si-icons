@@ -1,0 +1,6 @@
+{
+  "nombre": "file-excel-2",
+  "idea": "Ficha cuadrada de hoja de cálculo con letra X grande",
+  "piezas": ["cuadro"],
+  "trazos": "M8.5 8.5l7 7M15.5 8.5l-7 7"
+}

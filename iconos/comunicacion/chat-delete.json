@@ -1,0 +1,5 @@
+{
+  "nombre": "chat-delete",
+  "idea": "Burbuja de chat abierta abajo a la derecha con aspa de borrado",
+  "piezas": ["chat-abierto", "mod-close"]
+}

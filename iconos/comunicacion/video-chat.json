@@ -1,0 +1,6 @@
+{
+  "nombre": "video-chat",
+  "idea": "Burbuja de chat con cámara de video centrada en el interior",
+  "piezas": ["chat"],
+  "trazos": "M7.6 8.2h4.8a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H7.6a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1zM13.4 10.2l3.2-1.8v4.6l-3.2-1.8"
+}

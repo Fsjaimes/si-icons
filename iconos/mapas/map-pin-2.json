@@ -1,0 +1,6 @@
+{
+  "nombre": "map-pin-2",
+  "idea": "Marcador compacto con punto macizo interior apoyado sobre una línea horizontal de suelo",
+  "contorno": "M12 3a5.8 5.8 0 0 1 5.8 5.8c0 3.8-3.8 6.8-5.8 8.4-2-1.6-5.8-4.6-5.8-8.4A5.8 5.8 0 0 1 12 3z",
+  "trazos": "M11.5 8.8a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 8.8h.01M5.5 20.5h13"
+}

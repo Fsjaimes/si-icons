@@ -1,0 +1,6 @@
+{
+  "nombre": "zoom-in",
+  "idea": "Lupa de acercamiento con signo más en la lente",
+  "piezas": ["lupa"],
+  "trazos": "M10.5 7.5v6M7.5 10.5h6"
+}

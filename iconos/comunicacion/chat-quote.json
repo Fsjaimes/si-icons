@@ -1,0 +1,6 @@
+{
+  "nombre": "chat-quote",
+  "idea": "Burbuja de chat con comillas curvas de cita centradas",
+  "piezas": ["chat"],
+  "trazos": "M10 8.2c-1.3.9-2 2.2-2 3.8h2M15.6 8.2c-1.3.9-2 2.2-2 3.8h2"
+}

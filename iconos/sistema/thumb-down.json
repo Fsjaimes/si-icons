@@ -1,0 +1,5 @@
+{
+  "nombre": "thumb-down",
+  "idea": "Mano con pulgar hacia abajo y puño redondeado a la izquierda",
+  "deriva": { "de": "thumb-up", "espejo": "y" }
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "shield-star",
+  "idea": "Escudo de protección con estrella de cinco puntas en el interior",
+  "piezas": ["escudo"],
+  "trazos": "M12 8l1.06 2.34 2.55.29-1.9 1.73.52 2.51L12 13.6l-2.23 1.27.52-2.51-1.9-1.73 2.55-.29z"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "brush",
+  "idea": "Brocha ancha vertical con cerdas superiores, banda metálica y mango redondeado",
+  "contorno": "M5.8 3.5h12.4A1.8 1.8 0 0 1 20 5.3V10a2 2 0 0 1-2 2h-3.6l-.4 6.5a2 2 0 0 1-4 0L9.6 12H6a2 2 0 0 1-2-2V5.3a1.8 1.8 0 0 1 1.8-1.8z",
+  "trazos": "M4 9h16M8.5 3.5v2.8M15.5 3.5v2.8"
+}

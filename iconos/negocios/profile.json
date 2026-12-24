@@ -1,0 +1,6 @@
+{
+  "nombre": "profile",
+  "idea": "Credencial vertical de perfil con ojal superior, busto y línea de nombre",
+  "contorno": "M7 4.5h10a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z",
+  "trazos": "M10 4.5V3h4v1.5M10 10.2a2 2 0 1 1 4 0 2 2 0 1 1-4 0zM8.8 15.6a3.6 2.6 0 0 1 6.4 0M8.5 18.2h7"
+}

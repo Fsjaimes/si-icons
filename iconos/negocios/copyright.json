@@ -1,0 +1,6 @@
+{
+  "nombre": "copyright",
+  "idea": "Círculo contenedor con letra C de derechos de autor",
+  "piezas": ["circulo"],
+  "trazos": "M15 9.4a3.6 3.6 0 1 0 0 5.2"
+}

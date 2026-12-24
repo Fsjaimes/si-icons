@@ -1,0 +1,6 @@
+{
+  "nombre": "ship-2",
+  "idea": "Proa simétrica frontal de crucero cortando las olas con puente superior y chimenea",
+  "contorno": "M10.2 3.5h3.6v2h1.7A1.5 1.5 0 0 1 17 7v3.2l2.8 1.2-1.4 4.2L12 18.6l-6.4-3-1.4-4.2L7 10.2V7a1.5 1.5 0 0 1 1.5-1.5h1.7z",
+  "trazos": "M7 10.2l5-1.5 5 1.5M12 8.7v9.9M3 20.5q2.2-1.2 4.5 0t4.5 0 4.5 0 4.5 0"
+}

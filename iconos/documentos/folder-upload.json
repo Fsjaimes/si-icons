@@ -1,0 +1,5 @@
+{
+  "nombre": "folder-upload",
+  "idea": "Carpeta abierta abajo a la derecha con flecha de subida",
+  "piezas": ["carpeta-abierta", "mod-upload"]
+}

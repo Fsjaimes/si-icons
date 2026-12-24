@@ -1,0 +1,6 @@
+{
+  "nombre": "calendar-2",
+  "idea": "Calendario con cuadrícula de seis puntos de días en dos filas",
+  "piezas": ["calendario"],
+  "trazos": "M7.8 13.5h.01M12 13.5h.01M16.2 13.5h.01M7.8 17h.01M12 17h.01M16.2 17h.01"
+}

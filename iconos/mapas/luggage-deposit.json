@@ -1,0 +1,6 @@
+{
+  "nombre": "luggage-deposit",
+  "idea": "Consigna de equipaje con marco de taquilla envolviendo una maleta compacta interior",
+  "contorno": "M8.8 10.5h6.4a1.6 1.6 0 0 1 1.6 1.6v5a1.6 1.6 0 0 1-1.6 1.6H8.8a1.6 1.6 0 0 1-1.6-1.6v-5a1.6 1.6 0 0 1 1.6-1.6z",
+  "trazos": "M3.5 20V5.5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2V20M10 10.5V8.8a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1.7"
+}

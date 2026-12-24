@@ -1,0 +1,6 @@
+{
+  "nombre": "ghost",
+  "idea": "Fantasma clásico con base ondulada de tres picos y ojos macizos",
+  "contorno": "M4.5 11.5a7.5 7.5 0 0 1 15 0v7.8c0 .9-1 1.4-1.8.8l-2-1.5a1.2 1.2 0 0 0-1.4 0l-1.6 1.2a1.2 1.2 0 0 1-1.4 0l-1.6-1.2a1.2 1.2 0 0 0-1.4 0l-2 1.5c-.8.6-1.8.1-1.8-.8z",
+  "trazos": "M8.7 11a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM9.2 11h.01M14.3 11a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM14.8 11h.01"
+}

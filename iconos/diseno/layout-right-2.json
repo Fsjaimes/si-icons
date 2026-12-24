@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-right-2",
+  "idea": "Marco cuadrado con un panel flotante vertical separado en el costado derecho",
+  "deriva": {
+    "de": "layout-top-2",
+    "giro": 90
+  }
+}

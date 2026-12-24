@@ -1,0 +1,8 @@
+{
+  "nombre": "cloud-windy",
+  "idea": "Nube elevada sobre ráfagas de viento con remolino curvo inferior",
+  "piezas": [
+    "nube-alta"
+  ],
+  "trazos": "M4 17.6h13.5a1.6 1.6 0 1 1-1.6 1.6M4 20.6h6.5"
+}

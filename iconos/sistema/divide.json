@@ -1,0 +1,6 @@
+{
+  "nombre": "divide",
+  "idea": "Signo de división con barra horizontal y dos puntos macizos",
+  "trazos": "M4.5 12h15M11.5 6.8a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 6.8h.01M11.5 17.2a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 17.2h.01",
+  "sin_sombra": "Signo matemático de barra horizontal y puntos macizos sin área interior"
+}

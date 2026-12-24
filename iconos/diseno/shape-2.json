@@ -1,0 +1,6 @@
+{
+  "nombre": "shape-2",
+  "idea": "Cuadrado central sombreado con cuatro manejadores cuadrados externos en las esquinas",
+  "contorno": "M7.5 7.5h9v9h-9z",
+  "trazos": "M4.5 3.5h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1zM17.5 3.5h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1zM17.5 16.5h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1zM4.5 16.5h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1z"
+}

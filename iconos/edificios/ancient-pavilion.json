@@ -1,0 +1,6 @@
+{
+  "nombre": "ancient-pavilion",
+  "idea": "Pabellón tradicional con tejado curvo apuntado, remate superior y columnas sobre podio",
+  "contorno": "M12 4.8C10 7.6 6.8 9.6 3.2 10.5h2.6v7H4.5v3h15v-3h-1.3v-7h2.6C17.2 9.6 14 7.6 12 4.8z",
+  "trazos": "M12 3v1.8M5.8 10.5h12.4M5.8 17.5h12.4M9.5 10.5v7M14.5 10.5v7"
+}

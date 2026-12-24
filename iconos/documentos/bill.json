@@ -1,0 +1,5 @@
+{
+  "nombre": "bill",
+  "idea": "Factura o recibo con borde inferior dentado y líneas de importe",
+  "deriva": { "de": "invoicing" }
+}

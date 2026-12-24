@@ -1,0 +1,6 @@
+{
+  "nombre": "game",
+  "idea": "Personaje circular de arcade con boca triangular abierta hacia la derecha comiendo un punto",
+  "contorno": "M17.5 6a8.5 8.5 0 1 0 0 12l-6-6z",
+  "trazos": "M11.7 7.6a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12.2 7.6h.01M19.1 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM19.6 12h.01"
+}

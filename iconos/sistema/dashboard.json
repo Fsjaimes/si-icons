@@ -1,0 +1,6 @@
+{
+  "nombre": "dashboard",
+  "idea": "Tablero de control con arco de velocímetro y aguja inclinada",
+  "contorno": "M5.4 19a1.8 1.8 0 0 1-1.5-.8 9 9 0 1 1 16.2 0 1.8 1.8 0 0 1-1.5.8z",
+  "trazos": "M6.2 14.2h1.2M16.6 14.2h1.2M11.5 15.4a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 15.4h.01M12 15.4l3.2-5.9"
+}

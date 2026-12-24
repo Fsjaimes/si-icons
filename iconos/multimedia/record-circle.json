@@ -1,0 +1,8 @@
+{
+  "nombre": "record-circle",
+  "idea": "Círculo contenedor con anillo concéntrico y punto central de grabación",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M8.6 12a3.4 3.4 0 1 1 6.8 0 3.4 3.4 0 1 1-6.8 0zM11.5 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 12h.01"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "global",
+  "idea": "Globo terráqueo circular con línea de ecuador y meridiano elíptico",
+  "piezas": ["circulo"],
+  "trazos": "M3 12h18M12 3a4.2 9 0 1 0 0 18 4.2 9 0 1 0 0-18"
+}

@@ -1,0 +1,5 @@
+{
+  "nombre": "chat-upload",
+  "idea": "Burbuja de chat abierta abajo a la derecha con flecha de subida",
+  "piezas": ["chat-abierto", "mod-upload"]
+}

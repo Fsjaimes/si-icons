@@ -1,0 +1,6 @@
+{
+  "nombre": "shopping-bag",
+  "idea": "Bolsa de compras rectangular con asa superior en arco",
+  "contorno": "M5.5 8h13a2 2 0 0 1 2 2v8a2.5 2.5 0 0 1-2.5 2.5H6A2.5 2.5 0 0 1 3.5 18v-8a2 2 0 0 1 2-2z",
+  "trazos": "M8.5 8V6.8a3.5 3.5 0 0 1 7 0V8"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "projector-2",
+  "idea": "Proyector frontal con lente central y tres haces de luz superiores",
+  "contorno": "M5.5 9.8h13A2.5 2.5 0 0 1 21 12.3v4.7a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17v-4.7a2.5 2.5 0 0 1 2.5-2.5z",
+  "trazos": "M9.6 14.6a2.4 2.4 0 1 1 4.8 0 2.4 2.4 0 1 1-4.8 0zM12 4v2.6M6.5 5.2l1.5 1.8M17.5 5.2L16 7"
+}

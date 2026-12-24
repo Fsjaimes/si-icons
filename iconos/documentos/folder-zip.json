@@ -1,0 +1,6 @@
+{
+  "nombre": "folder-zip",
+  "idea": "Carpeta comprimida con dientes de cremallera escalonados",
+  "piezas": ["carpeta"],
+  "trazos": "M9.5 10h2.5M12 13h2.5M9.5 16h2.5"
+}

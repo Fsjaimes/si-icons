@@ -1,0 +1,6 @@
+{
+  "nombre": "earthquake",
+  "idea": "Casa agrietada en la fachada sobre una onda sísmica quebrada de terremoto",
+  "contorno": "M12 3.5l7.5 5.8v5h-15v-5z",
+  "trazos": "M12.6 8.8l-1.6 2.6 1.6 2.2M3 19.2h4.2l1.8-2.8 2.5 4.2 2.5-4.2 1.8 2.8H21"
+}

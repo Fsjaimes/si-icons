@@ -1,0 +1,6 @@
+{
+  "nombre": "sim-card",
+  "idea": "Tarjeta SIM con esquina superior derecha biselada y chip rectangular dividido en el centro",
+  "contorno": "M7 3h7.5L19 7.5V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z",
+  "trazos": "M9.4 10h5.2a1.4 1.4 0 0 1 1.4 1.4v4.7a1.4 1.4 0 0 1-1.4 1.4H9.4A1.4 1.4 0 0 1 8 16.1v-4.7A1.4 1.4 0 0 1 9.4 10zM8 13.8h8"
+}

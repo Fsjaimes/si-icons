@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-masonry",
+  "idea": "Marco cuadrado con tres columnas escalonadas de bloques a distintas alturas",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M9.2 3.5v17M14.8 3.5v17M3.5 13.5h5.7M9.2 9.5h5.6M14.8 14.5h5.7"
+}

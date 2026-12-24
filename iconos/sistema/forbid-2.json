@@ -1,0 +1,6 @@
+{
+  "nombre": "forbid-2",
+  "idea": "Círculo tachado por una barra diagonal que sobresale",
+  "contorno": "M4.8 12a7.2 7.2 0 1 1 14.4 0 7.2 7.2 0 1 1-14.4 0z",
+  "trazos": "M3.8 3.8l16.4 16.4"
+}

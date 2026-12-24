@@ -1,0 +1,8 @@
+{
+  "nombre": "picture-in-picture-2",
+  "idea": "Pantalla abierta en la esquina inferior derecha con ventana emergente desplazada y flecha",
+  "contorno": "M20 9.4V6.2A2.2 2.2 0 0 0 17.8 4H5.2A2.2 2.2 0 0 0 3 6.2v9.1a2.2 2.2 0 0 0 2.2 2.2h3.6M13.1 12h6.3a1.6 1.6 0 0 1 1.6 1.6v4.8a1.6 1.6 0 0 1-1.6 1.6h-6.3a1.6 1.6 0 0 1-1.6-1.6v-4.8a1.6 1.6 0 0 1 1.6-1.6z",
+  "trazos": "M6.5 7.4l3.4 3.4M9.9 7.8v3h-3",
+  "sombra": "M13.1 12h6.3a1.6 1.6 0 0 1 1.6 1.6v4.8a1.6 1.6 0 0 1-1.6 1.6h-6.3a1.6 1.6 0 0 1-1.6-1.6v-4.8a1.6 1.6 0 0 1 1.6-1.6z",
+  "x": 16.2
+}

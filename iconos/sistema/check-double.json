@@ -1,0 +1,6 @@
+{
+  "nombre": "check-double",
+  "idea": "Doble marca de verificación en paralelo para lectura confirmada",
+  "trazos": "M2.8 12.5l3.8 3.8 8-8.2M12.4 16.3l8-8.2",
+  "sin_sombra": "Signo de doble verificación abierto sin área cerrada"
+}

@@ -1,0 +1,7 @@
+{
+  "nombre": "body-scan",
+  "idea": "Cuatro esquinas de escáner rodeando una figura humana",
+  "contorno": "M10 8.5a2 2 0 1 1 4 0 2 2 0 1 1-4 0z",
+  "trazos": "M3.5 7.5V5.5a2 2 0 0 1 2-2h2M16.5 3.5h2a2 2 0 0 1 2 2v2M20.5 16.5v2a2 2 0 0 1-2 2h-2M7.5 20.5h-2a2 2 0 0 1-2-2v-2M7.8 12.2c1.4 1.3 2.8 1.8 4.2 1.8s2.8-.5 4.2-1.8M10 14v3.8M14 14v3.8",
+  "x": 10.2
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "close",
+  "idea": "Aspa diagonal centrada para cerrar o cancelar",
+  "trazos": "M5.4 5.4l13.2 13.2M18.6 5.4L5.4 18.6",
+  "sin_sombra": "Signo de aspa abierta sin área cerrada"
+}

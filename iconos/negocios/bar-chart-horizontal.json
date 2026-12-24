@@ -1,0 +1,5 @@
+{
+  "nombre": "bar-chart-horizontal",
+  "idea": "Gráfica minimalista de tres barras horizontales de distinto largo",
+  "deriva": { "de": "bar-chart", "giro": 90 }
+}

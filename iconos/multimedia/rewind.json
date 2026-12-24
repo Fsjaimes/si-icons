@@ -1,0 +1,8 @@
+{
+  "nombre": "rewind",
+  "idea": "Doble triángulo continuo apuntando a la izquierda para retroceso rápido",
+  "deriva": {
+    "de": "speed",
+    "espejo": "x"
+  }
+}

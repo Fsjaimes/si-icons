@@ -1,0 +1,5 @@
+{
+  "nombre": "folder-forbid",
+  "idea": "Carpeta abierta abajo a la derecha con símbolo de prohibición",
+  "piezas": ["carpeta-abierta", "mod-forbid"]
+}

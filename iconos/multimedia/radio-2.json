@@ -1,0 +1,6 @@
+{
+  "nombre": "radio-2",
+  "idea": "Radiocasete estéreo portátil con asa superior y dos altavoces circulares simétricos",
+  "contorno": "M5 8h14a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z",
+  "trazos": "M6 8V5.5A1.5 1.5 0 0 1 7.5 4h9A1.5 1.5 0 0 1 18 5.5V8M5.1 13.8a2.7 2.7 0 1 1 5.4 0 2.7 2.7 0 1 1-5.4 0zM13.5 13.8a2.7 2.7 0 1 1 5.4 0 2.7 2.7 0 1 1-5.4 0z"
+}

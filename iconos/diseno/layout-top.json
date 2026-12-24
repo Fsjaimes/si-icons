@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-top",
+  "idea": "Marco cuadrado con una franja estrecha superior de cabecera",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M3.5 9.2h17"
+}

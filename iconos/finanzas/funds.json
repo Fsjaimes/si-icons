@@ -1,0 +1,6 @@
+{
+  "nombre": "funds",
+  "idea": "Círculo contenedor con flecha quebrada ascendente de fondos",
+  "piezas": ["circulo"],
+  "trazos": "M7.5 14.5l2.8-2.8 2 1.8 4-4M13.5 9.5h2.8v2.8"
+}

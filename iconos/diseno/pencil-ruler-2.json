@@ -1,0 +1,6 @@
+{
+  "nombre": "pencil-ruler-2",
+  "idea": "Lápiz diagonal cruzado al frente sobre una regla graduada perpendicular",
+  "contorno": "M4 20l1.1-4.5L15.8 4.8a1.9 1.9 0 0 1 2.7 0l.7.7a1.9 1.9 0 0 1 0 2.7L8.5 18.9z",
+  "trazos": "M8.7 11.9L4.4 7.6a1.4 1.4 0 0 1 0-2l1.2-1.2a1.4 1.4 0 0 1 2 0l4.3 4.3M15.3 12.1l4.3 4.3a1.4 1.4 0 0 1 0 2l-1.2 1.2a1.4 1.4 0 0 1-2 0l-4.3-4.3M6.6 9.8l1.6-1.6M15.6 18.8l1.6-1.6"
+}

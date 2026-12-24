@@ -1,0 +1,7 @@
+{
+  "nombre": "send-backward",
+  "idea": "Dos cuadrados superpuestos con el inferior derecho al frente y el otro detrás",
+  "contorno": "M11.3 9.5h7.4a1.8 1.8 0 0 1 1.8 1.8v7.4a1.8 1.8 0 0 1-1.8 1.8h-7.4a1.8 1.8 0 0 1-1.8-1.8v-7.4a1.8 1.8 0 0 1 1.8-1.8z",
+  "trazos": "M9.5 14.5H5.3a1.8 1.8 0 0 1-1.8-1.8V5.3a1.8 1.8 0 0 1 1.8-1.8h7.4a1.8 1.8 0 0 1 1.8 1.8v4.2",
+  "x": 16.6
+}

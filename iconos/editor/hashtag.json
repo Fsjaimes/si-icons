@@ -1,0 +1,6 @@
+{
+  "nombre": "hashtag",
+  "idea": "Signo numeral con dos barras horizontales y dos barras inclinadas",
+  "trazos": "M4.5 9h15M4.5 15h15M10 4.5l-2.2 15M16.2 4.5L14 19.5",
+  "sin_sombra": "Signo numeral abierto sin área cerrada"
+}

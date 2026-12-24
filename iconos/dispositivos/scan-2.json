@@ -1,0 +1,6 @@
+{
+  "nombre": "scan-2",
+  "idea": "Cuatro escuadras de escáner rodeando un objetivo circular central con punto",
+  "contorno": "M8.4 12a3.6 3.6 0 1 1 7.2 0 3.6 3.6 0 1 1-7.2 0z",
+  "trazos": "M3.5 8.5v-3a2 2 0 0 1 2-2h3M15.5 3.5h3a2 2 0 0 1 2 2v3M20.5 15.5v3a2 2 0 0 1-2 2h-3M8.5 20.5h-3a2 2 0 0 1-2-2v-3M12 12h.01"
+}

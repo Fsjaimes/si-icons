@@ -1,0 +1,6 @@
+{
+  "nombre": "underline",
+  "idea": "Letra U mayúscula sobre una línea de subrayado",
+  "trazos": "M6.5 4v6.5a5.5 5.5 0 0 0 11 0V4M5 19.8h14",
+  "sin_sombra": "Letra subrayada abierta sin área cerrada"
+}

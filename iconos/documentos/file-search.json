@@ -1,0 +1,5 @@
+{
+  "nombre": "file-search",
+  "idea": "Hoja abierta abajo a la derecha con lupa de búsqueda",
+  "piezas": ["archivo-abierto", "mod-search"]
+}

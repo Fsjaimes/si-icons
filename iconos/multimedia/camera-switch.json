@@ -1,0 +1,6 @@
+{
+  "nombre": "camera-switch",
+  "idea": "Cámara fotográfica con flechas circulares opuestas en el centro para alternar lente",
+  "contorno": "M8.5 4.5h7l1.3 2H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2.2z",
+  "trazos": "M9.2 11.8a3.3 3.3 0 0 1 5.5-1.1M14.9 8.9v2h-2M14.8 14.2a3.3 3.3 0 0 1-5.5 1.1M9.1 17.1v-2h2"
+}

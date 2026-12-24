@@ -1,0 +1,6 @@
+{
+  "nombre": "time",
+  "idea": "Reloj circular con manecillas marcando las doce y veinte",
+  "piezas": ["circulo"],
+  "trazos": "M12 7.2V12l3.4 2.2"
+}

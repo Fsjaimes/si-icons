@@ -1,0 +1,6 @@
+{
+  "nombre": "train-wifi",
+  "idea": "Tren aerodinámico de perfil hacia la derecha con ondas wifi sobre el techo y riel",
+  "contorno": "M3 10h11.2a2.8 2.8 0 0 1 2.2 1.1l4.1 4.8a1.4 1.4 0 0 1 .4 1v.3H3z",
+  "trazos": "M3 13.8h15.2M3 20h18M9.4 7a4.2 4.2 0 0 1 5.2 0M7.4 4.5a7.4 7.4 0 0 1 9.2 0"
+}

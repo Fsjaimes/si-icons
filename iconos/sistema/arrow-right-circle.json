@@ -1,0 +1,6 @@
+{
+  "nombre": "arrow-right-circle",
+  "idea": "Círculo contenedor con flecha apuntando a la derecha",
+  "piezas": ["circulo"],
+  "trazos": "M8.2 12h7.6M12.6 8.8L15.8 12l-3.2 3.2"
+}

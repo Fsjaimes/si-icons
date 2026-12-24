@@ -1,0 +1,8 @@
+{
+  "nombre": "dvd",
+  "idea": "Disco DVD con etiqueta central amplia, punto de eje y surcos circulares opuestos",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M8.8 12a3.2 3.2 0 1 1 6.4 0 3.2 3.2 0 1 1-6.4 0zM12 12h.01M5.9 12a6.1 6.1 0 0 1 6.1-6.1M18.1 12a6.1 6.1 0 0 1-6.1 6.1"
+}

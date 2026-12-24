@@ -1,0 +1,6 @@
+{
+  "nombre": "questionnaire",
+  "idea": "Burbuja de chat con signo de interrogación centrado",
+  "piezas": ["chat"],
+  "trazos": "M10 8.6a2.1 2.1 0 0 1 4 .7c0 1.2-2 1.4-2 2.4M12 14.5h.01"
+}

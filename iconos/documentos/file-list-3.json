@@ -1,0 +1,6 @@
+{
+  "nombre": "file-list-3",
+  "idea": "Documento ancho con columna lateral derecha y tres filas de listado",
+  "contorno": "M6 3.5h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z",
+  "trazos": "M15 3.5v17M7.2 8.2h4.6M7.2 12h4.6M7.2 15.8h4.6"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "chat-off",
+  "idea": "Burbuja de chat tachada por una barra diagonal de silenciado",
+  "piezas": ["chat"],
+  "trazos": "M2.7 2.7l18.6 18.6"
+}

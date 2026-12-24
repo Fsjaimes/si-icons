@@ -1,0 +1,5 @@
+{
+  "nombre": "arrow-left-up",
+  "idea": "Flecha diagonal apuntando arriba a la izquierda",
+  "deriva": { "de": "arrow-right-up", "giro": 270 }
+}

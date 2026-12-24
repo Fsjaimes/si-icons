@@ -1,0 +1,6 @@
+{
+  "nombre": "gps",
+  "idea": "Satélite orbital con dos paneles solares inclinados, núcleo central y ondas inferiores",
+  "contorno": "M3.8 7L7 3.8l4 4L7.8 11zM13 16.2L16.2 13l4 4L17 20.2zM9.9 12a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0z",
+  "trazos": "M9.4 9.4l1.1 1.1M13.5 13.5l1.1 1.1M6.8 14.2a3 3 0 0 0 3 3M4.2 14.2a5.6 5.6 0 0 0 5.6 5.6"
+}

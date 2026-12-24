@@ -1,0 +1,5 @@
+{
+  "nombre": "file-chart",
+  "idea": "Hoja abierta abajo a la derecha con gráfica de barras",
+  "piezas": ["archivo-abierto", "mod-chart"]
+}

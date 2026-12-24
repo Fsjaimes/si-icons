@@ -1,0 +1,6 @@
+{
+  "nombre": "copper-coin",
+  "idea": "Moneda antigua circular de cobre con agujero cuadrado central",
+  "piezas": ["circulo"],
+  "trazos": "M10.2 9.4h3.6a.8.8 0 0 1 .8.8v3.6a.8.8 0 0 1-.8.8h-3.6a.8.8 0 0 1-.8-.8v-3.6a.8.8 0 0 1 .8-.8z"
+}

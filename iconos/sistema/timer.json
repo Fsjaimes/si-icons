@@ -1,0 +1,6 @@
+{
+  "nombre": "timer",
+  "idea": "Cronómetro circular con pulsador superior y aguja inclinada",
+  "contorno": "M4.5 13.5a7.5 7.5 0 1 1 15 0 7.5 7.5 0 1 1-15 0z",
+  "trazos": "M9.5 3h5M12 3v3M12 13.5l2.6-3.8"
+}

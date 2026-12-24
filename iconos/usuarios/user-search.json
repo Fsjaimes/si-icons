@@ -1,0 +1,5 @@
+{
+  "nombre": "user-search",
+  "idea": "Persona abierta abajo a la derecha con lupa de búsqueda",
+  "piezas": ["usuario-abierto", "mod-search"]
+}

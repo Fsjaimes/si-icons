@@ -1,0 +1,5 @@
+{
+  "nombre": "stop-mini",
+  "idea": "Cuadrado compacto de esquinas redondeadas para detener en tamaño pequeño",
+  "contorno": "M9.3 7.5h5.4a1.8 1.8 0 0 1 1.8 1.8v5.4a1.8 1.8 0 0 1-1.8 1.8H9.3a1.8 1.8 0 0 1-1.8-1.8V9.3a1.8 1.8 0 0 1 1.8-1.8z"
+}

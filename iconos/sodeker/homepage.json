@@ -1,0 +1,6 @@
+{
+  "nombre": "homepage",
+  "idea": "Casa con puerta y techo redondeado",
+  "contorno": "M10.6 3.8a2.2 2.2 0 0 1 2.8 0l6 5a2.2 2.2 0 0 1 0.8 1.7v8a2.2 2.2 0 0 1-2.2 2.2H6a2.2 2.2 0 0 1-2.2-2.2v-8a2.2 2.2 0 0 1 0.8-1.7z",
+  "trazos": "M9.5 20.7v-5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v5"
+}

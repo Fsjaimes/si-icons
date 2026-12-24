@@ -1,0 +1,6 @@
+{
+  "nombre": "filter-3",
+  "idea": "Tres líneas horizontales centradas de ancho decreciente en embudo",
+  "trazos": "M4 6h16M7 12h10M10 18h4",
+  "sin_sombra": "Tres líneas horizontales abiertas sin área cerrada"
+}

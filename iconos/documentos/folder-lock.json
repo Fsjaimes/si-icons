@@ -1,0 +1,5 @@
+{
+  "nombre": "folder-lock",
+  "idea": "Carpeta abierta abajo a la derecha con candado de seguridad",
+  "piezas": ["carpeta-abierta", "mod-lock"]
+}

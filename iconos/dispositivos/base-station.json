@@ -1,0 +1,6 @@
+{
+  "nombre": "base-station",
+  "idea": "Torre alta de telecomunicaciones con travesaño horizontal y ondas laterales en la cima",
+  "contorno": "M12 7.5L8.5 20.5h7z",
+  "trazos": "M9.8 15.8h4.4M7 20.5h10M12 7.2h.01M8.6 5a4.2 4.2 0 0 0 0 4.4M15.4 5a4.2 4.2 0 0 1 0 4.4M6 3.2a7.5 7.5 0 0 0 0 8M18 3.2a7.5 7.5 0 0 1 0 8"
+}

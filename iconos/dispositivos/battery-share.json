@@ -1,0 +1,8 @@
+{
+  "nombre": "battery-share",
+  "idea": "Batería vertical abierta a la derecha con flecha curva saliente para compartir carga",
+  "contorno": "M16.5 8.8V8a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v10.5a2 2 0 0 0 2 2h7.5a2 2 0 0 0 2-2v-1.5",
+  "trazos": "M8.3 3.2h5M10.5 16.5v-2a2.5 2.5 0 0 1 2.5-2.5h7.2M17.7 9.5L20.2 12l-2.5 2.5",
+  "sombra": "M7 6h7.5a2 2 0 0 1 2 2v1.2a3.5 3.5 0 0 0 0 7.6v1.7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z",
+  "x": 10.8
+}

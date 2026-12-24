@@ -1,0 +1,6 @@
+{
+  "nombre": "funds-box",
+  "idea": "Cuadro contenedor con flecha quebrada ascendente de fondos",
+  "piezas": ["cuadro"],
+  "trazos": "M7.5 14.5l2.8-2.8 2 1.8 4-4M13.5 9.5h2.8v2.8"
+}

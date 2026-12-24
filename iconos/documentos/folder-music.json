@@ -1,0 +1,6 @@
+{
+  "nombre": "folder-music",
+  "idea": "Carpeta completa con nota musical centrada",
+  "piezas": ["carpeta"],
+  "trazos": "M8.8 15.2a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 1 1-3.2 0zM12 15.2V10l3 1"
+}

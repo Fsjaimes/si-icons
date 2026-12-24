@@ -1,0 +1,6 @@
+{
+  "nombre": "zoom-out",
+  "idea": "Lupa de alejamiento con signo menos en la lente",
+  "piezas": ["lupa"],
+  "trazos": "M7.5 10.5h6"
+}

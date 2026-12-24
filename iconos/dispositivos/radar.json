@@ -1,0 +1,8 @@
+{
+  "nombre": "radar",
+  "idea": "Pantalla circular de radar con arco interior de alcance y brazo de barrido diagonal",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M12 7.4a4.6 4.6 0 1 0 4.6 4.6M12 12l6.36-6.36M11.5 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 12h.01"
+}

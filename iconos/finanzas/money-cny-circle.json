@@ -1,0 +1,6 @@
+{
+  "nombre": "money-cny-circle",
+  "idea": "Círculo contenedor con símbolo de yuan centrado",
+  "piezas": ["circulo"],
+  "trazos": "M8.6 7.4l3.4 4.2 3.4-4.2M12 11.6V17M8.8 12.2h6.4M8.8 15h6.4"
+}

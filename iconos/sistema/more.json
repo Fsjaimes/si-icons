@@ -1,0 +1,6 @@
+{
+  "nombre": "more",
+  "idea": "Tres puntos macizos alineados en horizontal",
+  "trazos": "M5 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM5.5 12h.01M11.5 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 12h.01M18 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM18.5 12h.01",
+  "sin_sombra": "Tres puntos macizos horizontales sin área interior"
+}

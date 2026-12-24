@@ -1,0 +1,6 @@
+{
+  "nombre": "money-dollar-circle",
+  "idea": "Círculo contenedor con símbolo de dólar centrado",
+  "piezas": ["circulo"],
+  "trazos": "M12 7v10M14.5 9.2c0-1-1.1-1.6-2.5-1.6s-2.5.6-2.5 1.6c0 2.2 5 1.4 5 3.6 0 1-1.1 1.7-2.5 1.7s-2.5-.7-2.5-1.7"
+}

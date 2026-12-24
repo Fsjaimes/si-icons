@@ -1,0 +1,6 @@
+{
+  "nombre": "search-eye",
+  "idea": "Lupa de búsqueda con un ojo abierto en el centro de la lente",
+  "piezas": ["lupa"],
+  "trazos": "M6.5 10.5c1.1-2.1 2.5-3 4-3s2.9.9 4 3c-1.1 2.1-2.5 3-4 3s-2.9-.9-4-3zM10.5 10.5h.01"
+}

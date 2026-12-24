@@ -1,0 +1,6 @@
+{
+  "nombre": "e-bike",
+  "idea": "Escúter eléctrico urbano de perfil hacia la derecha con plataforma baja y manillar",
+  "contorno": "M4 17a2.5 2.5 0 1 1 5 0 2.5 2.5 0 1 1-5 0zM15 17a2.5 2.5 0 1 1 5 0 2.5 2.5 0 1 1-5 0zM4.2 12.2a3.5 3.5 0 0 1 3.4-2.4h3.2l1.2 4.2v3H9a2.5 2.5 0 0 0-4.8-.8z",
+  "trazos": "M12 17h3M17.5 17L15 7h-2.5M6 9.8h4.5M16 10h2.2"
+}

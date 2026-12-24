@@ -1,0 +1,7 @@
+{
+  "nombre": "coins",
+  "idea": "Dos monedas circulares superpuestas en diagonal",
+  "contorno": "M3.3 14.5a6.2 6.2 0 1 1 12.4 0 6.2 6.2 0 1 1-12.4 0z",
+  "trazos": "M9.5 12v5M9.2 6.2a6.2 6.2 0 1 1 8.6 8.6",
+  "x": 9.5
+}

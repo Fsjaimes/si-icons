@@ -1,0 +1,7 @@
+{
+  "nombre": "cast",
+  "idea": "Pantalla panorámica con ondas concéntricas de transmisión en la esquina inferior izquierda",
+  "contorno": "M3 8.5V6.7a2.2 2.2 0 0 1 2.2-2.2h13.6A2.2 2.2 0 0 1 21 6.7v10.6a2.2 2.2 0 0 1-2.2 2.2H14",
+  "trazos": "M3.4 19.1h.01M3.2 15.3a4.2 4.2 0 0 1 4.2 4.2M3.2 11.7a7.8 7.8 0 0 1 7.8 7.8",
+  "sombra": "M5.2 4.5h13.6A2.2 2.2 0 0 1 21 6.7v10.6a2.2 2.2 0 0 1-2.2 2.2H14a11 11 0 0 0-11-11V6.7a2.2 2.2 0 0 1 2.2-2.2z"
+}

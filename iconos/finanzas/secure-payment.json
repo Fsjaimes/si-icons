@@ -1,0 +1,8 @@
+{
+  "nombre": "secure-payment",
+  "idea": "Tarjeta bancaria abierta abajo a la derecha con escudo de pago seguro",
+  "piezas": ["mod-shield"],
+  "contorno": "M21 11.7V7.5A2.5 2.5 0 0 0 18.5 5h-13A2.5 2.5 0 0 0 3 7.5v9A2.5 2.5 0 0 0 5.5 19h6.2",
+  "trazos": "M3 9.5h18",
+  "sombra": "M5.5 5h13A2.5 2.5 0 0 1 21 7.5V12h-4.5a4 4 0 0 0-4 4v3h-7A2.5 2.5 0 0 1 3 16.5v-9A2.5 2.5 0 0 1 5.5 5z"
+}

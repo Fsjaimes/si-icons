@@ -1,0 +1,8 @@
+{
+  "nombre": "sort-desc",
+  "idea": "Tres barras de longitud decreciente acompañadas por una flecha descendente a la derecha",
+  "deriva": {
+    "de": "sort-asc",
+    "espejo": "y"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "home-wifi",
+  "idea": "Casa inteligente con señal wifi de dos arcos y punto en su interior",
+  "contorno": "M10.6 3.8a2.2 2.2 0 0 1 2.8 0l6 5a2.2 2.2 0 0 1 .8 1.7v8a2.2 2.2 0 0 1-2.2 2.2H6a2.2 2.2 0 0 1-2.2-2.2v-8a2.2 2.2 0 0 1 .8-1.7z",
+  "trazos": "M12 17h.01M9.5 14.5a3.5 3.5 0 0 1 5 0M7.5 12a6.4 6.4 0 0 1 9 0"
+}

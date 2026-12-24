@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-2",
+  "idea": "Mosaico de diseño con panel alto a la izquierda y dos bloques apilados a la derecha",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M12 3.5v17M12 12h8.5"
+}

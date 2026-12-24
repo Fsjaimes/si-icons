@@ -1,0 +1,6 @@
+{
+  "nombre": "dual-sim-1",
+  "idea": "Tarjeta SIM con esquina superior derecha biselada y dígito 1 centrado",
+  "contorno": "M7 3h7.5L19 7.5V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z",
+  "trazos": "M10.5 11.2L12.2 9.5v7M10.5 16.5h3.4"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "building-4",
+  "idea": "Rascacielos simétrico alto con dos columnas de ventanas y puerta",
+  "contorno": "M6.5 3.5h11a2 2 0 0 1 2 2v15h-15v-15a2 2 0 0 1 2-2z",
+  "trazos": "M2.8 20.5h18.4M8.2 7.8h1.8M14 7.8h1.8M8.2 11.8h1.8M14 11.8h1.8M10 20.5V16h4v4.5"
+}

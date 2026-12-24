@@ -1,0 +1,5 @@
+{
+  "nombre": "user-unfollow",
+  "idea": "Persona abierta abajo a la derecha con aspa para dejar de seguir",
+  "piezas": ["usuario-abierto", "mod-close"]
+}

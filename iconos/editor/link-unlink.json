@@ -1,0 +1,6 @@
+{
+  "nombre": "link-unlink",
+  "idea": "Dos eslabones horizontales cruzados y cortados por una barra diagonal",
+  "trazos": "M5.6 8.6a3.5 3.5 0 0 0 .9 6.9H11M18.4 15.4a3.5 3.5 0 0 0-.9-6.9H13M5.5 4.5l13 15",
+  "sin_sombra": "Eslabones tachados abiertos sin área cerrada"
+}

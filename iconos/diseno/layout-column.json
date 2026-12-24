@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-column",
+  "idea": "Marco cuadrado dividido verticalmente en dos columnas iguales",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M12 3.5v17"
+}

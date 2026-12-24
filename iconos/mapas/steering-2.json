@@ -1,0 +1,8 @@
+{
+  "nombre": "steering-2",
+  "idea": "Volante deportivo circular con brazos superiores en ángulo y doble radio inferior",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M3.5 9.6L9.4 12h5.2l5.9-2.4M9.4 12v8.6M14.6 12v8.6"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "coin",
+  "idea": "Moneda circular con borde interior concéntrico y marca central",
+  "piezas": ["circulo"],
+  "trazos": "M6.4 12a5.6 5.6 0 1 1 11.2 0 5.6 5.6 0 1 1-11.2 0zM12 9.4v5.2"
+}

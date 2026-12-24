@@ -1,0 +1,7 @@
+{
+  "nombre": "compasses-2",
+  "idea": "Compás de precisión con bisagra superior, barra transversal recta y eje central vertical",
+  "contorno": "M9.4 7.4a2.6 2.6 0 1 1 5.2 0 2.6 2.6 0 1 1-5.2 0z",
+  "trazos": "M12 3v1.8M10.5 9.6L5.2 20.5M13.5 9.6l5.3 10.9M12 10v8.5M8.2 14.5h7.6",
+  "x": 9.5
+}

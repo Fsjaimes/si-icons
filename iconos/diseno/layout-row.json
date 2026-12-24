@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-row",
+  "idea": "Marco cuadrado dividido horizontalmente en dos filas iguales",
+  "deriva": {
+    "de": "layout-column",
+    "giro": 90
+  }
+}

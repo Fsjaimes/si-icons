@@ -1,0 +1,6 @@
+{
+  "nombre": "file-hwp",
+  "idea": "Hoja de procesador de texto con letra H centrada",
+  "piezas": ["archivo"],
+  "trazos": "M9.2 11v6M14.8 11v6M9.2 14h5.6"
+}

@@ -1,0 +1,5 @@
+{
+  "nombre": "chat-4",
+  "idea": "Burbuja rectangular con borde izquierdo recto terminado en punta inferior",
+  "contorno": "M6 4h12a2.5 2.5 0 0 1 2.5 2.5V16a2.5 2.5 0 0 1-2.5 2.5H7.2L3.5 21V6.5A2.5 2.5 0 0 1 6 4z"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "notification-2",
+  "idea": "Campana de lados rectos con asa superior, barra de base ancha y bola inferior",
+  "contorno": "M12 5a5.2 5.2 0 0 1 5.2 5.2V17H6.8v-6.8A5.2 5.2 0 0 1 12 5z",
+  "trazos": "M12 3.2V5M3.8 17h16.4M11.5 20.2a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 20.2h.01"
+}

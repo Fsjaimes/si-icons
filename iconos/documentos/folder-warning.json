@@ -1,0 +1,5 @@
+{
+  "nombre": "folder-warning",
+  "idea": "Carpeta abierta abajo a la derecha con signo de advertencia",
+  "piezas": ["carpeta-abierta", "mod-warning"]
+}

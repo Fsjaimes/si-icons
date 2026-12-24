@@ -1,0 +1,6 @@
+{
+  "nombre": "share-forward-2",
+  "idea": "Flecha lineal curva abierta de reenvío hacia la derecha",
+  "trazos": "M4 18.5c.8-6 4.5-9.5 11.5-9.5H20M15.2 4.5L20 9l-4.8 4.5",
+  "sin_sombra": "Flecha curva abierta de reenvío sin área cerrada"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "sun-foggy",
+  "idea": "Sol circular completo con rayos superiores sobre dos bancos anchos de niebla",
+  "contorno": "M8.4 8.6a3.6 3.6 0 1 1 7.2 0 3.6 3.6 0 1 1-7.2 0z",
+  "trazos": "M12 2.5v1.4M6 4.6l1 1M18 4.6l-1 1M3.8 8.6h1.6M18.6 8.6h1.6M3.5 15.8h17M6 19.4h12"
+}

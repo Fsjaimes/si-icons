@@ -1,0 +1,6 @@
+{
+  "nombre": "signal-tower",
+  "idea": "Torre metálica de transmisión con mástil superior, travesaños y señales angulares",
+  "contorno": "M10.8 8h2.4l3.3 12.5h-9z",
+  "trazos": "M12 3.2V8M9.5 13.5h5M8.5 17.2h7M6 20.5h12M7.2 4.2L5 6.4l2.2 2.2M16.8 4.2L19 6.4l-2.2 2.2"
+}

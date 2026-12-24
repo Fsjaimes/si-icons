@@ -1,0 +1,7 @@
+{
+  "nombre": "scissors-cut",
+  "idea": "Tijeras horizontales recortando sobre una línea horizontal discontinua a la derecha",
+  "contorno": "M3.6 6.8a2.4 2.4 0 1 1 4.8 0 2.4 2.4 0 1 1-4.8 0zM3.6 17.2a2.4 2.4 0 1 1 4.8 0 2.4 2.4 0 1 1-4.8 0z",
+  "trazos": "M7.8 8.5l7.7 8M7.8 15.5l7.7-8M15.6 12h1.5M19.5 12h1.5",
+  "x": 6.4
+}

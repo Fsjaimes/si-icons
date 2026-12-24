@@ -1,0 +1,6 @@
+{
+  "nombre": "tools",
+  "idea": "Llave fija diagonal al frente cruzada sobre un destornillador en equis",
+  "contorno": "M14.2 12.2l-7.2 7.2a1.8 1.8 0 0 1-2.5-2.5l7.2-7.2a4.1 4.1 0 0 1 5.6-5.2l-2.3 2.3 2.2 2.2 2.3-2.3a4.1 4.1 0 0 1-5.3 5.5z",
+  "trazos": "M9.6 11.4L6.2 8 4 7l-.4-2.4 1-1L7 4l1 2.2 3.4 3.4M14.4 12.6l5 5a1.8 1.8 0 0 1-2.5 2.5l-5-5"
+}

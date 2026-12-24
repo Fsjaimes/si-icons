@@ -1,0 +1,6 @@
+{
+  "nombre": "map-pin-3",
+  "idea": "Alfiler de mapa con cabeza redonda grande montada sobre aguja vertical recta",
+  "contorno": "M6.5 8.8a5.5 5.5 0 1 1 11 0 5.5 5.5 0 1 1-11 0z",
+  "trazos": "M12 14.3V21"
+}

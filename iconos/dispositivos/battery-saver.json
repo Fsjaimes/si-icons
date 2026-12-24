@@ -1,0 +1,8 @@
+{
+  "nombre": "battery-saver",
+  "idea": "Batería vertical con signo más centrado indicando modo ahorro de energía",
+  "piezas": [
+    "bateria-vertical"
+  ],
+  "trazos": "M12 10.4v5.8M9.1 13.3h5.8"
+}

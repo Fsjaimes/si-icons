@@ -1,0 +1,8 @@
+{
+  "nombre": "align-right",
+  "idea": "Cuatro líneas de texto alineadas al margen derecho",
+  "deriva": {
+    "de": "align-left",
+    "espejo": "x"
+  }
+}

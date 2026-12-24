@@ -1,0 +1,6 @@
+{
+  "nombre": "delete-bin-3",
+  "idea": "Papelera con tapa levantada e inclinada hacia la derecha",
+  "contorno": "M5.5 9.5h13v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z",
+  "trazos": "M4 6.2l16.4-2.4M10.2 5.3l-.3-1.4a1.2 1.2 0 0 1 1-1.4l2.4-.3a1.2 1.2 0 0 1 1.4 1l.3 1.4M10 13v4M14 13v4"
+}

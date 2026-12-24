@@ -1,0 +1,5 @@
+{
+  "nombre": "folder-chart",
+  "idea": "Carpeta abierta abajo a la derecha con gráfica de barras",
+  "piezas": ["carpeta-abierta", "mod-chart"]
+}

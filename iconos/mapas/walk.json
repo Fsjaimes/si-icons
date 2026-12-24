@@ -1,0 +1,7 @@
+{
+  "nombre": "walk",
+  "idea": "Peatón caminando erguido hacia la derecha con brazos y piernas en paso",
+  "contorno": "M10.9 5.2a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0z",
+  "trazos": "M12.2 7.6L11 13.5M7.5 11.8l2-2.2 2.7-.8 2.8 2.4 2.2.8M11 13.5l-2.5 7M11 13.5l3.2 2.6 1 4.4",
+  "x": 10.2
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "flag",
+  "idea": "Bandera rectangular ondeando suavemente sobre mástil izquierdo",
+  "contorno": "M5 4.5c2.6-1.2 4.8-1.2 7 0s4.4 1.2 7 0v8.5c-2.6 1.2-4.8 1.2-7 0s-4.4-1.2-7 0z",
+  "trazos": "M5 3.5v17"
+}

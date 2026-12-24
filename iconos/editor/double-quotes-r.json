@@ -1,0 +1,8 @@
+{
+  "nombre": "double-quotes-r",
+  "idea": "Comillas dobles tipográficas de cierre con dos cabezas superiores y colas hacia abajo",
+  "deriva": {
+    "de": "double-quotes-l",
+    "giro": 180
+  }
+}

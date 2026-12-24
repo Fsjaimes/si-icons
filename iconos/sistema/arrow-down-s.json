@@ -1,0 +1,5 @@
+{
+  "nombre": "arrow-down-s",
+  "idea": "Chevrón angular compacto apuntando hacia abajo",
+  "deriva": { "de": "arrow-right-s", "giro": 90 }
+}

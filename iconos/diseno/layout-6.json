@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-6",
+  "idea": "Distribución editorial con franja superior y tres columnas verticales debajo",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M3.5 9.2h17M9.2 9.2v11.3M14.8 9.2v11.3"
+}

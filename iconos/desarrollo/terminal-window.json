@@ -1,0 +1,6 @@
+{
+  "nombre": "terminal-window",
+  "idea": "Ventana de escritorio con barra superior de botones y símbolo de terminal debajo",
+  "contorno": "M5.2 4h13.6A2.2 2.2 0 0 1 21 6.2v11.6a2.2 2.2 0 0 1-2.2 2.2H5.2A2.2 2.2 0 0 1 3 17.8V6.2A2.2 2.2 0 0 1 5.2 4z",
+  "trazos": "M3 9h18M6.2 6.5h.01M9.4 6.5h.01M7 12.2l2.5 2.3L7 16.8M11.8 16.8h4.5"
+}

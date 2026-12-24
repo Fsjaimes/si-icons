@@ -1,0 +1,6 @@
+{
+  "nombre": "contrast-drop-2",
+  "idea": "Gota dividida horizontalmente en su mitad inferior por dos líneas de nivel",
+  "contorno": "M12 3.2C15.8 7.6 19 10.6 19 13.8a7 7 0 1 1-14 0c0-3.2 3.2-6.2 7-10.6z",
+  "trazos": "M5.1 13.2h13.8M6.6 16.8h10.8"
+}

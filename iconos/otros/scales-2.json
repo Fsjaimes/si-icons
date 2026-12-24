@@ -1,0 +1,6 @@
+{
+  "nombre": "scales-2",
+  "idea": "Báscula de plataforma cuadrada con visor semicircular superior de aguja indicadora",
+  "contorno": "M6.5 4h11A2.5 2.5 0 0 1 20 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-11A2.5 2.5 0 0 1 6.5 4z",
+  "trazos": "M7.5 11.4a4.5 4.5 0 0 1 9 0zM12 11.4l1.8-2.6M8.2 16h2M13.8 16h2"
+}

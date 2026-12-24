@@ -1,0 +1,6 @@
+{
+  "nombre": "lock-unlock",
+  "idea": "Candado rectangular con arco elevado y abierto hacia la derecha",
+  "contorno": "M6.7 10.8h10.6a2.2 2.2 0 0 1 2.2 2.2v5.8a2.2 2.2 0 0 1-2.2 2.2H6.7a2.2 2.2 0 0 1-2.2-2.2V13a2.2 2.2 0 0 1 2.2-2.2z",
+  "trazos": "M8 10.8V7a4 4 0 0 1 7.5-1.9M12 14.5v2.7"
+}

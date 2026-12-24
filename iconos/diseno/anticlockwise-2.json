@@ -1,0 +1,8 @@
+{
+  "nombre": "anticlockwise-2",
+  "idea": "Tarjeta rectangular horizontal con flecha arqueada superior girando en sentido antihorario",
+  "deriva": {
+    "de": "clockwise-2",
+    "espejo": "x"
+  }
+}

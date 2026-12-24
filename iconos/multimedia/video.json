@@ -1,0 +1,6 @@
+{
+  "nombre": "video",
+  "idea": "Pantalla panorámica redondeada con triángulo de reproducción centrado",
+  "contorno": "M5.5 5h13A2.5 2.5 0 0 1 21 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5v-9A2.5 2.5 0 0 1 5.5 5z",
+  "trazos": "M10 9.4l5.4 2.6-5.4 2.6z"
+}

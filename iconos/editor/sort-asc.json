@@ -1,0 +1,6 @@
+{
+  "nombre": "sort-asc",
+  "idea": "Tres barras de longitud creciente acompañadas por una flecha ascendente a la derecha",
+  "trazos": "M4 6.5h4.5M4 12h7.5M4 17.5h10.2M17.5 18.5v-13M14.5 8.5l3-3 3 3",
+  "sin_sombra": "Barras y flecha de orden ascendente sin área cerrada"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "rainy",
+  "idea": "Nube elevada con tres trazos verticales rectos de lluvia debajo",
+  "piezas": [
+    "nube-alta"
+  ],
+  "trazos": "M7.5 17.6v3M12 18.2v2.8M16.5 17.6v3"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "emotion-happy",
+  "idea": "Rostro circular alegre con ojos en arcos felices y sonrisa amplia",
+  "piezas": ["circulo"],
+  "trazos": "M7.4 10.6a1.8 1.8 0 0 1 3.2 0M13.4 10.6a1.8 1.8 0 0 1 3.2 0M8.2 14a4.5 3.8 0 0 0 7.6 0"
+}

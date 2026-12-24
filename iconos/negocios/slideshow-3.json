@@ -1,0 +1,6 @@
+{
+  "nombre": "slideshow-3",
+  "idea": "Pantalla de presentación con soporte en T y botón triangular de reproducción",
+  "contorno": "M4.5 5h15v10a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2z",
+  "trazos": "M3 5h18M12 17v3.5M8.5 20.5h7M10.4 8.8l4.4 2.4-4.4 2.4z"
+}

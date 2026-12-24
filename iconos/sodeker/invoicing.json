@@ -1,0 +1,6 @@
+{
+  "nombre": "invoicing",
+  "idea": "Factura con borde inferior dentado y total",
+  "contorno": "M7 3h10a2 2 0 0 1 2 2v16l-3.5-2-3.5 2-3.5-2L5 21V5a2 2 0 0 1 2-2z",
+  "trazos": "M9 8h6M9 12h3"
+}

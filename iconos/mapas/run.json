@@ -1,0 +1,7 @@
+{
+  "nombre": "run",
+  "idea": "Corredor inclinado hacia la derecha en zancada dinámica con brazos flexionados",
+  "contorno": "M13.4 5.5a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0z",
+  "trazos": "M13.6 8.6l-3.1 4.9M7 10.6l2.8-2.2 3.8.2 2.2 2.4 2.8-.6M10.5 13.5L6 16l-1.5 2.8M10.5 13.5l4.2 2.2-1.2 4.8",
+  "x": 12.6
+}

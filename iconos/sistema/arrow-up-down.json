@@ -1,0 +1,5 @@
+{
+  "nombre": "arrow-up-down",
+  "idea": "Dos flechas verticales paralelas apuntando en sentidos opuestos",
+  "deriva": { "de": "arrow-left-right", "giro": 90 }
+}

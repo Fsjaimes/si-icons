@@ -1,0 +1,8 @@
+{
+  "nombre": "stop-circle",
+  "idea": "Círculo contenedor con cuadrado redondeado centrado para detener reproducción",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M10 8.8h4a1.2 1.2 0 0 1 1.2 1.2v4a1.2 1.2 0 0 1-1.2 1.2h-4A1.2 1.2 0 0 1 8.8 14v-4A1.2 1.2 0 0 1 10 8.8z"
+}

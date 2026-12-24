@@ -1,0 +1,5 @@
+{
+  "nombre": "stop",
+  "idea": "Cuadrado mediano de esquinas redondeadas para detener la reproducción",
+  "contorno": "M7.5 5h9A2.5 2.5 0 0 1 19 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 16.5v-9A2.5 2.5 0 0 1 7.5 5z"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "battery-2",
+  "idea": "Batería vertical con dos barras horizontales de nivel de carga",
+  "piezas": [
+    "bateria-vertical"
+  ],
+  "trazos": "M9.2 11.2h5.6M9.2 15.6h5.6"
+}

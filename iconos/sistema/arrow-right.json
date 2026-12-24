@@ -1,0 +1,6 @@
+{
+  "nombre": "arrow-right",
+  "idea": "Flecha recta apuntando hacia la derecha",
+  "trazos": "M4.5 12h15M13.5 6l6 6-6 6",
+  "sin_sombra": "Flecha lineal abierta sin área cerrada"
+}

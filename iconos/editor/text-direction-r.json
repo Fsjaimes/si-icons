@@ -1,0 +1,7 @@
+{
+  "nombre": "text-direction-r",
+  "idea": "Signo de párrafo sobre una flecha hacia la izquierda para dirección de derecha a izquierda",
+  "contorno": "M12 3h-2a3 3 0 0 0 0 6h2z",
+  "trazos": "M12 3h5M12 9v3.4M15.5 3v9.4M19.5 18.2h-15M7.2 15.6l-2.7 2.6 2.7 2.6",
+  "x": 6.2
+}

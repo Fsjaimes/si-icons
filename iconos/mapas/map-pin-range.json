@@ -1,0 +1,6 @@
+{
+  "nombre": "map-pin-range",
+  "idea": "Marcador de mapa pequeño sobre una flecha doble horizontal que indica alcance",
+  "contorno": "M12 3a4.6 4.6 0 0 1 4.6 4.6c0 3.1-3 5.5-4.6 6.8-1.6-1.3-4.6-3.7-4.6-6.8A4.6 4.6 0 0 1 12 3z",
+  "trazos": "M12 7.6h.01M4 18.5h16M6.6 16.2L4 18.5l2.6 2.3M17.4 16.2l2.6 2.3-2.6 2.3"
+}

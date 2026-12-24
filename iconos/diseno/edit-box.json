@@ -1,0 +1,8 @@
+{
+  "nombre": "edit-box",
+  "idea": "Cuadro abierto en la esquina superior derecha con lápiz inclinado entrando a editar",
+  "contorno": "M11.5 5.5H5.7A2.2 2.2 0 0 0 3.5 7.7v10.6a2.2 2.2 0 0 0 2.2 2.2h10.6a2.2 2.2 0 0 0 2.2-2.2v-5.8",
+  "trazos": "M10.5 13.5l.8-3.4 6.2-6.2a1.7 1.7 0 0 1 2.4 0l.2.2a1.7 1.7 0 0 1 0 2.4l-6.2 6.2z",
+  "sombra": "M5.7 5.5h5.8a7 7 0 0 0 7 7v5.8a2.2 2.2 0 0 1-2.2 2.2H5.7a2.2 2.2 0 0 1-2.2-2.2V7.7a2.2 2.2 0 0 1 2.2-2.2z",
+  "x": 11
+}

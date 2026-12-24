@@ -1,0 +1,6 @@
+{
+  "nombre": "delete-back",
+  "idea": "Tecla de retroceso con punta izquierda y aspa de borrado",
+  "contorno": "M9 5.5h9.5A2.5 2.5 0 0 1 21 8v8a2.5 2.5 0 0 1-2.5 2.5H9a2 2 0 0 1-1.5-.7L3.4 13a1.6 1.6 0 0 1 0-2l4.1-4.8A2 2 0 0 1 9 5.5z",
+  "trazos": "M11.6 9.8l4.4 4.4M16 9.8l-4.4 4.4"
+}

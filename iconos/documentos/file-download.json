@@ -1,0 +1,5 @@
+{
+  "nombre": "file-download",
+  "idea": "Hoja abierta abajo a la derecha con flecha de descarga",
+  "piezas": ["archivo-abierto", "mod-download"]
+}

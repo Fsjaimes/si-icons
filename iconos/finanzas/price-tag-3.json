@@ -1,0 +1,6 @@
+{
+  "nombre": "price-tag-3",
+  "idea": "Etiqueta horizontal apuntando a la izquierda con ojal y línea de precio",
+  "contorno": "M8 6.5h11a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H8a2 2 0 0 1-1.5-.7L3.2 13a1.6 1.6 0 0 1 0-2l3.3-3.8A2 2 0 0 1 8 6.5z",
+  "trazos": "M7.8 12h.01M11.5 12h5.5"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "align-justify",
+  "idea": "Cuatro líneas de texto justificadas del mismo ancho",
+  "trazos": "M4 5.5h16M4 9.8h16M4 14.2h16M4 18.5h16",
+  "sin_sombra": "Líneas de alineación sin área cerrada"
+}

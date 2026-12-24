@@ -1,0 +1,6 @@
+{
+  "nombre": "git-commit",
+  "idea": "Nodo circular de confirmación centrado sobre una línea horizontal continua",
+  "contorno": "M8.8 12a3.2 3.2 0 1 1 6.4 0 3.2 3.2 0 1 1-6.4 0z",
+  "trazos": "M3 12h5.8M15.2 12H21"
+}

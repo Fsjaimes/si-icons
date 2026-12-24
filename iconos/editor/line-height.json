@@ -1,0 +1,6 @@
+{
+  "nombre": "line-height",
+  "idea": "Flecha vertical doble a la izquierda de tres líneas de texto espaciadas",
+  "trazos": "M6.5 5.5v13M4 8l2.5-2.5L9 8M4 16l2.5 2.5L9 16M12.5 6h7.5M12.5 12h7.5M12.5 18h7.5",
+  "sin_sombra": "Flecha de interlineado y renglones sin área cerrada"
+}

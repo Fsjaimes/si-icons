@@ -1,0 +1,6 @@
+{
+  "nombre": "add-box",
+  "idea": "Casilla cuadrada con signo más centrado",
+  "piezas": ["cuadro"],
+  "trazos": "M12 8.2v7.6M8.2 12h7.6"
+}

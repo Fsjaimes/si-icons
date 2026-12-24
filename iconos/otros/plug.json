@@ -1,0 +1,6 @@
+{
+  "nombre": "plug",
+  "idea": "Clavija eléctrica con dos clavijas metálicas superiores, cuerpo curvo y cable inferior",
+  "contorno": "M6 8h12v4a6 6 0 0 1-12 0z",
+  "trazos": "M8.5 3.5V8M15.5 3.5V8M12 18v3"
+}

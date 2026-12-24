@@ -1,0 +1,6 @@
+{
+  "nombre": "input-method",
+  "idea": "Marco panorámico de teclado con una letra A centrada para método de entrada",
+  "contorno": "M5.2 4.5h13.6A2.2 2.2 0 0 1 21 6.7v10.6a2.2 2.2 0 0 1-2.2 2.2H5.2A2.2 2.2 0 0 1 3 17.3V6.7a2.2 2.2 0 0 1 2.2-2.2z",
+  "trazos": "M12 8.2l-3.4 7.6M12 8.2l3.4 7.6M9.8 13.5h4.4"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "send-plane-2",
+  "idea": "Avión de papel horizontal apuntando a la derecha con cola hendida",
+  "contorno": "M4 4.8l16.4 6.4a.9.9 0 0 1 0 1.6L4 19.2a.8.8 0 0 1-1.1-.9L4.7 12 2.9 5.7A.8.8 0 0 1 4 4.8z",
+  "trazos": "M4.7 12H12"
+}

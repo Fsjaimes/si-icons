@@ -1,0 +1,6 @@
+{
+  "nombre": "money-euro-box",
+  "idea": "Cuadro contenedor con símbolo de euro centrado",
+  "piezas": ["cuadro"],
+  "trazos": "M15.4 9a4.2 4.2 0 1 0 0 6M7.6 10.6H13M7.6 13.4H13"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "volume-mute",
+  "idea": "Altavoz acompañado de un aspa a la derecha para silenciar sonido",
+  "piezas": [
+    "altavoz"
+  ],
+  "trazos": "M15.6 9.4l4.8 5.2M20.4 9.4l-4.8 5.2"
+}

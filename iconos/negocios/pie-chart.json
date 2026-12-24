@@ -1,0 +1,6 @@
+{
+  "nombre": "pie-chart",
+  "idea": "Gráfica circular dividida en tres sectores radiales",
+  "piezas": ["circulo"],
+  "trazos": "M12 3v9h9M12 12l-6.4 6.4"
+}

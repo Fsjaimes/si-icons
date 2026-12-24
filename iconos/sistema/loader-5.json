@@ -1,0 +1,6 @@
+{
+  "nombre": "loader-5",
+  "idea": "Indicador de carga de dos arcos concéntricos con aberturas opuestas",
+  "trazos": "M20.5 12a8.5 8.5 0 1 1-8.5-8.5M7.4 12a4.6 4.6 0 1 1 4.6 4.6",
+  "sin_sombra": "Dos arcos concéntricos abiertos sin área cerrada"
+}

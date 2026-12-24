@@ -1,0 +1,8 @@
+{
+  "nombre": "snowy",
+  "idea": "Nube abierta abajo con un copo de nieve de seis puntas centrado",
+  "piezas": [
+    "nube-abierta"
+  ],
+  "trazos": "M12 13.6v7.2M8.9 15.4l6.2 3.6M15.1 15.4l-6.2 3.6"
+}

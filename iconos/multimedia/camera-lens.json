@@ -1,0 +1,8 @@
+{
+  "nombre": "camera-lens",
+  "idea": "Diafragma circular de seis láminas tangentes formando una abertura hexagonal",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M15 12l-5.06 8.76M13.5 14.6H3.38M10.5 14.6L5.44 5.84M9 12l5.06-8.76M10.5 9.4h10.12M13.5 9.4l5.06 8.76"
+}

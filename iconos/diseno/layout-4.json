@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-4",
+  "idea": "Mosaico escalonado de cuatro tarjetas asimétricas en dos columnas",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M12 3.5v17M3.5 14.5H12M12 9.5h8.5"
+}

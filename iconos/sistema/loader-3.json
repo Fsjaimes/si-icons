@@ -1,0 +1,6 @@
+{
+  "nombre": "loader-3",
+  "idea": "Indicador de carga de dos arcos simétricos opuestos",
+  "trazos": "M12 4a8 8 0 0 1 6.93 12M12 20a8 8 0 0 1-6.93-12",
+  "sin_sombra": "Dos arcos circulares abiertos sin área cerrada"
+}

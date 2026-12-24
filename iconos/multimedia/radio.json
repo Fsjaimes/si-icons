@@ -1,0 +1,6 @@
+{
+  "nombre": "radio",
+  "idea": "Radio portátil con antena superior inclinada, dial circular derecho y rejilla izquierda",
+  "contorno": "M5.7 8h12.6a2.2 2.2 0 0 1 2.2 2.2v7.1a2.2 2.2 0 0 1-2.2 2.2H5.7a2.2 2.2 0 0 1-2.2-2.2v-7.1A2.2 2.2 0 0 1 5.7 8z",
+  "trazos": "M6.5 8l10-4.2M12.4 13.8a2.8 2.8 0 1 1 5.6 0 2.8 2.8 0 1 1-5.6 0zM6.2 12h3.6M6.2 15.6h3.6"
+}

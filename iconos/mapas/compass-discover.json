@@ -1,0 +1,8 @@
+{
+  "nombre": "compass-discover",
+  "idea": "Brújula de exploración con puntero direccional asimétrico apuntando hacia el noreste",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M7.8 10.8l8.2-3-3 8.2-1.6-3.6z"
+}

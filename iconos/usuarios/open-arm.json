@@ -1,0 +1,7 @@
+{
+  "nombre": "open-arm",
+  "idea": "Persona con los brazos abiertos en arco hacia arriba",
+  "contorno": "M9.2 6.4a2.8 2.8 0 1 1 5.6 0 2.8 2.8 0 1 1-5.6 0z",
+  "trazos": "M3.8 9.2c2 3.2 4.8 4.6 8.2 4.6s6.2-1.4 8.2-4.6M9.2 13.5v7M14.8 13.5v7",
+  "x": 9.2
+}

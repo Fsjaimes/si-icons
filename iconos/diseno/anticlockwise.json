@@ -1,0 +1,7 @@
+{
+  "nombre": "anticlockwise",
+  "idea": "Cuadrado inferior derecho con flecha curva de giro en sentido antihorario arriba a la izquierda",
+  "contorno": "M12.7 10.2h5.8a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2h-5.8a2 2 0 0 1-2-2v-5.8a2 2 0 0 1 2-2z",
+  "trazos": "M14.5 4.5H10A4.5 4.5 0 0 0 5.5 9v2.5M3.2 9.2l2.3 2.3 2.3-2.3",
+  "x": 17.2
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "donut-chart",
+  "idea": "Gráfica de dona con anillo exterior, hueco central y tres divisiones",
+  "piezas": ["circulo"],
+  "trazos": "M7.8 12a4.2 4.2 0 1 1 8.4 0 4.2 4.2 0 1 1-8.4 0zM12 3v4.8M16.2 12H21M9 15l-3.4 3.4"
+}

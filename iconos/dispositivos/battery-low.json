@@ -1,0 +1,8 @@
+{
+  "nombre": "battery-low",
+  "idea": "Batería horizontal con una única barra izquierda indicando carga baja",
+  "piezas": [
+    "bateria"
+  ],
+  "trazos": "M6.8 9.8v4.4"
+}

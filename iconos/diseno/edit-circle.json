@@ -1,0 +1,8 @@
+{
+  "nombre": "edit-circle",
+  "idea": "Círculo abierto arriba a la derecha con lápiz inclinado entrando a editar",
+  "contorno": "M11.5 4.3a8.2 8.2 0 1 0 8.2 8.2",
+  "trazos": "M11 13l.8-3.2 5.9-5.9a1.6 1.6 0 0 1 2.3 0l.2.2a1.6 1.6 0 0 1 0 2.3l-5.9 5.9z",
+  "sombra": "M11.5 4.3a8.2 8.2 0 1 0 8.2 8.2 8.2 8.2 0 0 1-8.2-8.2z",
+  "x": 11.5
+}

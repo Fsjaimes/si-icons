@@ -1,0 +1,6 @@
+{
+  "nombre": "lightbulb-flash",
+  "idea": "Bombilla con rayo de energía en su interior y tres destellos exteriores superiores",
+  "contorno": "M9.2 17.2v-1a5.8 5.8 0 1 1 5.6 0v1a1 1 0 0 1-1 1h-3.6a1 1 0 0 1-1-1z",
+  "trazos": "M10 20.8h4M12.6 8.4l-2.6 3.2h4l-2.6 3.2M12 2.5v1.3M4.5 6.4l1.2.8M19.5 6.4l-1.2.8"
+}

@@ -1,0 +1,7 @@
+{
+  "nombre": "gallery-upload",
+  "idea": "Marcos de galería apilados con flecha de subida centrada en el marco frontal",
+  "contorno": "M5.5 6.5h10a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z",
+  "trazos": "M7 3.5h11.5a2 2 0 0 1 2 2V16M10.5 16.2V9.8M7.8 12.5l2.7-2.7 2.7 2.7",
+  "x": 11.2
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "outlet-2",
+  "idea": "Toma eléctrica cuadrada de pared con ranura vertical superior y dos ranuras inclinadas",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M12 7v3.2M9.5 13.5l-1.8 2.8M14.5 13.5l1.8 2.8"
+}

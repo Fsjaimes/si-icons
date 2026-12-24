@@ -1,0 +1,6 @@
+{
+  "nombre": "emotion-laugh",
+  "idea": "Rostro circular riendo a carcajadas con ojos entrecerrados y boca abierta",
+  "piezas": ["circulo"],
+  "trazos": "M7.4 8.8l2.4 1.4-2.4 1.4M16.6 8.8l-2.4 1.4 2.4 1.4M8.4 14h7.2a3.6 3.5 0 0 1-7.2 0z"
+}

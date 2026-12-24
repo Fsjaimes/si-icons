@@ -1,0 +1,6 @@
+{
+  "nombre": "bar-chart",
+  "idea": "Gráfica minimalista de tres barras verticales de distinta altura",
+  "trazos": "M5 19v-6M12 19V5M19 19v-9",
+  "sin_sombra": "Tres trazos verticales abiertos sin área cerrada"
+}

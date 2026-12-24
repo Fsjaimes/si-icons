@@ -1,0 +1,8 @@
+{
+  "nombre": "align-bottom",
+  "idea": "Barra horizontal inferior con flecha apuntando hacia abajo",
+  "deriva": {
+    "de": "align-top",
+    "giro": 180
+  }
+}

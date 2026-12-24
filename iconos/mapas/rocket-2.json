@@ -1,0 +1,6 @@
+{
+  "nombre": "rocket-2",
+  "idea": "Cohete espacial en posición vertical con fuselaje simétrico, aletas y llama inferior",
+  "contorno": "M12 3.2c2.8 2.4 4.2 5.6 4.2 9.4v3.2H7.8v-3.2c0-3.8 1.4-7 4.2-9.4z",
+  "trazos": "M7.8 12.2l-3.3 3.3v2.3l3.3-1.2M16.2 12.2l3.3 3.3v2.3l-3.3-1.2M10.2 10.2a1.8 1.8 0 1 1 3.6 0 1.8 1.8 0 1 1-3.6 0zM10 18.6l2 2.2 2-2.2"
+}

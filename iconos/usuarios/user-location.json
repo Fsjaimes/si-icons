@@ -1,0 +1,6 @@
+{
+  "nombre": "user-location",
+  "idea": "Persona abierta abajo a la derecha con pin de ubicación",
+  "piezas": ["usuario-abierto"],
+  "trazos": "M18 21.3c-1.8-1.4-3-2.6-3-4a3 3 0 1 1 6 0c0 1.4-1.2 2.6-3 4zM18 17.3h.01"
+}

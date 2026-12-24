@@ -1,0 +1,6 @@
+{
+  "nombre": "message",
+  "idea": "Burbuja de chat clásica con tres puntos suspensivos horizontales",
+  "piezas": ["chat"],
+  "trazos": "M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"
+}

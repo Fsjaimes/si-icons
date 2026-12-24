@@ -1,0 +1,6 @@
+{
+  "nombre": "registered",
+  "idea": "Círculo contenedor con letra R de marca registrada",
+  "piezas": ["circulo"],
+  "trazos": "M9.5 16V8h3.2a2.2 2.2 0 0 1 0 4.4H9.5M12.6 12.4L15 16"
+}

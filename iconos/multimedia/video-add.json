@@ -1,0 +1,8 @@
+{
+  "nombre": "video-add",
+  "idea": "Videocámara con signo más centrado en el cuerpo para añadir video",
+  "piezas": [
+    "camara-video"
+  ],
+  "trazos": "M9.5 9.2v5.6M6.7 12h5.6"
+}

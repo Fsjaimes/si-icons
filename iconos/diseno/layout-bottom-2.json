@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-bottom-2",
+  "idea": "Marco cuadrado con una barra flotante horizontal separada en la zona inferior",
+  "deriva": {
+    "de": "layout-top-2",
+    "giro": 180
+  }
+}

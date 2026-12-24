@@ -1,0 +1,5 @@
+{
+  "nombre": "file-reduce",
+  "idea": "Hoja abierta abajo a la derecha con signo menos",
+  "piezas": ["archivo-abierto", "mod-reduce"]
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "folder-chart-2",
+  "idea": "Carpeta completa con gráfica circular de pastel centrada",
+  "piezas": ["carpeta"],
+  "trazos": "M8.5 13.3a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0zM12 9.8v3.5h3.5"
+}

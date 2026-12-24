@@ -1,0 +1,7 @@
+{
+  "nombre": "list-settings",
+  "idea": "Lista de tres filas con viñetas y engranaje de ajuste abajo a la derecha",
+  "piezas": ["mod-settings"],
+  "trazos": "M3.8 5.5h.01M7.6 5.5h12.4M3.8 11.5h.01M7.6 11.5h6.2M3.8 17.5h.01M7.6 17.5h3.8",
+  "sin_sombra": "Filas de lista y puntos con modificador de engranaje sin área principal cerrada"
+}

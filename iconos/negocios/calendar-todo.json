@@ -1,0 +1,6 @@
+{
+  "nombre": "calendar-todo",
+  "idea": "Calendario con dos filas de tareas con viñetas",
+  "piezas": ["calendario"],
+  "trazos": "M7.5 13.5h.01M10.5 13.5h6M7.5 17h.01M10.5 17h4.2"
+}

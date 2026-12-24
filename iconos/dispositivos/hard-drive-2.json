@@ -1,0 +1,6 @@
+{
+  "nombre": "hard-drive-2",
+  "idea": "Unidad vertical de disco duro interno mostrando plato circular superior y bahía inferior",
+  "contorno": "M6.5 3.5h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z",
+  "trazos": "M8.4 9.8a3.6 3.6 0 1 1 7.2 0 3.6 3.6 0 1 1-7.2 0zM12 9.8h.01M4.5 16.2h15M16 18.4h.01"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "parking-box",
+  "idea": "Señal vial cuadrada de estacionamiento con la letra P montada sobre poste inferior",
+  "contorno": "M7.2 3h9.6A2.2 2.2 0 0 1 19 5.2v9.1a2.2 2.2 0 0 1-2.2 2.2H7.2A2.2 2.2 0 0 1 5 14.3V5.2A2.2 2.2 0 0 1 7.2 3z",
+  "trazos": "M9.8 13.2V6.4h2.8a2.1 2.1 0 0 1 0 4.2H9.8M12 16.5V21"
+}

@@ -1,0 +1,5 @@
+{
+  "nombre": "user-follow",
+  "idea": "Persona abierta abajo a la derecha con marca de verificación",
+  "piezas": ["usuario-abierto", "mod-check"]
+}

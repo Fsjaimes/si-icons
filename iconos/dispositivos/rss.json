@@ -1,0 +1,7 @@
+{
+  "nombre": "rss",
+  "idea": "Nodo circular inferior izquierdo emitiendo dos arcos concéntricos de canal de noticias",
+  "contorno": "M3.5 18.3a2.2 2.2 0 1 1 4.4 0 2.2 2.2 0 1 1-4.4 0z",
+  "trazos": "M3.5 10.5a10 10 0 0 1 10 10M3.5 4A16.5 16.5 0 0 1 20 20.5",
+  "x": 9.1
+}

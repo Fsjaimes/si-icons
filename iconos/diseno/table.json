@@ -1,0 +1,6 @@
+{
+  "nombre": "table",
+  "idea": "Tabla estructurada con fila de encabezado completa y dos columnas divididas debajo",
+  "contorno": "M5.7 4h12.6a2.2 2.2 0 0 1 2.2 2.2v11.6a2.2 2.2 0 0 1-2.2 2.2H5.7a2.2 2.2 0 0 1-2.2-2.2V6.2A2.2 2.2 0 0 1 5.7 4z",
+  "trazos": "M3.5 9h17M3.5 14.5h17M12 9v11"
+}

@@ -1,0 +1,7 @@
+{
+  "nombre": "refund-2",
+  "idea": "Flecha circular en sentido antihorario rodeando un signo de dólar",
+  "contorno": "M4.8 8.4a8 8 0 1 1 .8 8.4",
+  "trazos": "M4.4 4.4l.4 4 4-.4M12 7.2v9.6M14.2 9.4c0-.9-.9-1.5-2.2-1.5s-2.2.6-2.2 1.5c0 2 4.4 1.3 4.4 3.4 0 1-.9 1.6-2.2 1.6s-2.2-.6-2.2-1.6",
+  "sombra": "M4 12a8 8 0 1 1 16 0 8 8 0 1 1-16 0z"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-5",
+  "idea": "Distribución con barra lateral izquierda de altura completa y cabecera en el área derecha",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M9.5 3.5v17M9.5 9.5h11"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "disc",
+  "idea": "Disco óptico circular con orificio central y dos reflejos curvos en diagonal",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M9.4 12a2.6 2.6 0 1 1 5.2 0 2.6 2.6 0 1 1-5.2 0zM6.6 9.8a5.8 5.8 0 0 1 3.2-3.2M17.4 14.2a5.8 5.8 0 0 1-3.2 3.2"
+}

@@ -1,0 +1,7 @@
+{
+  "nombre": "key",
+  "idea": "Llave horizontal con cabeza circular izquierda, barra recta y dos dientes a la derecha",
+  "contorno": "M3.2 12a3.8 3.8 0 1 1 7.6 0 3.8 3.8 0 1 1-7.6 0z",
+  "trazos": "M6.5 12h.01M10.8 12H21M17.2 12v3M20.5 12v4",
+  "x": 7.5
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "hotspot",
+  "idea": "Punto de acceso móvil con núcleo circular rodeado de dos arcos abiertos hacia abajo",
+  "contorno": "M9.8 12a2.2 2.2 0 1 1 4.4 0 2.2 2.2 0 1 1-4.4 0z",
+  "trazos": "M8.2 15.8a5.4 5.4 0 1 1 7.6 0M5.8 18.2a8.8 8.8 0 1 1 12.4 0"
+}

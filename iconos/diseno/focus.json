@@ -1,0 +1,6 @@
+{
+  "nombre": "focus",
+  "idea": "Retícula de enfoque con círculo central rodeado por cuatro arcos de cuadrante abiertos",
+  "contorno": "M9.6 12a2.4 2.4 0 1 1 4.8 0 2.4 2.4 0 1 1-4.8 0z",
+  "trazos": "M4.5 8.5a8.4 8.4 0 0 1 4-4M15.5 4.5a8.4 8.4 0 0 1 4 4M19.5 15.5a8.4 8.4 0 0 1-4 4M8.5 19.5a8.4 8.4 0 0 1-4-4"
+}

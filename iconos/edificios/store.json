@@ -1,0 +1,6 @@
+{
+  "nombre": "store",
+  "idea": "Tienda clásica con toldo festoneado en tres ondas y puerta central",
+  "contorno": "M4.5 10.8h15V19a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 19z",
+  "trazos": "M3.2 8.2L5 4h14l1.8 4.2a2.9 2.6 0 0 1-5.8 0 2.9 2.6 0 0 1-6 0 2.9 2.6 0 0 1-5.8 0zM9.8 20.5V15h4.4v5.5"
+}

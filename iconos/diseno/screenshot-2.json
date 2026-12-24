@@ -1,0 +1,7 @@
+{
+  "nombre": "screenshot-2",
+  "idea": "Recuadro de selección discontinua con puntero de cursor en la esquina inferior derecha",
+  "contorno": "M13.6 13l7 2.8-2.9 1.2-1.2 2.9z",
+  "trazos": "M3.8 8V5.6a1.8 1.8 0 0 1 1.8-1.8H8M11 3.8h2.5M16.5 3.8h.2a1.8 1.8 0 0 1 1.8 1.8V8M3.8 11v2.2M3.8 16v.5a1.8 1.8 0 0 0 1.8 1.8H8M10.8 18.3h.8",
+  "x": 16.8
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "speaker",
+  "idea": "Caja de altavoz vertical de dos vías con agudo superior y gran cono inferior",
+  "contorno": "M7.2 3h9.6A2.2 2.2 0 0 1 19 5.2v13.6a2.2 2.2 0 0 1-2.2 2.2H7.2A2.2 2.2 0 0 1 5 18.8V5.2A2.2 2.2 0 0 1 7.2 3z",
+  "trazos": "M11.5 7.2a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 7.2h.01M8.4 14.2a3.6 3.6 0 1 1 7.2 0 3.6 3.6 0 1 1-7.2 0zM12 14.2h.01"
+}

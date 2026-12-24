@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-grid",
+  "idea": "Marco cuadrado dividido en cuatro cuadrantes iguales de dos por dos",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M12 3.5v17M3.5 12h17"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "suitcase-3",
+  "idea": "Maleta de cabina con tirador en T, dos franjas horizontales y ruedas inferiores",
+  "contorno": "M8 7.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9.5a2 2 0 0 1 2-2z",
+  "trazos": "M12 7.5V3.5M9.2 3.5h5.6M6 11.4h12M6 15.2h12M8.8 19v1.8M15.2 19v1.8"
+}

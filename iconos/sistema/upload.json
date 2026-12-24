@@ -1,0 +1,6 @@
+{
+  "nombre": "upload",
+  "idea": "Flecha hacia arriba saliendo desde una bandeja abierta",
+  "trazos": "M12 15.4V4.2M8 8l4-4 4 4M4 15.5V18a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2.5",
+  "sin_sombra": "Flecha y bandeja abierta sin área cerrada"
+}

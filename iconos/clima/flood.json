@@ -1,0 +1,7 @@
+{
+  "nombre": "flood",
+  "idea": "Casa parcialmente cubierta por dos olas onduladas de inundación en la base",
+  "contorno": "M4.5 13.2V9.4L12 3.8l7.5 5.6v3.8",
+  "trazos": "M3 16.2q3-2.2 6 0t6 0 6 0M3 19.8q3-2.2 6 0t6 0 6 0",
+  "sombra": "M12 3.8l7.5 5.6v3.8q-3.8-1.8-7.5 0t-7.5 0V9.4z"
+}

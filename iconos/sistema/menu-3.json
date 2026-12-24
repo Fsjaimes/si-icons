@@ -1,0 +1,5 @@
+{
+  "nombre": "menu-3",
+  "idea": "Menú de tres líneas alineadas a la derecha de largo decreciente",
+  "deriva": { "de": "menu-2", "espejo": "x" }
+}

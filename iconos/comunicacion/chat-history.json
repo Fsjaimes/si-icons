@@ -1,0 +1,5 @@
+{
+  "nombre": "chat-history",
+  "idea": "Burbuja de chat abierta abajo a la derecha con reloj de historial",
+  "piezas": ["chat-abierto", "mod-history"]
+}

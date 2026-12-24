@@ -1,0 +1,6 @@
+{
+  "nombre": "folder-received",
+  "idea": "Carpeta abierta abajo a la derecha con flecha recta entrante",
+  "piezas": ["carpeta-abierta"],
+  "trazos": "M21 18h-6.1M17.5 15.4L14.9 18l2.6 2.6"
+}

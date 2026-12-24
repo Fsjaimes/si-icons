@@ -1,0 +1,7 @@
+{
+  "nombre": "compasses",
+  "idea": "Compás de dibujo con bisagra circular superior, dos patas abiertas y arco de radio",
+  "contorno": "M9.6 7.4a2.4 2.4 0 1 1 4.8 0 2.4 2.4 0 1 1-4.8 0z",
+  "trazos": "M12 3v2M10.5 9.4L5.5 20.5M13.5 9.4l5 11.1M5.5 15.2a11 11 0 0 0 13 0",
+  "x": 9.5
+}

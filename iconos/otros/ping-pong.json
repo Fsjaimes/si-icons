@@ -1,0 +1,7 @@
+{
+  "nombre": "ping-pong",
+  "idea": "Raqueta de tenis de mesa inclinada con mango inferior derecho y pelota redonda separada",
+  "contorno": "M12.9 14.1a5 5 0 1 1 0-7.1 5 5 0 0 1 0 7.1z",
+  "trazos": "M10.5 15.2l3-3M12.9 14.1l4.4 4.4a1.6 1.6 0 0 1-2.2 2.2l-4.4-4.4M16.6 5.8a2 2 0 1 1 4 0 2 2 0 1 1-4 0z",
+  "x": 9.4
+}

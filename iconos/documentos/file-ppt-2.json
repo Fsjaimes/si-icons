@@ -1,0 +1,6 @@
+{
+  "nombre": "file-ppt-2",
+  "idea": "Ficha cuadrada de presentación con letra P grande",
+  "piezas": ["cuadro"],
+  "trazos": "M9.5 16V8h3.4a2.4 2.4 0 0 1 0 4.8H9.5"
+}

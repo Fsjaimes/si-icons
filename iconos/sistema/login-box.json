@@ -1,0 +1,8 @@
+{
+  "nombre": "login-box",
+  "idea": "Marco cuadrado abierto a la izquierda con flecha entrando hacia la derecha",
+  "contorno": "M10 3.5h8a2.5 2.5 0 0 1 2.5 2.5v12a2.5 2.5 0 0 1-2.5 2.5h-8",
+  "trazos": "M3.5 12h11M11 8.5L14.5 12 11 15.5",
+  "sombra": "M10 3.5h8a2.5 2.5 0 0 1 2.5 2.5v12a2.5 2.5 0 0 1-2.5 2.5h-8z",
+  "x": 15
+}

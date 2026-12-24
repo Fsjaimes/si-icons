@@ -1,0 +1,8 @@
+{
+  "nombre": "pause-circle",
+  "idea": "Círculo contenedor con dos barras verticales de pausa centradas",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M9.6 8.2v7.6M14.4 8.2v7.6"
+}

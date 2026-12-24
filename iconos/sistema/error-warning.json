@@ -1,0 +1,6 @@
+{
+  "nombre": "error-warning",
+  "idea": "Círculo contenedor con signo de exclamación de alerta",
+  "piezas": ["circulo"],
+  "trazos": "M12 7.8v5.2M12 16.2h.01"
+}

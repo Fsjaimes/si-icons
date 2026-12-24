@@ -1,0 +1,6 @@
+{
+  "nombre": "chat-voice",
+  "idea": "Burbuja de chat con tres barras verticales de onda de voz",
+  "piezas": ["chat"],
+  "trazos": "M8.5 9v3.2M12 7.2V14M15.5 9v3.2"
+}

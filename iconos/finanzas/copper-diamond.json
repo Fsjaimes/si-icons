@@ -1,0 +1,6 @@
+{
+  "nombre": "copper-diamond",
+  "idea": "Moneda antigua circular con agujero central en forma de rombo",
+  "piezas": ["circulo"],
+  "trazos": "M12 8.2L15.8 12 12 15.8 8.2 12z"
+}

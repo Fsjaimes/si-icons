@@ -1,0 +1,10 @@
+{
+  "nombre": "git-repository-private",
+  "idea": "Libro de repositorio privado con candado cerrado en la esquina inferior derecha",
+  "contorno": "M19.5 11.7V5.2a1.7 1.7 0 0 0-1.7-1.7h-11a2.3 2.3 0 0 0-2.3 2.3v12.4a2.3 2.3 0 0 0 2.3 2.3h4.9",
+  "trazos": "M4.5 18.2a2 2 0 0 1 2-2h5.2M8.2 3.5v12.7",
+  "sombra": "M6.8 3.5h11a1.7 1.7 0 0 1 1.7 1.7V12h-3a4 4 0 0 0-4 4v4.5H6.8a2.3 2.3 0 0 1-2.3-2.3V5.8a2.3 2.3 0 0 1 2.3-2.3z",
+  "piezas": [
+    "mod-lock"
+  ]
+}

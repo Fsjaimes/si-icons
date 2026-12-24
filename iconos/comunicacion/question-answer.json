@@ -1,0 +1,7 @@
+{
+  "nombre": "question-answer",
+  "idea": "Dos bocadillos rectangulares de diálogo con el delantero abajo a la derecha",
+  "contorno": "M10.5 8.5h8a2 2 0 0 1 2 2V16a2 2 0 0 1-2 2h-.5v2.8L14.5 18h-4a2 2 0 0 1-2-2v-5.5a2 2 0 0 1 2-2z",
+  "trazos": "M15 8.5V6a2 2 0 0 0-2-2H5.5a2 2 0 0 0-2 2v6.5a2 2 0 0 0 2 2H6V17l2.5-2.2",
+  "x": 14.5
+}

@@ -1,0 +1,5 @@
+{
+  "nombre": "folder-add",
+  "idea": "Carpeta abierta abajo a la derecha con signo más",
+  "piezas": ["carpeta-abierta", "mod-add"]
+}

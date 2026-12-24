@@ -1,0 +1,6 @@
+{
+  "nombre": "traffic-light",
+  "idea": "Semáforo vertical de tres luces macizas con viseras laterales en ambos costados",
+  "contorno": "M10 3h4a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z",
+  "trazos": "M11.5 7.2a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 7.2h.01M11.5 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 12h.01M11.5 16.8a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 16.8h.01M4.2 6.8L7 7.6M4.2 11.6l2.8.8M4.2 16.4l2.8.8M19.8 6.8L17 7.6M19.8 11.6l-2.8.8M19.8 16.4l-2.8.8"
+}

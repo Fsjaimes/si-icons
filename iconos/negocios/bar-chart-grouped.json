@@ -1,0 +1,6 @@
+{
+  "nombre": "bar-chart-grouped",
+  "idea": "Gráfica de ejes en L con dos pares de barras agrupadas",
+  "trazos": "M3.5 4v16h17M7.2 20v-7M10.2 20V9M15 20v-9M18 20v-5",
+  "sin_sombra": "Ejes y barras lineales abiertas sin área cerrada"
+}

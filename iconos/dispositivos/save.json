@@ -1,0 +1,6 @@
+{
+  "nombre": "save",
+  "idea": "Disquete clásico de esquina biselada con pestaña superior y etiqueta rectangular inferior",
+  "contorno": "M5.5 3.5H16l4.5 4.5v10.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z",
+  "trazos": "M7.5 3.5v5h8v-5M7 20.5v-6a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v6"
+}

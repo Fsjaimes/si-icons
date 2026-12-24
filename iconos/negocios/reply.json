@@ -1,0 +1,5 @@
+{
+  "nombre": "reply",
+  "idea": "Flecha cerrada en cinta curva apuntando hacia la izquierda para responder",
+  "deriva": { "de": "share-forward", "espejo": "x" }
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "add-circle",
+  "idea": "Círculo contenedor con signo más centrado",
+  "piezas": ["circulo"],
+  "trazos": "M12 8.2v7.6M8.2 12h7.6"
+}

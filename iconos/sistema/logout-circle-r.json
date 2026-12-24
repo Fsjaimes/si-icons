@@ -1,0 +1,8 @@
+{
+  "nombre": "logout-circle-r",
+  "idea": "Círculo abierto a la derecha con flecha saliendo hacia la derecha",
+  "contorno": "M18 5.29a9 9 0 1 0 0 13.42",
+  "trazos": "M9.5 12h11M17 8.5L20.5 12 17 15.5",
+  "sombra": "M18 5.29a9 9 0 1 0 0 13.42z",
+  "x": 11
+}

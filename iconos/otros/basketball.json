@@ -1,0 +1,8 @@
+{
+  "nombre": "basketball",
+  "idea": "Balón de baloncesto circular con ejes perpendiculares y dos costuras curvas laterales",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M12 3v18M3 12h18M5.6 5.6a8.8 8.8 0 0 1 0 12.8M18.4 5.6a8.8 8.8 0 0 0 0 12.8"
+}

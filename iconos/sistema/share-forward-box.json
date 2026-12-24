@@ -1,0 +1,7 @@
+{
+  "nombre": "share-forward-box",
+  "idea": "Caja abierta arriba a la derecha con flecha curva de reenvío",
+  "contorno": "M12 5.5H6A2.5 2.5 0 0 0 3.5 8v10A2.5 2.5 0 0 0 6 20.5h11a2.5 2.5 0 0 0 2.5-2.5v-3",
+  "trazos": "M10 14.5c.8-3.8 3.4-5.5 7.5-5.5h3M17 5.5L20.5 9 17 12.5",
+  "sombra": "M6 5.5h6v6a4 4 0 0 0 4 4h3.5V18a2.5 2.5 0 0 1-2.5 2.5H6A2.5 2.5 0 0 1 3.5 18V8A2.5 2.5 0 0 1 6 5.5z"
+}

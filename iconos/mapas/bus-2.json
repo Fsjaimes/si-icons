@@ -1,0 +1,7 @@
+{
+  "nombre": "bus-2",
+  "idea": "Autobús turístico de dos pisos de perfil hacia la derecha con doble hilera de ventanas",
+  "contorno": "M4.8 18H3V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12h-1.8",
+  "trazos": "M9.2 18h5.6M3 9h18M3 13.5h18M4.8 18a2.2 2.2 0 1 1 4.4 0 2.2 2.2 0 1 1-4.4 0zM14.8 18a2.2 2.2 0 1 1 4.4 0 2.2 2.2 0 1 1-4.4 0z",
+  "sombra": "M3 18V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12h-1.8a2.2 2.2 0 0 0-4.4 0H9.2a2.2 2.2 0 0 0-4.4 0z"
+}

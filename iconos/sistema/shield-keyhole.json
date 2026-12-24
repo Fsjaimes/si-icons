@@ -1,0 +1,6 @@
+{
+  "nombre": "shield-keyhole",
+  "idea": "Escudo de protección con ojo de cerradura en el interior",
+  "piezas": ["escudo"],
+  "trazos": "M10.2 10.2a1.8 1.8 0 1 1 3.6 0 1.8 1.8 0 1 1-3.6 0zM12 12v3.6"
+}

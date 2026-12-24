@@ -1,0 +1,6 @@
+{
+  "nombre": "file-gif",
+  "idea": "Hoja de imagen animada GIF con letra G centrada",
+  "piezas": ["archivo"],
+  "trazos": "M14.6 12.2a3 3 0 1 0 .4 2.8v-1h-2.6"
+}

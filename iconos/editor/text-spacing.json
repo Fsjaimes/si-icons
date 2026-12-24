@@ -1,0 +1,6 @@
+{
+  "nombre": "text-spacing",
+  "idea": "Letra T sobre una flecha horizontal doble que indica espaciado entre caracteres",
+  "trazos": "M6.5 4.5h11M12 4.5v8.5M4.5 17.5h15M7.2 15l-2.7 2.5 2.7 2.5M16.8 15l2.7 2.5-2.7 2.5",
+  "sin_sombra": "Letra y flecha de espaciado sin área cerrada"
+}

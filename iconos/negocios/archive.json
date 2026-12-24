@@ -1,0 +1,5 @@
+{
+  "nombre": "archive",
+  "idea": "Caja de archivo con tapa superior y ranura frontal",
+  "deriva": { "de": "inventory" }
+}

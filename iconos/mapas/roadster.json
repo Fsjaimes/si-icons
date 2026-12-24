@@ -1,0 +1,8 @@
+{
+  "nombre": "roadster",
+  "idea": "Automóvil deportivo descapotable de perfil hacia la derecha con parabrisas inclinado",
+  "contorno": "M4.5 16.5H3v-3.2a1.6 1.6 0 0 1 1.6-1.6H17l3.1 1.2a1.4 1.4 0 0 1 .9 1.3v2.3h-1.5",
+  "trazos": "M9.1 16.5h5.8M14 11.7L11.2 8M7.2 11.7V9.6h2.2M4.5 16.5a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0zM14.9 16.5a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0z",
+  "sombra": "M3 16.5v-3.2a1.6 1.6 0 0 1 1.6-1.6H17l3.1 1.2a1.4 1.4 0 0 1 .9 1.3v2.3h-1.5a2.3 2.3 0 0 0-4.6 0H9.1a2.3 2.3 0 0 0-4.6 0z",
+  "x": 12.4
+}

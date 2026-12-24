@@ -1,0 +1,7 @@
+{
+  "nombre": "delete-bin-4",
+  "idea": "Papelera con tapa abombada en arco y dos barras verticales",
+  "contorno": "M5.5 9.2h13v9.3a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z",
+  "trazos": "M4.2 9.2h15.6M6.2 9.2a5.8 5.2 0 0 1 11.6 0M9.8 13v4M14.2 13v4",
+  "sombra": "M6.2 9.2a5.8 5.2 0 0 1 11.6 0h.7v9.3a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2V9.2z"
+}

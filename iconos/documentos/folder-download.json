@@ -1,0 +1,5 @@
+{
+  "nombre": "folder-download",
+  "idea": "Carpeta abierta abajo a la derecha con flecha de descarga",
+  "piezas": ["carpeta-abierta", "mod-download"]
+}

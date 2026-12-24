@@ -1,0 +1,6 @@
+{
+  "nombre": "menu-5",
+  "idea": "Menú de tres líneas horizontales con viñetas a la izquierda",
+  "trazos": "M4.5 6h.01M8.5 6h11.5M4.5 12h.01M8.5 12h11.5M4.5 18h.01M8.5 18h11.5",
+  "sin_sombra": "Signo de líneas y puntos sueltos sin área cerrada"
+}

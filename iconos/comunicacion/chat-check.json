@@ -1,0 +1,5 @@
+{
+  "nombre": "chat-check",
+  "idea": "Burbuja de chat abierta abajo a la derecha con marca de verificación",
+  "piezas": ["chat-abierto", "mod-check"]
+}

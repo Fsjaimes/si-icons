@@ -1,0 +1,6 @@
+{
+  "nombre": "ruler",
+  "idea": "Regla recta graduada en diagonal con tres marcas de medición en el borde",
+  "contorno": "M4.4 16.4l12-12a1.6 1.6 0 0 1 2.3 0l1.9 1.9a1.6 1.6 0 0 1 0 2.3l-12 12a1.6 1.6 0 0 1-2.3 0l-1.9-1.9a1.6 1.6 0 0 1 0-2.3z",
+  "trazos": "M7.2 13.6l1.8 1.8M10.4 10.4l2.4 2.4M13.6 7.2l1.8 1.8"
+}

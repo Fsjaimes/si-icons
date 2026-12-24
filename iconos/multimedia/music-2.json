@@ -1,0 +1,6 @@
+{
+  "nombre": "music-2",
+  "idea": "Dos notas musicales corcheas unidas por doble barra superior inclinada",
+  "contorno": "M4 17a2.8 2.8 0 1 1 5.6 0 2.8 2.8 0 1 1-5.6 0zM13.6 15.5a2.8 2.8 0 1 1 5.6 0 2.8 2.8 0 1 1-5.6 0z",
+  "trazos": "M9.6 17V5.8l9.6-1.5v11.2M9.6 9l9.6-1.5"
+}

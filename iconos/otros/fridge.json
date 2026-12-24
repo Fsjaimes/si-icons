@@ -1,0 +1,6 @@
+{
+  "nombre": "fridge",
+  "idea": "Refrigerador vertical de dos puertas con tiradores laterales y patas inferiores",
+  "contorno": "M7.5 3h9a2 2 0 0 1 2 2v12.8a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z",
+  "trazos": "M5.5 9.5h13M8.5 5.6v1.6M8.5 12v3.6M7.8 19.8V21M16.2 19.8V21"
+}

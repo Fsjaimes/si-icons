@@ -1,0 +1,5 @@
+{
+  "nombre": "bubble-chart",
+  "idea": "Gráfica de dispersión con tres burbujas circulares de distinto tamaño",
+  "contorno": "M10.6 8.8a4.6 4.6 0 1 1 9.2 0 4.6 4.6 0 1 1-9.2 0zM3.6 15.8a3.2 3.2 0 1 1 6.4 0 3.2 3.2 0 1 1-6.4 0zM13.8 18.2a2 2 0 1 1 4 0 2 2 0 1 1-4 0z"
+}

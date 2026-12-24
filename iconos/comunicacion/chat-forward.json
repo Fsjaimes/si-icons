@@ -1,0 +1,5 @@
+{
+  "nombre": "chat-forward",
+  "idea": "Burbuja de chat abierta abajo a la derecha con flecha de reenvío",
+  "piezas": ["chat-abierto", "mod-transfer"]
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "file-3",
+  "idea": "Hoja vertical con esquina inferior derecha doblada",
+  "contorno": "M7 3h10a2 2 0 0 1 2 2v11l-5 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z",
+  "trazos": "M14 21v-3.5a1.5 1.5 0 0 1 1.5-1.5H19"
+}

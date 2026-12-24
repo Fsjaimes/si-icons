@@ -1,0 +1,5 @@
+{
+  "nombre": "file-history",
+  "idea": "Hoja abierta abajo a la derecha con reloj de historial",
+  "piezas": ["archivo-abierto", "mod-history"]
+}

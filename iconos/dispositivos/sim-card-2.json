@@ -1,0 +1,7 @@
+{
+  "nombre": "sim-card-2",
+  "idea": "Dos tarjetas SIM apiladas con esquina biselada y contactos lineales en la tarjeta frontal",
+  "contorno": "M6 5.5h6l3.5 3.5v9.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2z",
+  "trazos": "M8.5 3.2h6.8L19.5 7.4V17M7.5 11.8h4.5M7.5 15.6h4.5",
+  "x": 10.2
+}

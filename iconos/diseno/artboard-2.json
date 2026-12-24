@@ -1,0 +1,6 @@
+{
+  "nombre": "artboard-2",
+  "idea": "Lienzo cuadrado redondeado rodeado de ocho marcas exteriores separadas de registro",
+  "contorno": "M8.5 7h7A1.5 1.5 0 0 1 17 8.5v7a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 15.5v-7A1.5 1.5 0 0 1 8.5 7z",
+  "trazos": "M7 2.8v1.5M17 2.8v1.5M7 19.7v1.5M17 19.7v1.5M2.8 7h1.5M19.7 7h1.5M2.8 17h1.5M19.7 17h1.5"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "auction",
+  "idea": "Mazo de subasta inclinado con mango y bloque base horizontal",
+  "contorno": "M12.5 3.6l5.4 5.4a1.2 1.2 0 0 1 0 1.7l-2.6 2.6a1.2 1.2 0 0 1-1.7 0L8.2 7.9a1.2 1.2 0 0 1 0-1.7l2.6-2.6a1.2 1.2 0 0 1 1.7 0z",
+  "trazos": "M10.8 10.6L4.2 17.2M12.5 20h8"
+}

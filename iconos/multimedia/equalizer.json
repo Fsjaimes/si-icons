@@ -1,0 +1,6 @@
+{
+  "nombre": "equalizer",
+  "idea": "Tres carriles horizontales de ecualizador con perillas circulares escalonadas",
+  "contorno": "M6.7 6a1.8 1.8 0 1 1 3.6 0 1.8 1.8 0 1 1-3.6 0zM13.7 12a1.8 1.8 0 1 1 3.6 0 1.8 1.8 0 1 1-3.6 0zM8.2 18a1.8 1.8 0 1 1 3.6 0 1.8 1.8 0 1 1-3.6 0z",
+  "trazos": "M3.5 6h3.2M10.3 6h10.2M3.5 12h10.2M17.3 12h3.2M3.5 18h4.7M11.8 18h8.7"
+}

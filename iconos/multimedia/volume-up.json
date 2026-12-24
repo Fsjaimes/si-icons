@@ -1,0 +1,8 @@
+{
+  "nombre": "volume-up",
+  "idea": "Altavoz con dos ondas concéntricas de sonido a la derecha para volumen alto",
+  "piezas": [
+    "altavoz"
+  ],
+  "trazos": "M15.3 9.2a3.8 3.8 0 0 1 0 5.6M18.3 6.2a8 8 0 0 1 0 11.6"
+}

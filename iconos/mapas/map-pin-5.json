@@ -1,0 +1,6 @@
+{
+  "nombre": "map-pin-5",
+  "idea": "Marcador de ubicación apuntando al centro de un anillo elíptico de superficie",
+  "contorno": "M12 3a5.8 5.8 0 0 1 5.8 5.8c0 3.8-3.8 6.8-5.8 8.4-2-1.6-5.8-4.6-5.8-8.4A5.8 5.8 0 0 1 12 3z",
+  "trazos": "M6.2 16.5a7.2 2.4 0 1 0 11.6 0"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "todo",
+  "idea": "Bloc de pendientes con tres anillas superiores y dos tareas",
+  "contorno": "M6.5 5.2h11a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2V7.2a2 2 0 0 1 2-2z",
+  "trazos": "M8.5 3.2v3.2M12 3.2v3.2M15.5 3.2v3.2M8.2 11.8h.01M11 11.8h5M8.2 15.8h.01M11 15.8h5"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "video-upload",
+  "idea": "Videocámara con flecha hacia arriba centrada en el cuerpo para subir video",
+  "piezas": [
+    "camara-video"
+  ],
+  "trazos": "M9.5 15V9M7 11.5L9.5 9l2.5 2.5"
+}

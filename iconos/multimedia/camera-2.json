@@ -1,0 +1,6 @@
+{
+  "nombre": "camera-2",
+  "idea": "Cámara compacta rectangular de techo plano con lente desplazada a la derecha y flash",
+  "contorno": "M5.5 5.5h13A2.5 2.5 0 0 1 21 8v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16V8a2.5 2.5 0 0 1 2.5-2.5z",
+  "trazos": "M10.4 12a3.6 3.6 0 1 1 7.2 0 3.6 3.6 0 1 1-7.2 0zM6.5 9.2a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM7 9.2h.01"
+}

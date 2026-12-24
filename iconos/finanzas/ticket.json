@@ -1,0 +1,6 @@
+{
+  "nombre": "ticket",
+  "idea": "Boleto horizontal con muescas laterales y línea divisoria de talón",
+  "contorno": "M5 5.5h14a2 2 0 0 1 2 2v2.3a2.2 2.2 0 0 0 0 4.4v2.3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2.3a2.2 2.2 0 0 0 0-4.4V7.5a2 2 0 0 1 2-2z",
+  "trazos": "M15 5.5v13"
+}

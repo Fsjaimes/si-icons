@@ -1,0 +1,5 @@
+{
+  "nombre": "file-lock",
+  "idea": "Hoja abierta abajo a la derecha con candado de seguridad",
+  "piezas": ["archivo-abierto", "mod-lock"]
+}

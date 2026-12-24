@@ -1,0 +1,6 @@
+{
+  "nombre": "ticket-2",
+  "idea": "Entrada horizontal con muescas laterales y estrella de evento centrada",
+  "contorno": "M5 5.5h14a2 2 0 0 1 2 2v2.3a2.2 2.2 0 0 0 0 4.4v2.3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2.3a2.2 2.2 0 0 0 0-4.4V7.5a2 2 0 0 1 2-2z",
+  "trazos": "M12 8.4l.95 2.05 2.25.25-1.7 1.5.45 2.2L12 13.3l-1.95 1.1.45-2.2-1.7-1.5 2.25-.25z"
+}

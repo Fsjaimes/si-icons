@@ -1,0 +1,8 @@
+{
+  "nombre": "focus-2",
+  "idea": "Diana concéntrica de dos anillos y punto central macizo para puntería",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M6.6 12a5.4 5.4 0 1 1 10.8 0 5.4 5.4 0 1 1-10.8 0zM11.5 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 12h.01"
+}

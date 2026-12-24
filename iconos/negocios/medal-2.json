@@ -1,0 +1,6 @@
+{
+  "nombre": "medal-2",
+  "idea": "Condecoración con barra superior, cinta vertical y estrella inferior",
+  "contorno": "M12 10.2l1.6 3.5 3.8.4-2.8 2.6.8 3.8-3.4-1.9-3.4 1.9.8-3.8-2.8-2.6 3.8-.4z",
+  "trazos": "M6 3.5h12M8.5 3.5v6M15.5 3.5v6"
+}

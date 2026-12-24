@@ -1,0 +1,6 @@
+{
+  "nombre": "arrow-go-back",
+  "idea": "Flecha curva en forma de U apuntando hacia atrás",
+  "trazos": "M8.5 4.8L4.5 8.8l4 4M4.5 8.8h10a5 5 0 0 1 0 10H8",
+  "sin_sombra": "Flecha curva abierta de retroceso sin área cerrada"
+}

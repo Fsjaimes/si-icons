@@ -1,0 +1,6 @@
+{
+  "nombre": "folder-shield-2",
+  "idea": "Carpeta completa con escudo de seguridad centrado",
+  "piezas": ["carpeta"],
+  "trazos": "M12 9.7l3.5 1.3v2.2c0 1.8-1.3 3-3.5 3.7-2.2-.7-3.5-1.9-3.5-3.7V11z"
+}

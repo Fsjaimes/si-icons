@@ -1,0 +1,6 @@
+{
+  "nombre": "coupon-4",
+  "idea": "Cupón vertical con muescas laterales y línea divisoria horizontal",
+  "contorno": "M6.5 3.5h11a2 2 0 0 1 2 2v4.3a2.2 2.2 0 0 0 0 4.4v4.3a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-4.3a2.2 2.2 0 0 0 0-4.4V5.5a2 2 0 0 1 2-2z",
+  "trazos": "M8 12h8"
+}

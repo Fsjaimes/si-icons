@@ -1,0 +1,6 @@
+{
+  "nombre": "emotion",
+  "idea": "Rostro circular sonriente con ojos de punto",
+  "piezas": ["circulo"],
+  "trazos": "M9 10h.01M15 10h.01M8.5 14a4.2 3.6 0 0 0 7 0"
+}

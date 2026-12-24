@@ -1,0 +1,6 @@
+{
+  "nombre": "shield-flash",
+  "idea": "Escudo de protección con rayo eléctrico en el interior",
+  "piezas": ["escudo"],
+  "trazos": "M13.2 7.6L9.4 12.2h5.2l-3.8 4.6"
+}

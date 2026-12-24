@@ -1,0 +1,8 @@
+{
+  "nombre": "terminal-box",
+  "idea": "Cuadro redondeado con símbolo de línea de comandos y guion bajo en su interior",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M7.5 9.2l3 2.8-3 2.8M12.5 14.8h4"
+}

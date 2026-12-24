@@ -1,0 +1,6 @@
+{
+  "nombre": "medal",
+  "idea": "Medalla circular colgando de una cinta en uve superior con aro interior",
+  "contorno": "M6.2 14.8a5.8 5.8 0 1 1 11.6 0 5.8 5.8 0 1 1-11.6 0z",
+  "trazos": "M6 3.5h12M7.5 3.5l3.2 5.6M16.5 3.5l-3.2 5.6M10 14.8a2 2 0 1 1 4 0 2 2 0 1 1-4 0z"
+}

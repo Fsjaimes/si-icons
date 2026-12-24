@@ -1,0 +1,6 @@
+{
+  "nombre": "suitcase-2",
+  "idea": "Maleta vertical rígida con ruedas inferiores, asa telescópica en arco y ranuras verticales",
+  "contorno": "M7.7 7h8.6a2.2 2.2 0 0 1 2.2 2.2v7.6a2.2 2.2 0 0 1-2.2 2.2H7.7a2.2 2.2 0 0 1-2.2-2.2V9.2A2.2 2.2 0 0 1 7.7 7z",
+  "trazos": "M9 7V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V7M9.8 10.5v5M14.2 10.5v5M8.5 19v1.8M15.5 19v1.8"
+}

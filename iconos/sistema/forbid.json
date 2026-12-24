@@ -1,0 +1,6 @@
+{
+  "nombre": "forbid",
+  "idea": "Círculo contenedor con barra diagonal de prohibición",
+  "piezas": ["circulo"],
+  "trazos": "M5.6 5.6l12.8 12.8"
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "git-pull-request",
+  "idea": "Rama principal izquierda con dos nodos y flecha curva desde un nodo derecho solicitando integración",
+  "contorno": "M4.5 6a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0zM4.5 18a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0zM14.9 18a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0z",
+  "trazos": "M6.8 8.3v7.4M17.2 15.7V9.5A3.5 3.5 0 0 0 13.7 6h-1.9M14.2 3.8L11.8 6l2.4 2.2"
+}

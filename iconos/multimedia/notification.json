@@ -1,0 +1,6 @@
+{
+  "nombre": "notification",
+  "idea": "Campana clásica acampanada con badajo curvo inferior para notificaciones",
+  "contorno": "M12 3.5a5.5 5.5 0 0 1 5.5 5.5v4.3l1.8 2.9a.8.8 0 0 1-.7 1.3H5.4a.8.8 0 0 1-.7-1.3l1.8-2.9V9A5.5 5.5 0 0 1 12 3.5z",
+  "trazos": "M9.5 17.5a2.5 2.5 0 0 0 5 0"
+}

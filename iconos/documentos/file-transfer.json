@@ -1,0 +1,5 @@
+{
+  "nombre": "file-transfer",
+  "idea": "Hoja abierta abajo a la derecha con flecha de transferencia",
+  "piezas": ["archivo-abierto", "mod-transfer"]
+}

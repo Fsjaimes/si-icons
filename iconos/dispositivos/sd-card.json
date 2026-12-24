@@ -1,0 +1,6 @@
+{
+  "nombre": "sd-card",
+  "idea": "Tarjeta de memoria SD con esquina superior izquierda biselada y tres pines de contacto",
+  "contorno": "M9.5 3H17a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7.5z",
+  "trazos": "M9.8 6.2v3.4M12.8 6.2v3.4M15.8 6.2v3.4"
+}

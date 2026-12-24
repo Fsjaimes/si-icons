@@ -1,0 +1,6 @@
+{
+  "nombre": "qr-code",
+  "idea": "Código QR con tres cuadros de referencia en las esquinas y matriz de datos abajo a la derecha",
+  "contorno": "M4.6 3.5h3.2a1.1 1.1 0 0 1 1.1 1.1v3.2a1.1 1.1 0 0 1-1.1 1.1H4.6a1.1 1.1 0 0 1-1.1-1.1V4.6a1.1 1.1 0 0 1 1.1-1.1zM16.2 3.5h3.2a1.1 1.1 0 0 1 1.1 1.1v3.2a1.1 1.1 0 0 1-1.1 1.1h-3.2a1.1 1.1 0 0 1-1.1-1.1V4.6a1.1 1.1 0 0 1 1.1-1.1zM4.6 15.1h3.2a1.1 1.1 0 0 1 1.1 1.1v3.2a1.1 1.1 0 0 1-1.1 1.1H4.6a1.1 1.1 0 0 1-1.1-1.1v-3.2a1.1 1.1 0 0 1 1.1-1.1z",
+  "trazos": "M12 12h.01M15.2 15.2h2.2M20.2 15.2v5M15.2 20.2h2"
+}

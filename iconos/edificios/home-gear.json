@@ -1,0 +1,6 @@
+{
+  "nombre": "home-gear",
+  "idea": "Casa redondeada con engranaje de seis dientes centrado",
+  "contorno": "M10.6 3.8a2.2 2.2 0 0 1 2.8 0l6 5a2.2 2.2 0 0 1 .8 1.7v8a2.2 2.2 0 0 1-2.2 2.2H6a2.2 2.2 0 0 1-2.2-2.2v-8a2.2 2.2 0 0 1 .8-1.7z",
+  "trazos": "M10.2 13.8a1.8 1.8 0 1 1 3.6 0 1.8 1.8 0 1 1-3.6 0zM12 10.8V12M12 15.6v1.2M13.56 12.9l1.04-.6M9.4 15.3l1.04-.6M13.56 14.7l1.04.6M9.4 12.3l1.04.6"
+}

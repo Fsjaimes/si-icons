@@ -1,0 +1,6 @@
+{
+  "nombre": "database",
+  "idea": "Cilindro de base de datos de tres niveles apilados con tapa elíptica superior",
+  "contorno": "M4.5 5.6a7.5 2.4 0 1 1 15 0v12.6a7.5 2.4 0 1 1-15 0z",
+  "trazos": "M4.5 5.6a7.5 2.4 0 0 0 15 0M4.5 9.8a7.5 2.4 0 0 0 15 0M4.5 14a7.5 2.4 0 0 0 15 0"
+}

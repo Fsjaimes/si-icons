@@ -1,0 +1,6 @@
+{
+  "nombre": "feedback",
+  "idea": "Burbuja de comentario con signo de exclamación centrado",
+  "piezas": ["chat"],
+  "trazos": "M12 7.2v4.2M12 14.3h.01"
+}

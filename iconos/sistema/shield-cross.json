@@ -1,0 +1,6 @@
+{
+  "nombre": "shield-cross",
+  "idea": "Escudo de protección con cruz centrada en el interior",
+  "piezas": ["escudo"],
+  "trazos": "M12 8.2v7.2M8.4 11.8h7.2"
+}

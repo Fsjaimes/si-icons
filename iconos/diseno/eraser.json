@@ -1,0 +1,6 @@
+{
+  "nombre": "eraser",
+  "idea": "Goma de borrar rectangular inclinada bicolor apoyada sobre una línea horizontal",
+  "contorno": "M4.4 14.2l7.8-7.8a2 2 0 0 1 2.8 0l4.6 4.6a2 2 0 0 1 0 2.8l-5.7 5.7H8.8l-4.4-2.5a2 2 0 0 1 0-2.8z",
+  "trazos": "M9 9.6l6.4 6.4M13.5 19.5h6.5"
+}

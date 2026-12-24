@@ -1,0 +1,6 @@
+{
+  "nombre": "account-pin-circle",
+  "idea": "Pin circular de ubicación con busto de usuario en el centro",
+  "contorno": "M12 21c-4.8-3.6-8-6.8-8-10.5a8 8 0 1 1 16 0c0 3.7-3.2 6.9-8 10.5z",
+  "trazos": "M9.9 8.3a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0zM8.2 15.6a4.5 3.4 0 0 1 7.6 0"
+}

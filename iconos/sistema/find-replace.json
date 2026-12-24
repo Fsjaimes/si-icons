@@ -1,0 +1,8 @@
+{
+  "nombre": "find-replace",
+  "idea": "Lupa formada por una flecha circular de reemplazo con mango",
+  "contorno": "M16.9 13.8a7.2 7.2 0 1 1 0-6.6",
+  "trazos": "M17.3 3.6l-.4 3.6-3.6-.4M15.6 15.6L21 21",
+  "sombra": "M16.9 13.8a7.2 7.2 0 1 1 0-6.6a4 4 0 0 0 0 6.6z",
+  "x": 11.2
+}

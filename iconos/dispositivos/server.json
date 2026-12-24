@@ -1,0 +1,6 @@
+{
+  "nombre": "server",
+  "idea": "Dos módulos horizontales de servidor apilados con indicador LED izquierdo y rejilla derecha",
+  "contorno": "M5.5 4h13a2 2 0 0 1 2 2v2.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM5.5 13.5h13a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-2.5a2 2 0 0 1 2-2z",
+  "trazos": "M6.5 7.25a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM7 7.25h.01M13.5 7.25h4M6.5 16.75a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM7 16.75h.01M13.5 16.75h4"
+}

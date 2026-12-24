@@ -1,0 +1,6 @@
+{
+  "nombre": "input-cursor-move",
+  "idea": "Cursor de texto vertical tipo I flanqueado por puntas de flecha izquierda y derecha",
+  "trazos": "M12 4.5v15M9.5 4.5h5M9.5 19.5h5M6.5 9.2L3.8 12l2.7 2.8M17.5 9.2l2.7 2.8-2.7 2.8",
+  "sin_sombra": "Cursor de texto y flechas laterales sin área cerrada"
+}

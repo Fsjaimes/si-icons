@@ -1,0 +1,6 @@
+{
+  "nombre": "typhoon",
+  "idea": "Ojo circular central de ciclón con dos brazos espirales opuestos en giro",
+  "contorno": "M8.6 12a3.4 3.4 0 1 1 6.8 0 3.4 3.4 0 1 1-6.8 0z",
+  "trazos": "M8.6 12C8.6 6.8 12.6 3.8 18.8 4.2M15.4 12c0 5.2-4 8.2-10.2 7.8"
+}

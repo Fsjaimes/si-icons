@@ -1,0 +1,6 @@
+{
+  "nombre": "ship",
+  "idea": "Barco transatlántico de perfil hacia la derecha con chimenea, cabina y olas debajo",
+  "contorno": "M7.5 4.5h3.8v4H15a2 2 0 0 1 2 2V13h4l-2.2 4.8H5.2L3 13h2.5v-2.5a2 2 0 0 1 2-2z",
+  "trazos": "M5.5 13h11.5M9 15.4h.01M13.5 15.4h.01M3 20.4q2.2-1.2 4.5 0t4.5 0 4.5 0 4.5 0"
+}

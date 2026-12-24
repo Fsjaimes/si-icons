@@ -1,0 +1,6 @@
+{
+  "nombre": "table-alt",
+  "idea": "Tabla apaisada con tres columnas superiores y una fila completa de resumen inferior",
+  "contorno": "M5.2 5h13.6A2.2 2.2 0 0 1 21 7.2v9.6a2.2 2.2 0 0 1-2.2 2.2H5.2A2.2 2.2 0 0 1 3 16.8V7.2A2.2 2.2 0 0 1 5.2 5z",
+  "trazos": "M3 14h18M9 5v9M15 5v9"
+}

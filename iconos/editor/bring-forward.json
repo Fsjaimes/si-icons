@@ -1,0 +1,7 @@
+{
+  "nombre": "bring-forward",
+  "idea": "Dos cuadrados superpuestos con el superior izquierdo al frente y sombreado",
+  "contorno": "M5.3 3.5h7.4a1.8 1.8 0 0 1 1.8 1.8v7.4a1.8 1.8 0 0 1-1.8 1.8H5.3a1.8 1.8 0 0 1-1.8-1.8V5.3a1.8 1.8 0 0 1 1.8-1.8z",
+  "trazos": "M14.5 9.5h4.2a1.8 1.8 0 0 1 1.8 1.8v7.4a1.8 1.8 0 0 1-1.8 1.8h-7.4a1.8 1.8 0 0 1-1.8-1.8v-4.2",
+  "x": 7.4
+}

@@ -1,0 +1,6 @@
+{
+  "nombre": "slideshow",
+  "idea": "Pantalla de presentación colgada con soporte en T y líneas de texto",
+  "contorno": "M4.5 5h15v10a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2z",
+  "trazos": "M3 5h18M12 17v3.5M8.5 20.5h7M8.5 9.5h7M8.5 13h4.5"
+}

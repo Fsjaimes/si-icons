@@ -1,0 +1,6 @@
+{
+  "nombre": "file-text",
+  "idea": "Hoja con esquina doblada y tres líneas de texto",
+  "piezas": ["archivo"],
+  "trazos": "M8.5 11h7M8.5 14.2h7M8.5 17.4h4.2"
+}

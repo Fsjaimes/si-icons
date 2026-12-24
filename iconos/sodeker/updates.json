@@ -1,0 +1,8 @@
+{
+  "nombre": "updates",
+  "idea": "Hoja abierta con lápiz inclinado como la diagonal",
+  "contorno": "M12 4H6a2.5 2.5 0 0 0-2.5 2.5v11A2.5 2.5 0 0 0 6 20h11a2.5 2.5 0 0 0 2.5-2.5V13",
+  "trazos": "M7.3 9.5h3.2M7.3 13.5h2.2M18.02 2.73l3 1.6-4.43 8.3-3.09 1.7 0.09-3.3z",
+  "sombra": "M6 4h11a2.5 2.5 0 0 1 2.5 2.5v11A2.5 2.5 0 0 1 17 20H6a2.5 2.5 0 0 1-2.5-2.5v-11A2.5 2.5 0 0 1 6 4z",
+  "x": 14
+}

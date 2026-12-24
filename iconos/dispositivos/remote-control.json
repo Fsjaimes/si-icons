@@ -1,0 +1,6 @@
+{
+  "nombre": "remote-control",
+  "idea": "Control remoto alargado de televisor con botón superior, anillo central y controles bajos",
+  "contorno": "M9 3h6a2.5 2.5 0 0 1 2.5 2.5v13A2.5 2.5 0 0 1 15 21H9a2.5 2.5 0 0 1-2.5-2.5v-13A2.5 2.5 0 0 1 9 3z",
+  "trazos": "M11.5 6.4a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 6.4h.01M9.6 11.6a2.4 2.4 0 1 1 4.8 0 2.4 2.4 0 1 1-4.8 0zM9.8 17.2h.01M14.2 17.2h.01"
+}

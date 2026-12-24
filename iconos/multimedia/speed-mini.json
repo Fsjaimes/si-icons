@@ -1,0 +1,8 @@
+{
+  "nombre": "speed-mini",
+  "idea": "Doble triángulo compacto apuntando a la derecha para avance rápido pequeño",
+  "deriva": {
+    "de": "rewind-mini",
+    "espejo": "x"
+  }
+}

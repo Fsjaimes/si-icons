@@ -1,0 +1,6 @@
+{
+  "nombre": "bookmark-2",
+  "idea": "Marcador de página vertical con estrella de favorito centrada",
+  "contorno": "M7 3.5h10a2 2 0 0 1 2 2v15l-7-3.8-7 3.8v-15a2 2 0 0 1 2-2z",
+  "trazos": "M12 6.8l.95 2.1 2.25.25-1.7 1.55.45 2.2L12 11.8l-1.95 1.1.45-2.2-1.7-1.55 2.25-.25z"
+}

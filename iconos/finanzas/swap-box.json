@@ -1,0 +1,6 @@
+{
+  "nombre": "swap-box",
+  "idea": "Cuadro contenedor con dos flechas verticales opuestas de intercambio",
+  "piezas": ["cuadro"],
+  "trazos": "M8.8 16.5v-9M6.6 9.7L8.8 7.5 11 9.7M15.2 7.5v9M13 14.3L15.2 16.5 17.4 14.3"
+}

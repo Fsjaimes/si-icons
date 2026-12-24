@@ -1,0 +1,6 @@
+{
+  "nombre": "bar-chart-box",
+  "idea": "Cuadro contenedor con gráfica de tres barras verticales dentro",
+  "piezas": ["cuadro"],
+  "trazos": "M8.2 16.5V12M12 16.5v-9M15.8 16.5V10"
+}

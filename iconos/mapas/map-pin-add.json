@@ -1,0 +1,8 @@
+{
+  "nombre": "map-pin-add",
+  "idea": "Marcador de mapa con signo más centrado para añadir una ubicación",
+  "piezas": [
+    "pin"
+  ],
+  "trazos": "M12 7.4v5.6M9.2 10.2h5.6"
+}

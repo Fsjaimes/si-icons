@@ -1,0 +1,6 @@
+{
+  "nombre": "book-2",
+  "idea": "Libro cerrado de lomo vertical izquierdo y línea de título en portada",
+  "contorno": "M6 3.5h12.5A1.5 1.5 0 0 1 20 5v14a1.5 1.5 0 0 1-1.5 1.5H6a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z",
+  "trazos": "M8 3.5v17M11.2 8.5h5.6"
+}

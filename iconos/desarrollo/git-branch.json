@@ -1,0 +1,6 @@
+{
+  "nombre": "git-branch",
+  "idea": "Línea vertical principal con dos nodos y una rama curva saliendo hacia un nodo superior derecho",
+  "contorno": "M4.5 6a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0zM4.5 18a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0zM14.9 6a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0z",
+  "trazos": "M6.8 8.3v7.4M17.2 8.3c0 4.5-3.4 6.2-10.4 7.4"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "t-box",
+  "idea": "Cuadro redondeado con una letra T mayúscula centrada para caja de texto",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M7.8 8h8.4M12 8v8.5"
+}

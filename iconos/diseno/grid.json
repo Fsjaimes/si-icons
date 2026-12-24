@@ -1,0 +1,8 @@
+{
+  "nombre": "grid",
+  "idea": "Cuadrícula uniforme de tres por tres celdas cuadradas dentro del marco",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"
+}

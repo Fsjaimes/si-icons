@@ -1,0 +1,6 @@
+{
+  "nombre": "line-chart",
+  "idea": "Gráfica de ejes en L con línea quebrada ascendente de tendencia",
+  "trazos": "M3.5 4v16h17M6.5 15.5l4-4.5 3.5 2.5 5.5-6.5",
+  "sin_sombra": "Ejes y línea quebrada abierta sin área cerrada"
+}

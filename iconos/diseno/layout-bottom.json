@@ -1,0 +1,8 @@
+{
+  "nombre": "layout-bottom",
+  "idea": "Marco cuadrado con una franja estrecha inferior de pie",
+  "deriva": {
+    "de": "layout-top",
+    "giro": 180
+  }
+}

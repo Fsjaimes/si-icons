@@ -1,0 +1,5 @@
+{
+  "nombre": "folder-transfer",
+  "idea": "Carpeta abierta abajo a la derecha con flecha de transferencia",
+  "piezas": ["carpeta-abierta", "mod-transfer"]
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "git-merge",
+  "idea": "Rama desde un nodo inferior derecho fusionándose en curva hacia el nodo superior izquierdo",
+  "deriva": {
+    "de": "git-branch",
+    "espejo": "y"
+  }
+}

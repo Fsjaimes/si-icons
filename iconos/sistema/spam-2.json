@@ -1,0 +1,6 @@
+{
+  "nombre": "spam-2",
+  "idea": "Octágono de señal de advertencia con signo de exclamación",
+  "contorno": "M8.8 3.4h6.4a2 2 0 0 1 1.4.6l3.4 3.4a2 2 0 0 1 .6 1.4v6.4a2 2 0 0 1-.6 1.4L16.6 20a2 2 0 0 1-1.4.6H8.8a2 2 0 0 1-1.4-.6L4 16.6a2 2 0 0 1-.6-1.4V8.8a2 2 0 0 1 .6-1.4L7.4 4a2 2 0 0 1 1.4-.6z",
+  "trazos": "M12 8.2v4.8M12 16.2h.01"
+}

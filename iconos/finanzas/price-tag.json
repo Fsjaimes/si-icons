@@ -1,0 +1,6 @@
+{
+  "nombre": "price-tag",
+  "idea": "Etiqueta de precio diagonal clásica con ojal arriba a la derecha",
+  "contorno": "M11.6 3.5h6.9a2 2 0 0 1 2 2v6.9a2 2 0 0 1-.6 1.4l-6.6 6.6a2 2 0 0 1-2.8 0l-6.9-6.9a2 2 0 0 1 0-2.8l6.6-6.6a2 2 0 0 1 1.4-.6z",
+  "trazos": "M16.5 7.5h.01"
+}

@@ -1,0 +1,7 @@
+{
+  "nombre": "share-box",
+  "idea": "Caja abierta arriba con flecha vertical saliendo hacia arriba",
+  "contorno": "M6.2 9.8H6A2.5 2.5 0 0 0 3.5 12.3V18A2.5 2.5 0 0 0 6 20.5h12a2.5 2.5 0 0 0 2.5-2.5v-5.7A2.5 2.5 0 0 0 18 9.8h-.2",
+  "trazos": "M12 14.5v-11M8.8 6.7L12 3.5l3.2 3.2",
+  "sombra": "M6.2 9.8H6A2.5 2.5 0 0 0 3.5 12.3V18A2.5 2.5 0 0 0 6 20.5h12a2.5 2.5 0 0 0 2.5-2.5v-5.7A2.5 2.5 0 0 0 18 9.8h-.2a5.8 5.2 0 0 1-11.6 0z"
+}

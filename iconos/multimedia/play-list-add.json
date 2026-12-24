@@ -1,0 +1,9 @@
+{
+  "nombre": "play-list-add",
+  "idea": "Lista de tres pistas con un signo más en la esquina inferior derecha",
+  "trazos": "M4 6h16M4 12h8M4 18h8",
+  "piezas": [
+    "mod-add"
+  ],
+  "sin_sombra": "Líneas de lista y signo más sin área cerrada"
+}

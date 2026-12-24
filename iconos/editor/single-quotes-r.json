@@ -1,0 +1,8 @@
+{
+  "nombre": "single-quotes-r",
+  "idea": "Comilla simple tipográfica de cierre con cabeza redonda superior y cola curva inferior",
+  "deriva": {
+    "de": "single-quotes-l",
+    "giro": 180
+  }
+}

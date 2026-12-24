@@ -1,0 +1,7 @@
+{
+  "nombre": "menu-add",
+  "idea": "Menú de tres líneas horizontales con signo más abajo a la derecha",
+  "piezas": ["mod-add"],
+  "trazos": "M4 6h16M4 12h11M4 18h7",
+  "sin_sombra": "Signo de líneas sueltas con modificador sin área cerrada"
+}

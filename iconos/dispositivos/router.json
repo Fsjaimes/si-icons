@@ -1,0 +1,6 @@
+{
+  "nombre": "router",
+  "idea": "Enrutador inalámbrico con base horizontal, dos antenas abiertas y ondas de señal arriba",
+  "contorno": "M5 13h14a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z",
+  "trazos": "M7.5 13l-2-7.5M16.5 13l2-7.5M9.5 7.4a3.8 3.8 0 0 1 5 0M7.8 4.4a6.8 6.8 0 0 1 8.4 0M6.8 16.5h.01M10.4 16.5h.01M14.5 16.5h3"
+}

@@ -1,0 +1,7 @@
+{
+  "nombre": "bus",
+  "idea": "Autobús urbano de perfil hacia la derecha con ventanales superiores y dos ruedas",
+  "contorno": "M4.7 17.5H3V7.5a2 2 0 0 1 2-2h13.5A2.5 2.5 0 0 1 21 8v9.5h-1.7",
+  "trazos": "M9.3 17.5h5.4M3 11.8h18M9 5.5v6.3M15 5.5v6.3M4.7 17.5a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0zM14.7 17.5a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 1 1-4.6 0z",
+  "sombra": "M3 17.5V7.5a2 2 0 0 1 2-2h13.5A2.5 2.5 0 0 1 21 8v9.5h-1.7a2.3 2.3 0 0 0-4.6 0H9.3a2.3 2.3 0 0 0-4.6 0z"
+}

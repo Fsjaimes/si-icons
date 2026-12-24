@@ -1,0 +1,6 @@
+{
+  "nombre": "space",
+  "idea": "Corchete horizontal inferior que representa el carácter espacio",
+  "trazos": "M4 9.8v3.2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5V9.8",
+  "sin_sombra": "Signo de barra espaciadora sin área cerrada"
+}

@@ -1,0 +1,7 @@
+{
+  "nombre": "cup",
+  "idea": "Taza de café redondeada con asa lateral derecha sobre un plato horizontal",
+  "contorno": "M4.5 6H16v7.5a4 4 0 0 1-4 4H8.5a4 4 0 0 1-4-4z",
+  "trazos": "M16 8h1.8a2.5 2.5 0 0 1 0 5H16M3.5 20.2h14.5",
+  "x": 10.2
+}

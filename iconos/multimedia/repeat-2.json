@@ -1,0 +1,6 @@
+{
+  "nombre": "repeat-2",
+  "idea": "Bucle continuo en forma de cápsula abierta con una sola punta de flecha superior",
+  "trazos": "M19.5 12a5.5 5.5 0 0 1-5.5 5.5H8.5a5.5 5.5 0 0 1 0-11h9M14.5 3.8l3 2.7-3 2.7",
+  "sin_sombra": "Bucle de flecha abierto sin área cerrada"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "door-lock",
+  "idea": "Cerradura circular de cilindro con ojo de cerradura vertical en el centro",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M9.9 10.2a2.1 2.1 0 1 1 4.2 0 2.1 2.1 0 1 1-4.2 0zM12 12.3v4.2"
+}

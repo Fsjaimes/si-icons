@@ -1,0 +1,8 @@
+{
+  "nombre": "layout",
+  "idea": "Distribución de aplicación con cabecera superior completa y barra lateral izquierda debajo",
+  "piezas": [
+    "cuadro"
+  ],
+  "trazos": "M3.5 9.2h17M9.5 9.2v11.3"
+}

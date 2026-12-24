@@ -1,0 +1,6 @@
+{
+  "nombre": "file-chart-2",
+  "idea": "Hoja de informe con gráfica circular de pastel centrada",
+  "piezas": ["archivo"],
+  "trazos": "M8.5 14a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0zM12 10.5V14h3.5"
+}

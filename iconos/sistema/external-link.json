@@ -1,0 +1,7 @@
+{
+  "nombre": "external-link",
+  "idea": "Cuadro abierto arriba a la derecha con flecha diagonal recta saliente",
+  "contorno": "M10.5 5.5H6A2.5 2.5 0 0 0 3.5 8v10A2.5 2.5 0 0 0 6 20.5h10a2.5 2.5 0 0 0 2.5-2.5v-4.5",
+  "trazos": "M11.5 12.5l9-9M15 3.5h5.5V9",
+  "sombra": "M6 5.5h4.5a8 8 0 0 0 8 8V18a2.5 2.5 0 0 1-2.5 2.5H6A2.5 2.5 0 0 1 3.5 18V8A2.5 2.5 0 0 1 6 5.5z"
+}

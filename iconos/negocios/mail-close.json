@@ -1,0 +1,5 @@
+{
+  "nombre": "mail-close",
+  "idea": "Sobre abierto abajo a la derecha con aspa de cierre",
+  "piezas": ["correo-abierto", "mod-close"]
+}

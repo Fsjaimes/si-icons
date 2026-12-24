@@ -1,0 +1,6 @@
+{
+  "nombre": "file-music",
+  "idea": "Hoja de archivo de audio con nota musical centrada",
+  "piezas": ["archivo"],
+  "trazos": "M8.8 16a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 1 1-3.2 0zM12 16v-5.5l3 1"
+}

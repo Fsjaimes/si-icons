@@ -1,0 +1,6 @@
+{
+  "nombre": "accounting",
+  "idea": "Calculadora con tecla de total alargada",
+  "contorno": "M7 3h10a2.5 2.5 0 0 1 2.5 2.5v13a2.5 2.5 0 0 1-2.5 2.5H7a2.5 2.5 0 0 1-2.5-2.5v-13A2.5 2.5 0 0 1 7 3z",
+  "trazos": "M8.5 7.5h7M8.5 12h0.01M12 12h0.01M8.5 16.5h0.01M12 16.5h0.01M15.5 12v4.5"
+}

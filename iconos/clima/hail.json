@@ -1,0 +1,8 @@
+{
+  "nombre": "hail",
+  "idea": "Nube elevada descargando dos trazos inclinados y dos piedras grandes de granizo",
+  "piezas": [
+    "nube-alta"
+  ],
+  "trazos": "M7.6 17.4l-1.2 3M16.8 17.4l-1.2 3M11.6 17.6a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12.1 17.6h.01M10.6 20.4a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM11.1 20.4h.01"
+}

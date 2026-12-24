@@ -1,0 +1,6 @@
+{
+  "nombre": "bell",
+  "idea": "Cascabel esférico con anilla superior, banda horizontal central y ranura inferior",
+  "contorno": "M4 12.5a8 8 0 1 1 16 0 8 8 0 1 1-16 0z",
+  "trazos": "M9.8 4.8a2.2 2.2 0 0 1 4.4 0M4.2 11.2h15.6M11.5 15.6a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 15.6v4.9"
+}

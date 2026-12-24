@@ -1,0 +1,8 @@
+{
+  "nombre": "football",
+  "idea": "Balón de fútbol circular con pentágono central y cinco costuras radiales al borde",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M12 8.6l3.2 2.4-1.2 3.8h-4L8.8 11zM12 8.6V3M15.2 11l5.4-1.8M14 14.8l3.3 4.5M10 14.8l-3.3 4.5M8.8 11L3.4 9.2"
+}

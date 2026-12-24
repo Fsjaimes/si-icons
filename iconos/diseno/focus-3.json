@@ -1,0 +1,6 @@
+{
+  "nombre": "focus-3",
+  "idea": "Mira circular con punto central y cuatro ejes de cruz sobresaliendo del contorno",
+  "contorno": "M5.2 12a6.8 6.8 0 1 1 13.6 0 6.8 6.8 0 1 1-13.6 0z",
+  "trazos": "M12 2.5v2.7M12 18.8v2.7M2.5 12h2.7M18.8 12h2.7M11.5 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM12 12h.01"
+}

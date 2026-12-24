@@ -1,0 +1,6 @@
+{
+  "nombre": "reserved",
+  "idea": "Cartel de mesa reservada apaisado con texto sobre pedestal central y base plana",
+  "contorno": "M5 4.5h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z",
+  "trazos": "M7.5 8.2h9M9 11.4h6M12 14.5V20M7.5 20h9"
+}

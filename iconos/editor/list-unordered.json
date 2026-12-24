@@ -1,0 +1,6 @@
+{
+  "nombre": "list-unordered",
+  "idea": "Lista de tres viñetas circulares macizas con renglones a la derecha",
+  "trazos": "M4 6a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM4.5 6h.01M4 12a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM4.5 12h.01M4 18a.5.5 0 1 1 1 0 .5.5 0 1 1-1 0zM4.5 18h.01M8.5 6h11.5M8.5 12h11.5M8.5 18h11.5",
+  "sin_sombra": "Viñetas y líneas de lista sin área cerrada"
+}

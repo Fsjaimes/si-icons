@@ -1,0 +1,6 @@
+{
+  "nombre": "drop",
+  "idea": "Gota de agua simétrica con brillo curvo interior en la parte inferior izquierda",
+  "contorno": "M12 3.2C15.8 7.6 19 10.6 19 13.8a7 7 0 1 1-14 0c0-3.2 3.2-6.2 7-10.6z",
+  "trazos": "M8.2 14.2a3.8 3.8 0 0 0 3.2 3.6"
+}

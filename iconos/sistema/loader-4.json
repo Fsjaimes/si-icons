@@ -1,0 +1,6 @@
+{
+  "nombre": "loader-4",
+  "idea": "Indicador de carga de un arco circular abierto de tres cuartos",
+  "trazos": "M20 12a8 8 0 1 1-8-8",
+  "sin_sombra": "Arco circular abierto de progreso sin área cerrada"
+}

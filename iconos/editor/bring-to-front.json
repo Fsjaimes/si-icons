@@ -1,0 +1,6 @@
+{
+  "nombre": "bring-to-front",
+  "idea": "Cuadrado central sombreado al frente superpuesto sobre dos cuadrados en las esquinas",
+  "contorno": "M8.8 7.2h6.4a1.6 1.6 0 0 1 1.6 1.6v6.4a1.6 1.6 0 0 1-1.6 1.6H8.8a1.6 1.6 0 0 1-1.6-1.6V8.8a1.6 1.6 0 0 1 1.6-1.6z",
+  "trazos": "M7.2 10.6H4.9a1.4 1.4 0 0 1-1.4-1.4V4.9a1.4 1.4 0 0 1 1.4-1.4h4.3a1.4 1.4 0 0 1 1.4 1.4v2.3M16.8 13.4h2.3a1.4 1.4 0 0 1 1.4 1.4v4.3a1.4 1.4 0 0 1-1.4 1.4h-4.3a1.4 1.4 0 0 1-1.4-1.4v-2.3"
+}

@@ -1,0 +1,7 @@
+{
+  "nombre": "paragraph",
+  "idea": "Signo tipográfico calderón de párrafo con panza izquierda y dos astas verticales",
+  "contorno": "M12.5 4.5H10a4.5 4.5 0 0 0 0 9h2.5z",
+  "trazos": "M12.5 4.5h6.5M12.5 13.5V20M16.5 4.5V20",
+  "x": 7.4
+}

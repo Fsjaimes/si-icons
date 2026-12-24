@@ -1,0 +1,8 @@
+{
+  "nombre": "steering",
+  "idea": "Volante de automóvil circular de tres radios con núcleo central redondo",
+  "piezas": [
+    "circulo"
+  ],
+  "trazos": "M10 12a2 2 0 1 1 4 0 2 2 0 1 1-4 0zM3 12h7M14 12h7M12 14v7"
+}

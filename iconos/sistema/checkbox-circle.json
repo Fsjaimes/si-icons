@@ -1,0 +1,6 @@
+{
+  "nombre": "checkbox-circle",
+  "idea": "Casilla circular con marca de verificación centrada",
+  "piezas": ["circulo"],
+  "trazos": "M8.2 12.2l2.6 2.6 5.2-5.4"
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "volume-off-vibrate",
+  "idea": "Altavoz completo tachado con barra diagonal acompañado de onda de vibración simple",
+  "piezas": [
+    "altavoz"
+  ],
+  "trazos": "M17 6.5l2.4 2.7-2.4 2.7 2.4 2.7M3.4 3.4l17.2 17.2"
+}

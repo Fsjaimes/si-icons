@@ -1,0 +1,6 @@
+{
+  "nombre": "subway",
+  "idea": "Vagón de metro subterráneo de perfil hacia la derecha bajo un arco de túnel y sobre vía",
+  "contorno": "M3 9h14.5a3 3 0 0 1 3 3v4.8H3z",
+  "trazos": "M3 6.2a13 5 0 0 1 18 0M6.2 12.8h3.4M12.8 12.8h3.4M3 19.8h18"
+}
