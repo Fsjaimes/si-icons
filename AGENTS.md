@@ -1,4 +1,9 @@
-# Instrucciones para el agente que dibuja
+# Instrucciones para agentes
+
+**¿Te pidieron crear un ícono nuevo para la librería?** Sigue [.claude/skills/crear-icono/SKILL.md](.claude/skills/crear-icono/SKILL.md),
+sea cual sea tu herramienta. Ahí solo creas archivos en `iconos/creados/`, y valen también las reglas 1, 2, 3, 6 y 7 de abajo.
+
+Lo que sigue es para el agente que completa los íconos del inventario.
 
 Tu trabajo: dibujar los íconos pendientes de esta librería con su estilo propio.
 Lee, en este orden, [PLAN.md](PLAN.md) (qué hacer en cada vuelta) y [GUIA_ESTILO.md](GUIA_ESTILO.md) (cómo se dibuja).

@@ -109,14 +109,23 @@ Abre `dist/catalogo.html` en el navegador. Puedes buscar en español o inglés, 
 | Mapas y transporte | `mapas` | 84 | Lugares, rutas y vehículos |
 | Otros | `otros` | 41 | Objetos, deportes y naturaleza |
 | Clima | `clima` | 35 | Tiempo y temperatura |
+| Creados | `creados` | | Aportes de otras personas. Aparece con el primer ícono aprobado |
 
-## Agregar íconos o secciones
+## Crear tu propio ícono
+
+Cualquier persona puede proponer un ícono. Con un agente, como Claude Code, haz un fork, clónalo, ejecuta `npm ci` y pídele:
+
+> Crea un ícono de una guitarra
+
+La skill [crear-icono](.claude/skills/crear-icono/SKILL.md) le indica el estilo, dónde guardarlo y cómo comprobarlo. Después abres un pull request y, si se aprueba, el ícono entra en la sección **Creados** con tu nombre. Los pasos completos y las condiciones están en [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Agregar íconos o secciones (mantenimiento)
 
 1. Registra los nombres en `inventario.json`, en una sección existente o nueva.
 2. Dibuja cada ícono en `iconos/<seccion>/<nombre>.json` según la [guía de estilo](GUIA_ESTILO.md). La sombra se calcula sola.
 3. Si la sección es nueva, ponle nombre, descripción e ícono en `SEC`, dentro de `scripts/catalogo.plantilla.html`.
 4. Sube la versión en `package.json` y vuelve a sellar los archivos protegidos con el comando de abajo.
-5. Ejecuta `npm run validar` y `npm run build`, e incluye `dist/` en el commit: es lo que instalan los proyectos.
+5. Ejecuta `npm run validar` y `npm run build`, y sube el cambio. `dist/` es lo que instalan los proyectos: si no lo incluyes, GitHub lo reconstruye al llegar a `main`.
 
 Agregar íconos no afecta a los proyectos que ya usan la librería. Renombrarlos o borrarlos sí.
 
@@ -140,4 +149,4 @@ node --input-type=module -e "import{protegidos,huella,en}from'./scripts/lib.mjs'
 
 ## Licencia
 
-© 2026 [Fsjaimes](https://github.com/Fsjaimes). Todos los derechos reservados. El repositorio es público para consulta; usar, copiar, modificar o distribuir los íconos o el código requiere autorización escrita del autor. Consulta el archivo [LICENSE](LICENSE).
+© 2026 [Fsjaimes](https://github.com/Fsjaimes). Todos los derechos reservados. El repositorio es público para consulta; usar, copiar, modificar o distribuir los íconos o el código requiere autorización escrita del autor, salvo para proponer cambios según [CONTRIBUTING.md](CONTRIBUTING.md). Consulta el archivo [LICENSE](LICENSE).

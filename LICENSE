@@ -8,4 +8,9 @@ Sin autorización previa y por escrito del autor no se permite usar, copiar,
 modificar, distribuir, sublicenciar ni vender este material, completo o en
 parte, ni crear obras derivadas a partir de él.
 
+Excepción para colaborar: se permite hacer un fork, copiar y modificar este
+repositorio con el único fin de proponerle cambios al autor mediante un pull
+request, según las condiciones de CONTRIBUTING.md. Cualquier otro uso sigue
+necesitando autorización.
+
 Las dependencias de terceros conservan sus propias licencias.
