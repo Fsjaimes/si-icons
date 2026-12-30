@@ -884,6 +884,7 @@ export { default as SiPartners } from './iconos/partners.js';
 export { default as SiPayroll } from './iconos/payroll.js';
 export { default as SiPolicy } from './iconos/policy.js';
 export { default as SiProduction } from './iconos/production.js';
+export { default as SiSdk } from './iconos/sdk.js';
 export { default as SiStudy } from './iconos/study.js';
 export { default as SiSurety } from './iconos/surety.js';
 export { default as SiThirdParty } from './iconos/third-party.js';

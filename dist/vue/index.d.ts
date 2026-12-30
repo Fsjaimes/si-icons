@@ -886,6 +886,7 @@ export declare const SiPartners: FunctionalComponent<IconProps>;
 export declare const SiPayroll: FunctionalComponent<IconProps>;
 export declare const SiPolicy: FunctionalComponent<IconProps>;
 export declare const SiProduction: FunctionalComponent<IconProps>;
+export declare const SiSdk: FunctionalComponent<IconProps>;
 export declare const SiStudy: FunctionalComponent<IconProps>;
 export declare const SiSurety: FunctionalComponent<IconProps>;
 export declare const SiThirdParty: FunctionalComponent<IconProps>;
