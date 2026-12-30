@@ -7,7 +7,7 @@ import { inventario, leerIconos, componer, caja, aplanar, porNombre, reservados,
 const filtro = process.argv.slice(2);
 const errores = [], avisos = [], ideas = new Map(), mapas = [];
 const iconos = leerIconos(errores);
-const CAMPOS = new Set(['nombre', 'idea', 'contorno', 'trazos', 'sombra', 'x', 'piezas', 'deriva', 'sin_sombra', 'clave', 'seccion', 'archivo']);
+const CAMPOS = new Set(['nombre', 'idea', 'contorno', 'trazos', 'sombra', 'x', 'piezas', 'deriva', 'sin_sombra', 'relleno', 'clave', 'seccion', 'archivo']);
 const PEQUENOS = /(^|-)(s|mini|drop|more|separator|subtract|divide|asterisk|single|double|quotes)(-|$)/;
 
 const CAMPOS_CREADOS = new Set([...CAMPOS, 'autor', 'etiquetas', 'tambien', 'grosor', 'fondo']);
@@ -49,8 +49,10 @@ for (const ic of iconos.values()) {
   }
   if (ic.deriva && (ic.contorno || ic.trazos || ic.piezas)) E('«deriva» no se combina con contorno, trazos ni piezas');
   if (ic.deriva && (![undefined, 90, 180, 270].includes(ic.deriva.giro) || ![undefined, 'x', 'y'].includes(ic.deriva.espejo))) E('«deriva»: giro 90/180/270, espejo x/y');
+  if (ic.relleno && ic.seccion !== 'productos') E('«relleno» solo se admite en logos de productos');
+  if (ic.relleno && (ic.contorno || ic.trazos || ic.piezas || ic.deriva || ic.sombra)) E('«relleno» no se combina con otras formas');
   try {
-    for (const c of ['contorno', 'trazos', 'sombra', 'fondo']) if (ic[c]) {
+    for (const c of ['contorno', 'trazos', 'sombra', 'fondo', 'relleno']) if (ic[c]) {
       if (typeof ic[c] !== 'string') { E(`«${c}» debe ser texto`); continue; }
       if (!/^[MLHVCSQTAZmlhvcsqtaz0-9\s.,+-]+$/.test(ic[c])) E(`«${c}» tiene caracteres que no son de un path`);
       if (!/^M/.test(ic[c])) E(`«${c}» debe empezar con M mayúscula`);
@@ -59,7 +61,7 @@ for (const ic of iconos.values()) {
     const r = componer(ic, iconos);
     if (!r.linea) { E('no dibuja nada'); continue; }
     const b = caja(r.linea);
-    if (aplanar(r.linea).some(l => { if (!l.cerrado) return false; const X = l.pts.map(p => p[0]), Y = l.pts.map(p => p[1]), m = Math.max(Math.max(...X) - Math.min(...X), Math.max(...Y) - Math.min(...Y)); return m > 1.65 && m < 3.1; })) A('tiene un aro diminuto: usa un punto macizo (radio 0.5) o radio 1.6 o más');
+    if (!r.relleno && aplanar(r.linea).some(l => { if (!l.cerrado) return false; const X = l.pts.map(p => p[0]), Y = l.pts.map(p => p[1]), m = Math.max(Math.max(...X) - Math.min(...X), Math.max(...Y) - Math.min(...Y)); return m > 1.65 && m < 3.1; })) A('tiene un aro diminuto: usa un punto macizo (radio 0.5) o radio 1.6 o más');
     if (b.x0 < 1.8 || b.y0 < 1.8 || b.x1 > 22.2 || b.y1 > 22.2) E(`se sale del área 1.8–22.2 (${[b.x0, b.y0, b.x1, b.y1].map(v => v.toFixed(1))})`);
     if (Math.max(b.x1 - b.x0, b.y1 - b.y0) < 13 && !PEQUENOS.test(ic.clave)) A(`se ve pequeño: ${(b.x1 - b.x0).toFixed(1)}×${(b.y1 - b.y0).toFixed(1)}`);
     if (!PEQUENOS.test(ic.clave) && (Math.abs((b.x0 + b.x1) / 2 - 12) > 1.6 || Math.abs((b.y0 + b.y1) / 2 - 12) > 1.6)) A('está descentrado');

@@ -48,6 +48,7 @@ Un archivo por ícono, `iconos/<seccion>/<nombre>.json`:
 | `piezas` | Lista de piezas de `piezas.json` que se suman al dibujo |
 | `deriva` | `{ "de": "arrow-right", "giro": 90, "espejo": "x" }`: copia girada o reflejada. La sombra se recalcula en la dirección correcta |
 | `sin_sombra` | Motivo por el que no lleva sombra. Solo para signos sin área: flechas sueltas, letras, menús, comillas |
+| `relleno` | Silueta maciza, sin trazo ni sombra. Solo para logos de `productos/`; no se combina con las demás formas |
 
 Los íconos de `iconos/creados/` llevan además `autor` (usuario de GitHub de quien lo dibujó) y `etiquetas` (de 2 a 8 palabras para
 encontrarlo en el buscador, en español e inglés). No se registran en `inventario.json`. Los campos `grosor` (trazo de un solo ícono) y `fondo`

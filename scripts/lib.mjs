@@ -129,13 +129,14 @@ export function recortarSombra(d, x) {
 
 /** Trazos finales de un ícono: { linea, sombra }. */
 export function componer(ic, iconos) {
+  if (ic.relleno) return { linea: redondear(ic.relleno), sombra: '', g: { contorno: '', trazos: '', sombra: '', x: 12 }, relleno: true };
   const g = resolver(ic, iconos);
   const linea = redondear(unir(g.contorno, g.trazos));
   return { linea, sombra: recortarSombra(g.sombra, g.x), g, grosor: ic.grosor, fondo: ic.fondo && redondear(ic.fondo) };
 }
 
-export function svg({ linea, sombra, grosor = TRAZO, fondo }, { tam = 24, color = 'currentColor', op = SOMBRA, interior = false } = {}) {
-  const c = (fondo ? `<path d="${fondo}" fill="${color}" stroke="none" opacity="${SOMBRA}"/>` : '') + (sombra && op ? `<path d="${sombra}" fill="${color}" stroke="none" opacity="${op}"/>` : '') + `<path d="${linea}"/>`;
+export function svg({ linea, sombra, grosor = TRAZO, fondo, relleno }, { tam = 24, color = 'currentColor', op = SOMBRA, interior = false } = {}) {
+  const c = (fondo ? `<path d="${fondo}" fill="${color}" stroke="none" opacity="${SOMBRA}"/>` : '') + (sombra && op ? `<path d="${sombra}" fill="${color}" stroke="none" opacity="${op}"/>` : '') + `<path d="${linea}"${relleno ? ` fill="${color}" stroke="none"` : ''}/>`;
   const a = `fill="none" stroke="${color}" stroke-width="${grosor}" stroke-linecap="round" stroke-linejoin="round"`;
   return interior ? `<g ${a}>${c}</g>` : `<svg xmlns="http://www.w3.org/2000/svg" width="${tam}" height="${tam}" viewBox="0 0 24 24" ${a}>${c}</svg>`;
 }
