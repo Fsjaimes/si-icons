@@ -93,7 +93,7 @@ Abre `dist/catalogo.html` en el navegador. Puedes buscar en español o inglés, 
 
 | Sección | CSS | Íconos | Contenido |
 |---|---|---:|---|
-| Productos | `productos` | 23 | Módulos de gestión |
+| Productos | `productos` | 24 | Módulos de gestión |
 | Sistema | `sistema` | 148 | Acciones y estados de uso diario |
 | Usuarios | `usuarios` | 54 | Personas, cuentas y emociones |
 | Documentos | `documentos` | 99 | Archivos, carpetas y notas |
